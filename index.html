@@ -218,6 +218,10 @@ summary { color: var(--link); cursor: pointer; }
 @media (max-width: 40rem) {
   .walks-links { grid-template-columns: 1fr; }
 }
+.food-photo { width: min(100%, 27rem); margin: .85rem 0 1.35rem; }
+.food-photo-wide { width: min(100%, 38rem); }
+.food-photo img { height: auto; max-height: 25rem; object-fit: contain; object-position: left; }
+.food-photo figcaption span { color: var(--muted); font-size: .82rem; }
   </style>
 </head>
 <body>
@@ -424,24 +428,60 @@ summary { color: var(--link); cursor: pointer; }
       <p class="food-stop"><strong><a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E3%81%A0%E3%81%97%E3%81%84%E3%81%AA%E3%82%8A%E6%B5%B7%E6%9C%A8%20%E6%97%A5%E6%9C%AC%E6%A9%8B%20COREDO%E5%AE%A4%E7%94%BA%E3%83%86%E3%83%A9%E3%82%B9" data-place="67" aria-expanded="false" aria-controls="place-panel">だしいなり海木</a></strong>　高湯豆皮壽司<br><span>Terrace 1 樓</span></p>
       <p>豆皮吸飽高湯，是這家稻荷壽司的特色。海木來自福岡，使用南關豆皮，將原本日本料理店餐後供應的小食，發展成專門外帶的品項。適合買回去當輕食，或在不想吃完整套餐時搭配其他小菜。口味重點在高湯與豆皮，和一般超市的甜味豆皮壽司可以比較看看。</p>
       <p class="food-meta">評論預算約 ¥1,000–1,999。營業資訊對關門時間有差異，出發前宜再確認。</p>
+      <figure class="food-photo">
+        <img src="assets/kaiboku-inari.jpg" alt="木盒裡的四個高湯豆皮壽司" width="480" height="640" loading="lazy" decoding="async">
+        <figcaption>海木的高湯豆皮壽司。 <span>使用者提供</span></figcaption>
+      </figure>
       <p class="food-stop"><strong><a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=ISHIYA%20NIHONBASHI%20COREDO%E5%AE%A4%E7%94%BA%E3%83%86%E3%83%A9%E3%82%B9" data-place="68" aria-expanded="false" aria-controls="place-panel">ISHIYA NIHONBASHI</a></strong>　白色戀人品牌的咖啡館<br><span>Terrace 1 樓</span></p>
       <p>北海道「白色戀人」製造商 ISHIYA 經營的咖啡館，適合逛完室町 Terrace、想坐下吃甜點時安排。從內用的甜點認識品牌，也可和樓上的誠品生活排在同一個下午。</p>
       <p class="food-meta">商場公布平均消費約 ¥2,000。</p>
+      <figure class="food-photo">
+        <img src="assets/ishiya-nihonbashi.avif" alt="ISHIYA NIHONBASHI 玻璃店面與招牌" width="1706" height="1280" loading="lazy" decoding="async">
+        <figcaption>ISHIYA NIHONBASHI 店面。 <span>使用者提供</span></figcaption>
+      </figure>
       <h3>COREDO 室町 1｜先嚐嚐日本料理的高湯</h3>
       <p class="food-stop"><strong><a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E3%81%AB%E3%82%93%E3%81%B9%E3%82%93%20%E6%97%A5%E6%9C%AC%E6%A9%8B%E6%9C%AC%E5%BA%97%20COREDO%E5%AE%A4%E7%94%BA1" data-place="69" aria-expanded="false" aria-controls="place-panel">にんべん 日本橋本店</a></strong>　喝一杯柴魚高湯<br><span>室町 1 的 1 樓</span></p>
       <p>這家柴魚專賣店附設「日本橋だし場」，可以喝高湯，也提供以柴魚高湯製作的飯食、湯品和小菜。若想了解日本料理常說的「鮮味」，可以先喝一口，再看看店裡販售的柴魚與調味料。適合散步途中短暫停留，或買簡單食物外帶。</p>
+      <figure class="food-photo">
+        <img src="assets/ninben-bonito-rice.jpg" alt="白飯上鋪著柴魚片與奶油" width="1500" height="1124" loading="lazy" decoding="async">
+        <figcaption>柴魚片與奶油拌飯。 <span>使用者提供</span></figcaption>
+      </figure>
       <h3>COREDO 室町 2｜午餐與下午的小點</h3>
       <p class="food-stop"><strong><a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%97%A5%E6%9C%AC%E6%A9%8B%E3%81%A0%E3%81%97%E5%A0%B4%20%E3%81%AF%E3%81%AA%E3%82%8C%20COREDO%E5%AE%A4%E7%94%BA2" data-place="70" aria-expanded="false" aria-controls="place-panel">日本橋だし場 はなれ</a></strong>　以高湯為主角的一餐<br><span>室町 2 的 1 樓</span></p>
       <p>同樣以にんべん的柴魚高湯為基礎，這裡可以坐下吃一餐。炊飯、湯品與季節小菜，讓高湯出現在不同料理中。想在附近吃一餐日式料理，又想順便認識日本橋的食材商文化，可以看看這家當季菜單。</p>
+      <figure class="food-photo">
+        <img src="assets/dashiba-hanare-meal.jpg" alt="桌上擺著炊飯、湯品與數樣小菜" width="597" height="335" loading="lazy" decoding="async">
+        <figcaption>日本橋だし場 はなれ的炊飯、湯品與小菜。 <span>使用者提供</span></figcaption>
+      </figure>
       <p class="food-stop"><strong><a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%97%A5%E6%9C%AC%E6%A9%8B%20%E7%A8%B2%E5%BA%AD%E3%81%86%E3%81%A9%E3%82%93%E3%81%A8%E3%82%81%E3%81%97%20%E9%87%91%E5%AD%90%E5%8D%8A%E4%B9%8B%E5%8A%A9%20COREDO%E5%AE%A4%E7%94%BA2%20B1" data-place="71" aria-expanded="false" aria-controls="place-panel">日本橋 稲庭うどんとめし 金子半之助</a></strong>　烏龍麵配小丼飯<br><span>室町 2 地下 1 樓</span></p>
       <p>以稻庭烏龍麵搭配天丼、海鮮丼等飯食，適合想同時吃麵和飯的人。稻庭烏龍麵較細，和粗厚的讚岐烏龍麵有不同口感。這家位於室町 2，招牌是烏龍麵與丼飯的組合；以天丼為主的金子半之助本店另有地址。</p>
+      <figure class="food-photo">
+        <img src="assets/kaneko-udon-tempura.jpg" alt="稻庭烏龍麵搭配天丼，後方有配料盒" width="674" height="455" loading="lazy" decoding="async">
+        <figcaption>金子半之助的稻庭烏龍麵與天丼。 <span>哈美食・美食販賣機 小哈（原圖署名）</span></figcaption>
+      </figure>
       <p class="food-stop"><strong><a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%97%A5%E6%9C%AC%E6%A9%8B%20%E8%8A%8B%E5%B1%8B%E9%87%91%E6%AC%A1%E9%83%8E%20COREDO%E5%AE%A4%E7%94%BA2" data-place="72" aria-expanded="false" aria-controls="place-panel">日本橋 芋屋金次郎</a></strong>　現製的糖衣地瓜條<br><span>室町 2 的 1 樓</span></p>
       <p>招牌「芋けんぴ」是細長地瓜條炸好後裹糖，酥脆中帶著地瓜香。店內設有工房，可以把它當成散步時買的小點，也適合帶回去配茶。這裡另外販售其他地瓜甜點，喜歡地瓜的人可以一起比較。</p>
+      <figure class="food-photo">
+        <img src="assets/imoya-kinjiro-kenpi.avif" alt="包裝寫有塩けんぴ的地瓜條" width="362" height="362" loading="lazy" decoding="async">
+        <figcaption>芋屋金次郎的鹽味地瓜條。 <span>使用者提供</span></figcaption>
+      </figure>
       <h3>日本橋三越｜想買回去吃的時候</h3>
+      <figure class="food-photo food-photo-wide">
+        <img src="assets/mitsukoshi-food-hall.webp" alt="日本橋三越地下食品街的伴手禮櫃位" width="860" height="500" loading="lazy" decoding="async">
+        <figcaption>日本橋三越本館 B1 伴手禮櫃位。 <span>樂吃購！日本（原圖署名）</span></figcaption>
+      </figure>
       <p class="food-stop"><strong><a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E3%82%B8%E3%83%A7%E3%82%A2%E3%83%B3%20%E6%97%A5%E6%9C%AC%E6%A9%8B%E4%B8%89%E8%B6%8A%E6%9C%AC%E5%BA%97%20B1" data-place="73" aria-expanded="false" aria-controls="place-panel">Johan（ジョアン）</a></strong>　麵包與日本橋黑糖餐包<br><span>三越本館地下 1 樓</span></p>
       <p>三越地下食品街的 Johan 適合採買隔天早餐，或帶一份麵包回去配咖啡。三越特別介紹過「日本橋黒糖ロール」，可從這項具地方名稱的麵包開始，再挑幾款鹹麵包，組成簡單的一餐。</p>
+      <figure class="food-photo">
+        <img src="assets/johan-bakery-counter.jpg" alt="麵包櫃裡陳列多款餐包與可頌" width="640" height="480" loading="lazy" decoding="async">
+        <figcaption>Johan 麵包櫃位。 <span>使用者提供</span></figcaption>
+      </figure>
       <p class="food-stop"><strong><a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E3%81%A8%E3%82%93%E3%81%8B%E3%81%A4%20%E3%81%BE%E3%81%84%E6%B3%89%20%E6%97%A5%E6%9C%AC%E6%A9%8B%E4%B8%89%E8%B6%8A%E6%9C%AC%E5%BA%97%20B1" data-place="74" aria-expanded="false" aria-controls="place-panel">まい泉</a></strong>　豬排三明治與便當<br><span>三越本館地下 1 樓</span></p>
       <p>想帶食物去看球，或晚上回來不想再找餐廳，可以看看まい泉的豬排三明治與便當。三明治體積小、方便攜帶，便當則適合當作正餐。若要帶進球場，出發前可先查該場館的飲食攜入規定。</p>
+      <figure class="food-photo">
+        <img src="assets/maisen-cutlet-counter.jpg" alt="熟食櫃冷藏玻璃後陳列炸豬排和其他炸物" width="480" height="640" loading="lazy" decoding="async">
+        <figcaption>まい泉的炸豬排熟食櫃位。 <span>使用者提供</span></figcaption>
+      </figure>
       <p>想買和菓子，可找三越地下食品街的鶴屋吉信櫃位。室町 3 的鶴屋吉信 TOKYO MISE 已於 2026 年 8 月 23 日閉店。<a href="https://www.tsuruyayoshinobu.jp/news/information/4748">鶴屋吉信官方公告與販售地點</a></p>
       <h3>街區咖啡館</h3>
       <p class="food-stop"><strong><a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E3%83%9F%E3%82%AB%E3%83%89%E7%8F%88%E7%90%B2%E5%BA%97%20%E6%97%A5%E6%9C%AC%E6%A9%8B%E6%9C%AC%E5%BA%97%20%E4%B8%AD%E5%A4%AE%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B%E5%AE%A4%E7%94%BA1-12-15" data-place="24" aria-expanded="false" aria-controls="place-panel">ミカド珈琲 日本橋本店</a></strong>　日本橋綜合咖啡<br><span>日本橋室町 1-12-15、日本橋ムロホンビル 3</span></p>
@@ -634,6 +674,12 @@ const places = {
         "日本橋三越本店外觀",
         "Kakidai · CC BY-SA 4.0（縮放）",
         "https://commons.wikimedia.org/wiki/File:Mitsukoshi_Nihonbashi_main_store_5.jpg"
+      ],
+      [
+        "assets/mitsukoshi-food-hall.webp",
+        "日本橋三越本館 B1 伴手禮櫃位",
+        "樂吃購！日本（原圖署名）",
+        "assets/mitsukoshi-food-hall.webp"
       ]
     ]
   },
@@ -959,7 +1005,15 @@ const places = {
         "https://mitsui-shopping-park.com/urban/muromachi/floorguide.html"
       ]
     ],
-    "note": "Terrace 1 樓。從 JR 新日本橋站改札口出發，循地下通道往三越前站方向，在三越前站前依「COREDO 室町 Terrace」指標轉入 B1，再上 1 樓。街景以地面入口附近為準。"
+    "note": "Terrace 1 樓。從 JR 新日本橋站改札口出發，循地下通道往三越前站方向，在三越前站前依「COREDO 室町 Terrace」指標轉入 B1，再上 1 樓。街景以地面入口附近為準。",
+    "photos": [
+      [
+        "assets/kaiboku-inari.jpg",
+        "海木的高湯豆皮壽司",
+        "使用者提供",
+        "assets/kaiboku-inari.jpg"
+      ]
+    ]
   },
   "68": {
     "name": "ISHIYA NIHONBASHI",
@@ -976,7 +1030,15 @@ const places = {
         "https://mitsui-shopping-park.com/urban/muromachi/floorguide.html"
       ]
     ],
-    "note": "Terrace 1 樓。從 JR 新日本橋站改札口出發，循地下通道往三越前站方向，在三越前站前依「COREDO 室町 Terrace」指標轉入 B1，再上 1 樓。街景以地面入口附近為準。"
+    "note": "Terrace 1 樓。從 JR 新日本橋站改札口出發，循地下通道往三越前站方向，在三越前站前依「COREDO 室町 Terrace」指標轉入 B1，再上 1 樓。街景以地面入口附近為準。",
+    "photos": [
+      [
+        "assets/ishiya-nihonbashi.avif",
+        "ISHIYA NIHONBASHI 店面",
+        "使用者提供",
+        "assets/ishiya-nihonbashi.avif"
+      ]
+    ]
   },
   "69": {
     "name": "にんべん 日本橋本店",
@@ -993,7 +1055,15 @@ const places = {
         "https://mitsui-shopping-park.com/urban/muromachi/floorguide.html"
       ]
     ],
-    "note": "室町 1 的 1 樓。從 JR 新日本橋站改札口出發，循地下通道往東京 Metro 三越前站 A6，再依「COREDO 室町 1」指標入館，上 1 樓。街景以地面入口附近為準。"
+    "note": "室町 1 的 1 樓。從 JR 新日本橋站改札口出發，循地下通道往東京 Metro 三越前站 A6，再依「COREDO 室町 1」指標入館，上 1 樓。街景以地面入口附近為準。",
+    "photos": [
+      [
+        "assets/ninben-bonito-rice.jpg",
+        "柴魚片與奶油拌飯",
+        "使用者提供",
+        "assets/ninben-bonito-rice.jpg"
+      ]
+    ]
   },
   "70": {
     "name": "日本橋だし場 はなれ",
@@ -1010,7 +1080,15 @@ const places = {
         "https://mitsui-shopping-park.com/urban/muromachi/floorguide.html"
       ]
     ],
-    "note": "室町 2 的 1 樓。從 JR 新日本橋站改札口出發，循地下通道往東京 Metro 三越前站 A6，再依「COREDO 室町 2」指標入館。店面在 1 樓。街景以地面入口附近為準。"
+    "note": "室町 2 的 1 樓。從 JR 新日本橋站改札口出發，循地下通道往東京 Metro 三越前站 A6，再依「COREDO 室町 2」指標入館。店面在 1 樓。街景以地面入口附近為準。",
+    "photos": [
+      [
+        "assets/dashiba-hanare-meal.jpg",
+        "日本橋だし場 はなれ的炊飯、湯品與小菜",
+        "使用者提供",
+        "assets/dashiba-hanare-meal.jpg"
+      ]
+    ]
   },
   "71": {
     "name": "日本橋 稲庭うどんとめし 金子半之助",
@@ -1027,7 +1105,15 @@ const places = {
         "https://mitsui-shopping-park.com/urban/muromachi/floorguide.html"
       ]
     ],
-    "note": "室町 2 地下 1 樓。從 JR 新日本橋站改札口出發，循地下通道往東京 Metro 三越前站 A6，再依「COREDO 室町 2」指標入館。店面就在 B1。街景以地面入口附近為準。"
+    "note": "室町 2 地下 1 樓。從 JR 新日本橋站改札口出發，循地下通道往東京 Metro 三越前站 A6，再依「COREDO 室町 2」指標入館。店面就在 B1。街景以地面入口附近為準。",
+    "photos": [
+      [
+        "assets/kaneko-udon-tempura.jpg",
+        "金子半之助的稻庭烏龍麵與天丼",
+        "哈美食・美食販賣機 小哈（原圖署名）",
+        "assets/kaneko-udon-tempura.jpg"
+      ]
+    ]
   },
   "72": {
     "name": "日本橋 芋屋金次郎",
@@ -1044,7 +1130,15 @@ const places = {
         "https://mitsui-shopping-park.com/urban/muromachi/floorguide.html"
       ]
     ],
-    "note": "室町 2 的 1 樓。從 JR 新日本橋站改札口出發，循地下通道往東京 Metro 三越前站 A6，再依「COREDO 室町 2」指標入館。店面在 1 樓。街景以地面入口附近為準。"
+    "note": "室町 2 的 1 樓。從 JR 新日本橋站改札口出發，循地下通道往東京 Metro 三越前站 A6，再依「COREDO 室町 2」指標入館。店面在 1 樓。街景以地面入口附近為準。",
+    "photos": [
+      [
+        "assets/imoya-kinjiro-kenpi.avif",
+        "芋屋金次郎的鹽味地瓜條",
+        "使用者提供",
+        "assets/imoya-kinjiro-kenpi.avif"
+      ]
+    ]
   },
   "73": {
     "name": "Johan（ジョアン）",
@@ -1061,7 +1155,15 @@ const places = {
         "https://www.mistore.jp/store/nihombashi/shops/mainfloorB1.html"
       ]
     ],
-    "note": "三越本館地下 1 樓。從 JR 新日本橋站改札口出發，沿地下通道往東京 Metro 三越前站，循「日本橋三越本店」指標到本館 B1。入館後找麵包區。街景以地面入口附近為準。"
+    "note": "三越本館地下 1 樓。從 JR 新日本橋站改札口出發，沿地下通道往東京 Metro 三越前站，循「日本橋三越本店」指標到本館 B1。入館後找麵包區。街景以地面入口附近為準。",
+    "photos": [
+      [
+        "assets/johan-bakery-counter.jpg",
+        "Johan 麵包櫃位",
+        "使用者提供",
+        "assets/johan-bakery-counter.jpg"
+      ]
+    ]
   },
   "74": {
     "name": "まい泉",
@@ -1082,7 +1184,15 @@ const places = {
         "https://www.mistore.jp/store/nihombashi/shops/foods/foods.html"
       ]
     ],
-    "note": "三越本館地下 1 樓。從 JR 新日本橋站改札口出發，沿地下通道往東京 Metro 三越前站，循「日本橋三越本店」指標到本館 B1。入館後找熟食與便當區。街景以地面入口附近為準。"
+    "note": "三越本館地下 1 樓。從 JR 新日本橋站改札口出發，沿地下通道往東京 Metro 三越前站，循「日本橋三越本店」指標到本館 B1。入館後找熟食與便當區。街景以地面入口附近為準。",
+    "photos": [
+      [
+        "assets/maisen-cutlet-counter.jpg",
+        "まい泉的炸豬排熟食櫃位",
+        "使用者提供",
+        "assets/maisen-cutlet-counter.jpg"
+      ]
+    ]
   },
   "75": {
     "name": "東京灣",
