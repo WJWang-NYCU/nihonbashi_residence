@@ -97,6 +97,69 @@ summary { color: var(--link); cursor: pointer; }
 }
 .chapter-anchor { display: block; }
 #place-map { display: block; width: 100%; height: 16rem; margin-top: .5rem; border: 0; }
+.outings-map {
+  margin: 1rem 0 1.5rem;
+  font: .9rem/1.65 system-ui, sans-serif;
+}
+.outings-map figcaption { margin-bottom: .65rem; }
+.outings-plot {
+  position: relative;
+  aspect-ratio: 65 / 45;
+  background-color: #eee9dd;
+  background-image: linear-gradient(to right, #d6cbb9 1px, transparent 1px),
+                    linear-gradient(to bottom, #d6cbb9 1px, transparent 1px);
+  background-size: 15.3846% 22.2222%;
+  border: 1px solid var(--line);
+}
+.outings-north { position: absolute; top: .6rem; left: .65rem; }
+.outings-pin, .outings-origin {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+}
+.outings-pin {
+  display: grid;
+  place-items: center;
+  transform: translate(-50%, -50%);
+  width: 1.6rem;
+  height: 1.6rem;
+  border-radius: 50%;
+  background: var(--link);
+  color: white;
+  text-decoration: none;
+  font-weight: 650;
+}
+.outings-origin {
+  transform: translate(-100%, -100%);
+  white-space: nowrap;
+  color: var(--accent);
+  font-weight: 650;
+  padding: 0 .35rem .15rem;
+}
+.outings-origin::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  transform: translate(50%, 50%);
+  width: .55rem;
+  height: .55rem;
+  border-radius: 50%;
+  background: var(--accent);
+}
+.outings-key {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .35rem 1.6rem;
+  padding-inline-start: 1.5rem;
+  margin: .85rem 0 0;
+}
+.outings-key span { display: block; color: var(--muted); }
+.outings-key li:target { background: #e0ebe2; }
+@media (max-width: 36rem) {
+  .outings-key { grid-template-columns: 1fr; }
+  .outings-pin { width: 1.35rem; height: 1.35rem; }
+}
   </style>
 </head>
 <body>
@@ -213,6 +276,27 @@ summary { color: var(--link); cursor: pointer; }
     <span class="chapter-anchor" id="p11"></span>
     <section id="outings" class="chapter" aria-labelledby="outings-title">
       <h2 id="outings-title"><span>06</span> 從這裡去做喜歡的事</h2>
+      <figure class="outings-map" aria-labelledby="outings-map-title">
+        <figcaption id="outings-map-title"><strong>從 JR 新日本橋站看各景點</strong>。北朝上，格線間距約 1 公里，距離以直線估算。</figcaption>
+        <div class="outings-plot">
+          <span class="outings-north" aria-hidden="true">↑ 北</span>
+          <span class="outings-origin" style="--x:86%;--y:48%">JR 新日本橋站</span>
+          <a class="outings-pin" href="#outings-point-1" style="--x:55.06%;--y:6.86%" aria-label="1 東京巨蛋">1</a>
+          <a class="outings-pin" href="#outings-point-2" style="--x:6.78%;--y:83.63%" aria-label="2 明治神宮球場">2</a>
+          <a class="outings-pin" href="#outings-point-3" style="--x:75.50%;--y:91.37%" aria-label="3 王子廳">3</a>
+          <a class="outings-pin" href="#outings-point-4" style="--x:84.56%;--y:53.41%" aria-label="4 三井記念美術館">4</a>
+          <a class="outings-pin" href="#outings-point-5" style="--x:80.40%;--y:74.19%" aria-label="5 ARTIZON 美術館">5</a>
+          <a class="outings-pin" href="#outings-point-6" style="--x:64.31%;--y:31.17%" aria-label="6 神保町古書街">6</a>
+        </div>
+        <ol class="outings-key">
+          <li id="outings-point-1"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%20%E6%9D%B1%E4%BA%AC%E3%83%89%E3%83%BC%E3%83%A0">東京巨蛋</a><span>西北方 · 直線約 2.7 公里</span></li>
+          <li id="outings-point-2"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%20%E6%98%8E%E6%B2%BB%E7%A5%9E%E5%AE%AE%E9%87%8E%E7%90%83%E5%A0%B4">明治神宮球場</a><span>西方 · 直線約 5.4 公里</span></li>
+          <li id="outings-point-3"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%20%E9%8A%80%E5%BA%A7%20%E7%8E%8B%E5%AD%90%E3%83%9B%E3%83%BC%E3%83%AB%20%E9%8A%80%E5%BA%A74%E4%B8%81%E7%9B%AE7-5">王子廳</a><span>南方 · 直線約 2.1 公里</span></li>
+          <li id="outings-point-4"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%20%E4%B8%89%E4%BA%95%E8%A8%98%E5%BF%B5%E7%BE%8E%E8%A1%93%E9%A4%A8">三井記念美術館</a><span>南方 · 直線約 260 公尺</span></li>
+          <li id="outings-point-5"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%82%A2%E3%83%BC%E3%83%86%E3%82%A3%E3%82%BE%E3%83%B3%E7%BE%8E%E8%A1%93%E9%A4%A8%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA%E4%BA%AC%E6%A9%8B">ARTIZON 美術館</a><span>南方 · 直線約 1.2 公里</span></li>
+          <li id="outings-point-6"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E7%A5%9E%E7%94%B0%E7%A5%9E%E4%BF%9D%E7%94%BA%20%E5%8F%A4%E6%9B%B8%E5%BA%97%E8%A1%97%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA">神保町古書街</a><span>西北方 · 直線約 1.6 公里</span></li>
+        </ol>
+      </figure>
       <h3>看職棒</h3>
       <p>從<a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%20%E4%B8%89%E8%B6%8A%E5%89%8D%E9%A7%85" data-place="4" aria-expanded="false" aria-controls="place-panel">三越前站</a>出發，可搭半藏門線到大手町轉丸之內線，在後樂園下車去<a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%20%E6%9D%B1%E4%BA%AC%E3%83%89%E3%83%BC%E3%83%A0" data-place="43" aria-expanded="false" aria-controls="place-panel">東京巨蛋</a>。到<a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%20%E6%98%8E%E6%B2%BB%E7%A5%9E%E5%AE%AE%E9%87%8E%E7%90%83%E5%A0%B4" data-place="45" aria-expanded="false" aria-controls="place-panel">明治神宮球場</a>則可搭銀座線至外苑前。先看當天對戰表的球場欄，再到主隊或球場的官方售票頁挑座位。</p>
       <h3>聽古典音樂、看展</h3>
