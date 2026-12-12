@@ -160,6 +160,41 @@ summary { color: var(--link); cursor: pointer; }
   .outings-key { grid-template-columns: 1fr; }
   .outings-pin { width: 1.35rem; height: 1.35rem; }
 }
+.overview-maps {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 1.25rem;
+}
+.overview-map { min-width: 0; margin: .65rem 0; }
+.overview-map figcaption { min-height: 3em; }
+.overview-plot {
+  aspect-ratio: var(--map-aspect);
+  background-size: 20% 25%;
+}
+.overview-origin {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  transform: translate(-50%, -50%);
+  color: var(--accent);
+  font-size: 1.3rem;
+  line-height: 1;
+}
+.overview-key {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .2rem 1.35rem;
+}
+.overview-key .overview-key-origin {
+  grid-column: 1 / -1;
+  list-style: none;
+  margin-inline-start: -1.5rem;
+  color: var(--accent);
+  font-weight: 650;
+}
+.overview-key-origin span { display: inline; color: inherit; }
+@media (max-width: 41rem) {
+  .overview-maps { grid-template-columns: minmax(0, 1fr); }
+}
   </style>
 </head>
 <body>
@@ -189,7 +224,59 @@ summary { color: var(--link); cursor: pointer; }
     <span class="chapter-anchor" id="p02"></span>
     <section id="overview" class="chapter" aria-labelledby="overview-title">
       <h2 id="overview-title"><span>01</span> 認識日本橋</h2>
-      <p><a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=JR%20%E6%96%B0%E6%97%A5%E6%9C%AC%E6%A9%8B%E9%A7%85%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA" data-place="3" aria-expanded="false" aria-controls="place-panel">JR 新日本橋站</a>在東京都中央區，位於東京站東北側、神田站東南側。站外的江戶通東西橫過街區，往西接中央通，往南走會遇到<a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%20%E4%B8%89%E8%B6%8A%E5%89%8D%E9%A7%85" data-place="4" aria-expanded="false" aria-controls="place-panel">三越前站</a>和<a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%97%A5%E6%9C%AC%E6%A9%8B%20%E6%A9%8B%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B%E5%B7%9D" data-place="6" aria-expanded="false" aria-controls="place-panel">日本橋</a>。日本橋也用作街區名稱，室町、本町與人形町的地址都能見到這個前綴。</p>
+      <p>日本橋位於<strong>東京都心偏東的中央區</strong>，在皇居以東、銀座以北。以本站的公共起點 <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=JR%20%E6%96%B0%E6%97%A5%E6%9C%AC%E6%A9%8B%E9%A7%85%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA" data-place="3" aria-expanded="false" aria-controls="place-panel">JR 新日本橋站</a>來看，東京站在西南、神田站在西北，上野與淺草則在更北邊。從東京站搭 JR 總武快速線，下一站就是新日本橋站。</p>
+      <div class="overview-maps">
+        <figure class="outings-map overview-map" aria-labelledby="tokyo-map-title">
+          <figcaption id="tokyo-map-title"><strong>日本橋在東京都心的位置</strong>。星號標出日本橋一帶的公共起點</figcaption>
+          <div class="outings-plot overview-plot" style="--map-aspect:1.332">
+            <span class="outings-north" aria-hidden="true">↑ 北</span>
+            <span class="overview-origin" style="--x:72.49%;--y:49.35%" aria-label="JR 新日本橋站">★</span>
+            <a class="outings-pin" href="#tokyo-map-point-1" style="--x:12.44%;--y:46.80%" aria-label="1 新宿站">1</a>
+            <a class="outings-pin" href="#tokyo-map-point-2" style="--x:13.50%;--y:90.67%" aria-label="2 澀谷站">2</a>
+            <a class="outings-pin" href="#tokyo-map-point-3" style="--x:58.21%;--y:53.73%" aria-label="3 皇居東御苑">3</a>
+            <a class="outings-pin" href="#tokyo-map-point-4" style="--x:65.93%;--y:59.47%" aria-label="4 東京站">4</a>
+            <a class="outings-pin" href="#tokyo-map-point-5" style="--x:65.61%;--y:72.93%" aria-label="5 銀座站">5</a>
+            <a class="outings-pin" href="#tokyo-map-point-6" style="--x:75.04%;--y:16.27%" aria-label="6 上野站">6</a>
+            <a class="outings-pin" href="#tokyo-map-point-7" style="--x:91.63%;--y:20.27%" aria-label="7 淺草站">7</a>
+          </div>
+          <ol class="outings-key overview-key">
+            <li class="overview-key-origin"><span aria-hidden="true">★</span> JR 新日本橋站</li>
+            <li id="tokyo-map-point-1" value="1"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%96%B0%E5%AE%BF%E9%A7%85%20%E6%9D%B1%E4%BA%AC%E9%83%BD">新宿站</a></li>
+            <li id="tokyo-map-point-2"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%B8%8B%E8%B0%B7%E9%A7%85%20%E6%9D%B1%E4%BA%AC%E9%83%BD">澀谷站</a></li>
+            <li id="tokyo-map-point-3"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E7%9A%87%E5%B1%85%E6%9D%B1%E5%BE%A1%E8%8B%91%20%E6%9D%B1%E4%BA%AC%E9%83%BD">皇居東御苑</a></li>
+            <li id="tokyo-map-point-4"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%E9%A7%85%20%E6%9D%B1%E4%BA%AC%E9%83%BD">東京站</a></li>
+            <li id="tokyo-map-point-5"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%8A%80%E5%BA%A7%E9%A7%85%20%E6%9D%B1%E4%BA%AC%E9%83%BD">銀座站</a></li>
+            <li id="tokyo-map-point-6"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E4%B8%8A%E9%87%8E%E9%A7%85%20JR%20%E6%9D%B1%E4%BA%AC%E9%83%BD">上野站</a></li>
+            <li id="tokyo-map-point-7"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%B5%85%E8%8D%89%E9%A7%85%20%E6%9D%B1%E4%BA%AC%E3%83%A1%E3%83%88%E3%83%AD">淺草站</a></li>
+          </ol>
+        </figure>
+        <figure class="outings-map overview-map" aria-labelledby="local-map-title">
+          <figcaption id="local-map-title"><strong>新日本橋站周邊</strong>。從車站辨認室町、本町、河岸與人形町</figcaption>
+          <div class="outings-plot overview-plot" style="--map-aspect:1.244">
+            <span class="outings-north" aria-hidden="true">↑ 北</span>
+            <span class="overview-origin" style="--x:53.71%;--y:37.56%" aria-label="JR 新日本橋站">★</span>
+            <a class="outings-pin" href="#local-map-point-1" style="--x:20.82%;--y:85.00%" aria-label="1 東京站">1</a>
+            <a class="outings-pin" href="#local-map-point-2" style="--x:40.00%;--y:20.63%" aria-label="2 神田站">2</a>
+            <a class="outings-pin" href="#local-map-point-3" style="--x:51.39%;--y:49.06%" aria-label="3 室町・三越前站">3</a>
+            <a class="outings-pin" href="#local-map-point-4" style="--x:55.22%;--y:68.19%" aria-label="4 日本橋（橋梁）">4</a>
+            <a class="outings-pin" href="#local-map-point-5" style="--x:62.86%;--y:46.25%" aria-label="5 本町">5</a>
+            <a class="outings-pin" href="#local-map-point-6" style="--x:76.73%;--y:29.75%" aria-label="6 大傳馬町">6</a>
+            <a class="outings-pin" href="#local-map-point-7" style="--x:86.86%;--y:54.19%" aria-label="7 人形町站">7</a>
+          </div>
+          <ol class="outings-key overview-key">
+            <li class="overview-key-origin"><span aria-hidden="true">★</span> JR 新日本橋站</li>
+            <li id="local-map-point-1" value="1"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%E9%A7%85%20%E4%B8%B8%E3%81%AE%E5%86%85%20%E6%9D%B1%E4%BA%AC%E9%83%BD">東京站</a></li>
+            <li id="local-map-point-2"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E7%A5%9E%E7%94%B0%E9%A7%85%20JR%20%E6%9D%B1%E4%BA%AC%E9%83%BD">神田站</a></li>
+            <li id="local-map-point-3"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E4%B8%89%E8%B6%8A%E5%89%8D%E9%A7%85%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA">室町・三越前站</a></li>
+            <li id="local-map-point-4"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%97%A5%E6%9C%AC%E6%A9%8B%20%E6%A9%8B%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA">日本橋（橋梁）</a></li>
+            <li id="local-map-point-5"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%97%A5%E6%9C%AC%E6%A9%8B%E6%9C%AC%E7%94%BA%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA">本町</a></li>
+            <li id="local-map-point-6"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%97%A5%E6%9C%AC%E6%A9%8B%E5%A4%A7%E4%BC%9D%E9%A6%AC%E7%94%BA%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA">大傳馬町</a></li>
+            <li id="local-map-point-7"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E4%BA%BA%E5%BD%A2%E7%94%BA%E9%A7%85%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA">人形町站</a></li>
+          </ol>
+        </figure>
+      </div>
+      <p class="source">兩張圖均以北為上，標示公共車站與地標的相對位置。<a href="https://www.gotokyo.org/en/destinations/central-tokyo/nihombashi/">GO TOKYO｜日本橋交通與街區介紹</a></p>
+      <p>走到地面後，江戶通東西橫過街區。往西可接中央通，向南經<a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%20%E4%B8%89%E8%B6%8A%E5%89%8D%E9%A7%85" data-place="4" aria-expanded="false" aria-controls="place-panel">三越前站</a>和三越本店，抵達<a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%97%A5%E6%9C%AC%E6%A9%8B%20%E6%A9%8B%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B%E5%B7%9D" data-place="6" aria-expanded="false" aria-controls="place-panel">跨越日本橋川的石橋</a>。「日本橋」也是周邊街區的統稱，室町、本町與人形町的地址都能見到這個前綴。</p>
       <p>從車站往西南，沿中央通看三越和三井本館；往南到橋上看河岸；往東沿江戶通進入本町，再轉向大傳馬町與人形町。三段可以分開走。想先拿街區地圖，可以到<a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%97%A5%E6%9C%AC%E6%A9%8B%E6%A1%88%E5%86%85%E6%89%80%20COREDO%E5%AE%A4%E7%94%BA1%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA" data-place="1" aria-expanded="false" aria-controls="place-panel">日本橋案內所</a>，它位於 COREDO 室町 1 地下一樓。</p>
       <a class="back" href="#contents">回章節目錄 ↑</a>
     </section>
