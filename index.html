@@ -78,7 +78,23 @@ button { font: inherit; min-height: 44px; padding: .3rem .65rem; border: 1px sol
 .hero img { height: auto; aspect-ratio: auto; }
 details { margin: .7rem 0; }
 summary { color: var(--link); cursor: pointer; }
-.illustration figure { margin-top: .6rem; }
+.chapter-images {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .85rem 1rem;
+  margin: 1.25rem 0;
+}
+.chapter-images figure { min-width: 0; margin: 0; }
+.chapter-images img {
+  aspect-ratio: 3 / 2;
+  height: auto;
+  object-fit: contain;
+  background: #efe8da;
+}
+.chapter-images figcaption strong { color: var(--accent); }
+@media (max-width: 36rem) {
+  .chapter-images { grid-template-columns: 1fr; }
+}
 .chapter-anchor { display: block; }
 #place-map { display: block; width: 100%; height: 16rem; margin-top: .5rem; border: 0; }
   </style>
@@ -119,6 +135,16 @@ summary { color: var(--link); cursor: pointer; }
       <h2 id="muromachi-title"><span>02</span> 室町與三井</h2>
       <h3>室町：百貨公司與銀行的共同起點</h3>
       <p><a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%97%A5%E6%9C%AC%E6%A9%8B%E4%B8%89%E8%B6%8A%E6%9C%AC%E5%BA%97%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA" data-place="5" aria-expanded="false" aria-controls="place-panel">日本橋三越本店</a>和<a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%20%E4%B8%89%E4%BA%95%E6%9C%AC%E9%A4%A8" data-place="25" aria-expanded="false" aria-controls="place-panel">三井本館</a>相鄰，背後有一段共同的商業歷史。1673 年，三井高利在江戶本町創立越後屋吳服店，後來遷到室町一帶。今天沿中央通散步，可以從百貨公司的食品與商品，走到銀行建築和收藏日本美術的展館，在幾個街口之間看見三井事業留下的不同面貌。</p>
+      <div class="chapter-images">
+        <figure>
+          <img src="assets/watercolor-echigoya.jpg" alt="江戶日本橋的吳服商量布、售布情境" width="1200" height="800" loading="lazy" decoding="async">
+          <figcaption><strong>AI 水彩插畫</strong>　江戶日本橋的吳服商量布、售布情境。</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/mitsukoshi.jpg" alt="中央通旁的日本橋三越本店" width="1200" height="815" loading="lazy" decoding="async">
+          <figcaption><strong>實景照片</strong>　中央通旁的日本橋三越本店。<br><a href="https://commons.wikimedia.org/wiki/File:Mitsukoshi_Nihonbashi_main_store_5.jpg">Kakidai・圖源</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>（縮放）</figcaption>
+        </figure>
+      </div>
       <p>三井本館於 1929 年竣工，臨街的大柱列是辨認建築的線索。<a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%20%E4%B8%89%E4%BA%95%E8%A8%98%E5%BF%B5%E7%BE%8E%E8%A1%93%E9%A4%A8" data-place="26" aria-expanded="false" aria-controls="place-panel">三井記念美術館</a>位於本館七樓，參觀入口在相鄰的日本橋三井塔一樓中庭。三越本店入口可看到獅像，地下食品樓層則有和菓子、便當與麵包。</p>
       <p>穿過中央通，往 COREDO 室町的巷道走，會看到<a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%20%E7%A6%8F%E5%BE%B3%E7%A5%9E%E7%A4%BE%20%E6%97%A5%E6%9C%AC%E6%A9%8B" data-place="53" aria-expanded="false" aria-controls="place-panel">福德神社</a>的鳥居。神社旁的福德之森有步道與座位，從百貨公司走過來可以在這裡稍作停留。</p>
       <a class="source" href="https://www.mitsui-museum.jp/overview/overview.html">三井記念美術館｜沿革與建築</a>
@@ -130,6 +156,16 @@ summary { color: var(--link); cursor: pointer; }
       <h2 id="river-title"><span>03</span> 日本橋與河岸</h2>
       <h3>日本橋：道路與水路交會的地方</h3>
       <p>江戶時代，<a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%97%A5%E6%9C%AC%E6%A9%8B%20%E6%A9%8B%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B%E5%B7%9D" data-place="6" aria-expanded="false" aria-controls="place-panel">日本橋</a>是五街道的起點，橋旁也聚集了魚貨交易。船將貨物運到河岸，商販再把它們送進城市各處。今天走上橋，可以留意橋梁雕刻、河道與兩岸建築，再對照廣重筆下的日本橋，看看市場、船隻與街道曾經如何連在一起。</p>
+      <div class="chapter-images">
+        <figure>
+          <img src="assets/watercolor-river.jpg" alt="江戶日本橋木橋與魚河岸卸貨情境" width="1200" height="800" loading="lazy" decoding="async">
+          <figcaption><strong>AI 水彩插畫</strong>　江戶日本橋木橋與魚河岸卸貨情境。</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/bridge-detail.jpg" alt="從河岸望向日本橋的石拱與橋欄" width="1200" height="900" loading="lazy" decoding="async">
+          <figcaption><strong>實景照片</strong>　從河岸望向日本橋的石拱與橋欄。<br><a href="https://commons.wikimedia.org/wiki/File:Nihonbashi_12.jpg">Aimaimyi・圖源</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>（縮放）</figcaption>
+        </figure>
+      </div>
       <p>現存石橋於 1911 年完成，橋上的麒麟像與道路元標都是觀察的重點。五街道包括東海道、中山道、甲州街道、日光街道和奧州街道。從橋北端朝江戶橋望去，是江戶魚河岸所在的方向。<a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%97%A5%E6%9C%AC%E6%A9%8B%E9%AD%9A%E5%B8%82%E5%A0%B4%E7%99%BA%E7%A5%A5%E3%81%AE%E5%9C%B0%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA" data-place="27" aria-expanded="false" aria-controls="place-panel">日本橋魚市場發祥之地碑</a>可以和現存河道一起看。關東大震災後，市場轉往他處，築地市場於 1935 年開場，2018 年中央批發市場遷往豐洲。</p>
       <p>歌川廣重《東海道五十三次》的〈日本橋 朝之景〉畫出過橋的隊伍和提著魚貨的商販。站在現今石橋上對照，可以看出橋在道路與魚貨運送中各自扮演的角色。</p>
       <a class="source" href="https://www.chuo-kanko.or.jp/pages/first-story-map">中央區觀光協會｜日本橋與魚市場舊址</a>
@@ -142,7 +178,23 @@ summary { color: var(--link); cursor: pointer; }
       <h3>人形町：從戲院街走到小說場景</h3>
       <p>人形町的名字與江戶時代的人形淨瑠璃、戲院及製作人偶的工匠有關。今天來到這裡，可以沿<a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E4%BA%BA%E5%BD%A2%E7%94%BA%E9%80%9A%E3%82%8A%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B%E4%BA%BA%E5%BD%A2%E7%94%BA" data-place="59" aria-expanded="false" aria-controls="place-panel">人形町通</a>和<a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%20%E4%BA%BA%E5%BD%A2%E7%94%BA%20%E7%94%98%E9%85%92%E6%A8%AA%E4%B8%81" data-place="40" aria-expanded="false" aria-controls="place-panel">甘酒橫丁</a>散步，認識街名、傳統店家與地方飲食。看過阿部寬《新參者》的人，也能從劇中的商店與人物故事，找到認識街區的另一個入口。</p>
       <p>從江戶通向東走到<a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E8%80%95%E6%9B%B8%E5%A0%82%E8%B7%A1%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B%E5%A4%A7%E4%BC%9D%E9%A6%AC%E7%94%BA" data-place="38" aria-expanded="false" aria-controls="place-panel">耕書堂舊址說明牌</a>，可以讀到出版人蔦屋重三郎的經歷。他於 1783 年把經營據點移到當時的通油町，出版書籍與浮世繪。再往人形町走，昔日的堺町與葺屋町曾聚集歌舞伎與人形淨瑠璃的劇場，觀眾、表演者與工匠一起支撐了街區的生意。</p>
-      <p>沿甘酒橫丁找<a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%20%E4%BA%BA%E5%BD%A2%E7%94%BA%20%E6%9F%B3%E5%B1%8B%20%E3%81%9F%E3%81%84%E7%84%BC%E3%81%8D" data-place="41" aria-expanded="false" aria-controls="place-panel">柳屋</a>的鯛魚燒，再轉往<a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%20%E6%97%A5%E6%9C%AC%E6%A9%8B%20%E6%B0%B4%E5%A4%A9%E5%AE%AE%20%E7%A5%9E%E7%A4%BE" data-place="42" aria-expanded="false" aria-controls="place-panel">水天宮</a>。這一帶也適合拿著 TBS 的《新參者》取景地圖散步，從劇中出現的人形燒與煎餅店認識商店街。</p>
+      <div class="chapter-images">
+        <figure>
+          <img src="assets/watercolor-ningyocho.jpg" alt="江戶人形淨瑠璃戲院的後台情境" width="1200" height="800" loading="lazy" decoding="async">
+          <figcaption><strong>AI 水彩插畫</strong>　江戶人形淨瑠璃戲院的後台情境。</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/amazake.jpg" alt="甘酒橫丁街道實景（2014 年）" width="1050" height="784" loading="lazy" decoding="async">
+          <figcaption><strong>實景照片</strong>　甘酒橫丁街道實景（2014 年）。<br><a href="https://commons.wikimedia.org/wiki/File:Amazake_yokocho_street_overview_2014.jpg">Kentin・圖源</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>（縮放）</figcaption>
+        </figure>
+      </div>
+      <p>沿甘酒橫丁找<a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%20%E4%BA%BA%E5%BD%A2%E7%94%BA%20%E6%9F%B3%E5%B1%8B%20%E3%81%9F%E3%81%84%E7%84%BC%E3%81%8D" data-place="41" aria-expanded="false" aria-controls="place-panel">柳屋</a>的鯛魚燒，再轉往<a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%20%E6%97%A5%E6%9C%AC%E6%A9%8B%20%E6%B0%B4%E5%A4%A9%E5%AE%AE%20%E7%A5%9E%E7%A4%BE" data-place="42" aria-expanded="false" aria-controls="place-panel">水天宮</a>。這一帶也適合拿著 TBS 的《新參者》取景地圖散步，從劇中出現的人形燒與煎餅店認識商店街。TBS 的取景地圖也收錄了<a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E9%87%8D%E7%9B%9B%E6%B0%B8%E4%BF%A1%E5%A0%82%20%E6%9C%AC%E5%BA%97%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B%E4%BA%BA%E5%BD%A2%E7%94%BA" data-place="66" aria-expanded="false" aria-controls="place-panel">重盛永信堂</a>。</p>
+      <div class="chapter-images">
+        <figure>
+          <img src="assets/shigemori.jpg" alt="人形町重盛永信堂本店外觀（2014 年）" width="1050" height="946" loading="lazy" decoding="async">
+          <figcaption><strong>實景照片</strong>　《新參者》取景地重盛永信堂本店外觀（2014 年攝影）。<br><a href="https://commons.wikimedia.org/wiki/File:Shigemori_eishindo_head_store_ningyocho_2014.jpg">Kentin・圖源</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>（縮放）</figcaption>
+        </figure>
+      </div>
       <a class="source" href="https://www.chuo-kanko.or.jp/pages/juzaburo-tsutaya">中央區觀光協會｜蔦屋重三郎與耕書堂</a>
       <a class="source" href="https://www.ningyocho.or.jp/contents/charm/history.html">人形町商店街｜地方歷史</a>
       <a class="source" href="https://www.tbs.co.jp/shinzanmono/map/index-j.html">TBS｜《新參者》取景地圖</a>
@@ -364,7 +416,15 @@ const places = {
     "name": "甘酒橫丁",
     "query": "東京 人形町 甘酒横丁",
     "map": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%20%E4%BA%BA%E5%BD%A2%E7%94%BA%20%E7%94%98%E9%85%92%E6%A8%AA%E4%B8%81",
-    "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=35.68510,139.78338"
+    "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=35.68510,139.78338",
+    "photos": [
+      [
+        "assets/amazake.jpg",
+        "甘酒橫丁街道實景（2014 年）",
+        "Kentin · CC BY-SA 4.0（縮放）",
+        "https://commons.wikimedia.org/wiki/File:Amazake_yokocho_street_overview_2014.jpg"
+      ]
+    ]
   },
   "38": {
     "name": "耕書堂舊址",
@@ -552,6 +612,25 @@ const places = {
     "name": "新日本橋站周邊自助洗衣",
     "query": "コインランドリー JR新日本橋駅 周辺 東京都中央区",
     "map": "https://www.google.com/maps/search/?api=1&query=%E3%82%B3%E3%82%A4%E3%83%B3%E3%83%A9%E3%83%B3%E3%83%89%E3%83%AA%E3%83%BC%20JR%E6%96%B0%E6%97%A5%E6%9C%AC%E6%A9%8B%E9%A7%85%20%E5%91%A8%E8%BE%BA%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA"
+  },
+  "66": {
+    "name": "重盛永信堂本店",
+    "query": "重盛永信堂 本店 東京都中央区日本橋人形町",
+    "map": "https://www.google.com/maps/search/?api=1&query=%E9%87%8D%E7%9B%9B%E6%B0%B8%E4%BF%A1%E5%A0%82%20%E6%9C%AC%E5%BA%97%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B%E4%BA%BA%E5%BD%A2%E7%94%BA",
+    "official": [
+      [
+        "TBS《新參者》取景地圖",
+        "https://www.tbs.co.jp/shinzanmono/map/index-j.html"
+      ]
+    ],
+    "photos": [
+      [
+        "assets/shigemori.jpg",
+        "人形町重盛永信堂本店外觀（2014 年）",
+        "Kentin · CC BY-SA 4.0（縮放）",
+        "https://commons.wikimedia.org/wiki/File:Shigemori_eishindo_head_store_ningyocho_2014.jpg"
+      ]
+    ]
   }
 };
 
