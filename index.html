@@ -197,6 +197,15 @@ summary { color: var(--link); cursor: pointer; }
 }
 .food-stop { margin: 1.25rem 0 .2rem; line-height: 1.55; }
 .food-stop span, .food-meta { color: var(--muted); font: .9rem/1.65 system-ui, sans-serif; }
+.bay-map { margin: 1rem 0 1.5rem; }
+.bay-map a:has(img) { display: block; cursor: zoom-in; }
+.bay-map img { height: auto; border: 1px solid var(--line); }
+.bay-map .bay-map-mobile { display: none; }
+@media (max-width: 40rem) {
+  .bay-map a.bay-map-full { display: none; }
+  .bay-map .bay-map-mobile { display: grid; gap: .85rem; }
+  .bay-map-mobile a:nth-child(2) { width: min(100%, 22rem); justify-self: center; }
+}
   </style>
 </head>
 <body>
@@ -226,6 +235,28 @@ summary { color: var(--link); cursor: pointer; }
     <span class="chapter-anchor" id="p02"></span>
     <section id="overview" class="chapter" aria-labelledby="overview-title">
       <h2 id="overview-title"><span>01</span> 認識日本橋</h2>
+      <figure class="bay-map">
+        <a class="bay-map-full" href="assets/Tokyo-Bay-Nihonbashi.png" target="_blank" rel="noopener" aria-label="開啟完整雙圖放大">
+          <img src="assets/Tokyo-Bay-Nihonbashi.png" width="2340" height="1620" alt="左圖為日本橋、東京灣與橫濱；右圖放大日本橋川、隅田川與東京灣的連接。">
+        </a>
+        <div class="bay-map-mobile">
+          <a href="assets/Tokyo-Bay-bay.png" target="_blank" rel="noopener" aria-label="放大東京灣地理圖">
+            <img src="assets/Tokyo-Bay-bay.png" width="1254" height="1438" alt="日本橋、東京灣、橫濱和浦賀水道的地理關係。">
+          </a>
+          <a href="assets/Tokyo-Bay-river.png" target="_blank" rel="noopener" aria-label="放大日本橋附近河道圖">
+            <img src="assets/Tokyo-Bay-river.png" width="586" height="1058" alt="JR 新日本橋站在日本橋川北側，河道匯入隅田川後流向東京灣。">
+          </a>
+        </div>
+        <figcaption>地理關係示意圖，海岸線已簡化；右側河道圖非等比例，非導航用途。<br>
+          <a href="assets/Tokyo-Bay-Nihonbashi.png" target="_blank" rel="noopener">開啟完整雙圖放大</a> ·
+          <a href="assets/Tokyo-Bay-Nihonbashi.png" download>下載原圖 PNG</a> ·
+          <a href="assets/Tokyo-Bay-Nihonbashi.svg" download>下載原圖 SVG</a>
+        </figcaption>
+      </figure>
+      <h3>左圖｜日本橋、東京灣與橫濱</h3>
+      <p><a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%97%A5%E6%9C%AC%E6%A9%8B%20%E6%A9%8B%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B%E5%B7%9D" data-place="6" aria-expanded="false" aria-controls="place-panel">日本橋</a>位於東京市中心、<a class="loc" href="https://www.google.com/maps/@35.48,139.82,10z" data-place="75" aria-expanded="false" aria-controls="place-panel">東京灣</a>北側。沿海灣西岸往南，依序可以認識<a class="loc" href="https://www.google.com/maps/@35.621,139.785,12z" data-place="76" aria-expanded="false" aria-controls="place-panel">東京港</a>、<a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%20%E7%BE%BD%E7%94%B0%E7%A9%BA%E6%B8%AF%20%E7%AC%AC3%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB" data-place="13" aria-expanded="false" aria-controls="place-panel">羽田機場</a>、<a class="loc" href="https://www.google.com/maps/@35.51,139.75,12z" data-place="77" aria-expanded="false" aria-controls="place-panel">川崎</a>與<a class="loc" href="https://www.google.com/maps/@35.45,139.66,12z" data-place="78" aria-expanded="false" aria-controls="place-panel">橫濱</a>；東側則是<a class="loc" href="https://www.google.com/maps/@35.602,140.10,12z" data-place="79" aria-expanded="false" aria-controls="place-panel">千葉</a>與<a class="loc" href="https://www.google.com/maps/@35.236,140.05,9z" data-place="80" aria-expanded="false" aria-controls="place-panel">房總半島</a>。<a class="loc" href="https://www.google.com/maps/@35.48,139.82,10z" data-place="75" aria-expanded="false" aria-controls="place-panel">東京灣</a>往南經<a class="loc" href="https://www.google.com/maps/@35.238,139.79,11z" data-place="81" aria-expanded="false" aria-controls="place-panel">浦賀水道</a>連接<a class="loc" href="https://www.google.com/maps/@34,141,6z" data-place="82" aria-expanded="false" aria-controls="place-panel">太平洋</a>。<a class="loc" href="https://www.google.com/maps/@35.45,139.66,12z" data-place="78" aria-expanded="false" aria-controls="place-panel">橫濱港</a>與<a class="loc" href="https://www.google.com/maps/@35.621,139.785,12z" data-place="76" aria-expanded="false" aria-controls="place-panel">東京港</a>面向同一片<a class="loc" href="https://www.google.com/maps/@35.48,139.82,10z" data-place="75" aria-expanded="false" aria-controls="place-panel">東京灣</a>。</p>
+      <h3>右圖｜日本橋附近的河道</h3>
+      <p><a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=JR%20%E6%96%B0%E6%97%A5%E6%9C%AC%E6%A9%8B%E9%A7%85%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA" data-place="3" aria-expanded="false" aria-controls="place-panel">JR 新日本橋站</a>在<a class="loc" href="https://www.google.com/maps/@35.688,139.770,14z" data-place="83" aria-expanded="false" aria-controls="place-panel">日本橋川</a>北側。「<a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%97%A5%E6%9C%AC%E6%A9%8B%20%E6%A9%8B%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B%E5%B7%9D" data-place="6" aria-expanded="false" aria-controls="place-panel">日本橋</a>」這座橋橫跨<a class="loc" href="https://www.google.com/maps/@35.688,139.770,14z" data-place="83" aria-expanded="false" aria-controls="place-panel">日本橋川</a>，河道往東匯入<a class="loc" href="https://www.google.com/maps/@35.697,139.799,12z" data-place="84" aria-expanded="false" aria-controls="place-panel">隅田川</a>，再向南通往<a class="loc" href="https://www.google.com/maps/@35.48,139.82,10z" data-place="75" aria-expanded="false" aria-controls="place-panel">東京灣</a>。右圖放大呈現這段連接關係，並未按照實際距離比例繪製。</p>
       <p>日本橋位於<strong>東京都心偏東的中央區</strong>，在皇居以東、銀座以北。以本站的公共起點 <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=JR%20%E6%96%B0%E6%97%A5%E6%9C%AC%E6%A9%8B%E9%A7%85%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA" data-place="3" aria-expanded="false" aria-controls="place-panel">JR 新日本橋站</a>來看，東京站在西南、神田站在西北，上野與淺草則在更北邊。從東京站搭 JR 總武快速線，下一站就是新日本橋站。</p>
       <div class="overview-maps">
         <figure class="outings-map overview-map" aria-labelledby="tokyo-map-title">
@@ -798,6 +829,10 @@ const places = {
       [
         "羽田機場｜鐵路",
         "https://tokyo-haneda.com/access/train/index.html"
+      ],
+      [
+        "羽田機場｜航廈照片與設施",
+        "https://tokyo-haneda.com/floor/terminal3/index.html"
       ]
     ]
   },
@@ -1012,6 +1047,165 @@ const places = {
       ]
     ],
     "note": "三越本館地下 1 樓。從 JR 新日本橋站改札口出發，沿地下通道往東京 Metro 三越前站，循「日本橋三越本店」指標到本館 B1。入館後找熟食與便當區。街景以地面入口附近為準。"
+  },
+  "75": {
+    "name": "東京灣",
+    "query": "東京湾",
+    "map": "https://www.google.com/maps/@35.48,139.82,10z",
+    "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=35.62912,139.77634",
+    "mapCenter": "35.48,139.82",
+    "mapZoom": 10,
+    "streetName": "台場海濱公園",
+    "official": [
+      [
+        "岸邊或沿線實景照片",
+        "https://www.gotokyo.org/en/spot/39/index.html"
+      ]
+    ]
+  },
+  "76": {
+    "name": "東京港",
+    "query": "東京港",
+    "map": "https://www.google.com/maps/@35.621,139.785,12z",
+    "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=35.65455,139.76291",
+    "mapCenter": "35.621,139.785",
+    "mapZoom": 12,
+    "streetName": "竹芝客船碼頭",
+    "official": [
+      [
+        "岸邊或沿線實景照片",
+        "https://www.gotokyo.org/en/story/walks-and-tours/waterfront/exploring-seaside-charms/index.html"
+      ]
+    ]
+  },
+  "77": {
+    "name": "川崎",
+    "query": "川崎市 東京湾沿岸",
+    "map": "https://www.google.com/maps/@35.51,139.75,12z",
+    "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=35.49590,139.76410",
+    "mapCenter": "35.51,139.75",
+    "mapZoom": 12,
+    "streetName": "東扇島東公園",
+    "official": [
+      [
+        "岸邊或沿線實景照片",
+        "https://www.city.kawasaki.jp/580/page/0000184956.html"
+      ]
+    ]
+  },
+  "78": {
+    "name": "橫濱港",
+    "query": "横浜港",
+    "map": "https://www.google.com/maps/@35.45,139.66,12z",
+    "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=35.45074,139.64471",
+    "mapCenter": "35.45,139.66",
+    "mapZoom": 12,
+    "streetName": "橫濱港大棧橋入口",
+    "official": [
+      [
+        "岸邊或沿線實景照片",
+        "https://osanbashi.jp/about/architecture"
+      ]
+    ]
+  },
+  "79": {
+    "name": "千葉",
+    "query": "千葉市 千葉港",
+    "map": "https://www.google.com/maps/@35.602,140.10,12z",
+    "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=35.60036,140.10332",
+    "mapCenter": "35.602,140.10",
+    "mapZoom": 12,
+    "streetName": "千葉港塔公園入口",
+    "official": [
+      [
+        "岸邊或沿線實景照片",
+        "https://maruchiba.jp/spot/detail_10116.html"
+      ]
+    ]
+  },
+  "80": {
+    "name": "房總半島",
+    "query": "房総半島",
+    "map": "https://www.google.com/maps/@35.236,140.05,9z",
+    "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=35.16691,139.81910",
+    "mapCenter": "35.236,140.05",
+    "mapZoom": 9,
+    "streetName": "金谷港公共碼頭入口",
+    "official": [
+      [
+        "岸邊或沿線實景照片",
+        "https://www.pref.chiba.lg.jp/shizen/choubou/fureai/michi-26.html"
+      ]
+    ]
+  },
+  "81": {
+    "name": "浦賀水道",
+    "query": "浦賀水道",
+    "map": "https://www.google.com/maps/@35.238,139.79,11z",
+    "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=35.25770,139.73995",
+    "mapCenter": "35.238,139.79",
+    "mapZoom": 11,
+    "streetName": "觀音崎公園入口",
+    "official": [
+      [
+        "岸邊或沿線實景照片",
+        "https://www.pref.kanagawa.jp/osirase/0602/feelshonan/sightseeing/3685/index.html"
+      ]
+    ]
+  },
+  "82": {
+    "name": "太平洋",
+    "query": "太平洋 日本沖",
+    "map": "https://www.google.com/maps/@34,141,6z",
+    "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=35.25770,139.73995",
+    "mapCenter": "34,141",
+    "mapZoom": 6,
+    "streetName": "觀音崎公園入口（東京灣口一側）",
+    "official": [
+      [
+        "岸邊或沿線實景照片",
+        "https://www.pref.kanagawa.jp/osirase/0602/feelshonan/sightseeing/3685/index.html"
+      ]
+    ],
+    "note": "地圖涵蓋日本近海；觀音崎可從岸上眺望浦賀水道。"
+  },
+  "83": {
+    "name": "日本橋川",
+    "query": "日本橋川",
+    "map": "https://www.google.com/maps/@35.688,139.770,14z",
+    "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=35.68425,139.77450",
+    "mapCenter": "35.688,139.770",
+    "mapZoom": 14,
+    "streetName": "日本橋北端",
+    "official": [
+      [
+        "岸邊或沿線實景照片",
+        "https://www.kensetsu.metro.tokyo.lg.jp/river/kankyo/ikimono/river/river_suikei_arakawa/river_nihonbashigawa"
+      ]
+    ],
+    "photos": [
+      [
+        "assets/bridge-detail.jpg",
+        "從河岸望向日本橋的石拱與橋欄",
+        "Aimaimyi · CC BY-SA 3.0（縮放）",
+        "https://commons.wikimedia.org/wiki/File:Nihonbashi_12.jpg"
+      ]
+    ]
+  },
+  "84": {
+    "name": "隅田川",
+    "query": "隅田川 東京",
+    "map": "https://www.google.com/maps/@35.697,139.799,12z",
+    "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=35.67665,139.78978",
+    "mapCenter": "35.697,139.799",
+    "mapZoom": 12,
+    "streetName": "永代橋西端",
+    "official": [
+      [
+        "岸邊或沿線實景照片",
+        "https://www.kensetsu.metro.tokyo.lg.jp/river/kankyo/ikimono/river/river_suikei_arakawa/river_sumidagawa"
+      ]
+    ]
   }
 };
 
@@ -1072,7 +1266,9 @@ document.addEventListener('keydown', event => {
 
 mapPreview.addEventListener('toggle', () => {
   if (!mapPreview.open || !activeLink) return;
-  const query = new URLSearchParams({ q: places[activeLink.dataset.place].query, hl: 'zh-TW', output: 'embed' });
+  const place = places[activeLink.dataset.place];
+  const query = new URLSearchParams({ q: place.mapCenter ?? place.query, hl: 'zh-TW', output: 'embed' });
+  if (place.mapZoom) query.set('z', place.mapZoom);
   mapFrame.src = 'https://www.google.com/maps?' + query;
 });
 
@@ -1087,8 +1283,8 @@ function openPlace(link) {
   note.hidden = !place.note;
 
   const links = [externalLink('Google 地圖', place.map)];
-  if (place.street) links.push(externalLink('附近街景', place.street));
-  if (link.dataset.place !== '3' && place.street) {
+  if (place.street) links.push(externalLink(place.streetName ? `街景｜${place.streetName}附近` : '附近街景', place.street));
+  if (link.dataset.place !== '3' && place.street && !place.mapCenter) {
     const query = new URLSearchParams({
       api: '1',
       origin: places[3].query,
