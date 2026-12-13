@@ -260,6 +260,11 @@ summary { color: var(--link); cursor: pointer; }
 .shopping-map { width: min(100%, 44rem); }
 .shopping-map img, .shopping-photos img { aspect-ratio: auto; }
 .shopping-photos { align-items: start; }
+.campus-subtitle { margin: -.3rem 0 .75rem; color: var(--muted); font: .9rem/1.6 system-ui, sans-serif; }
+.campus-transit { padding-inline-start: 1.3rem; }
+.campus-points { font-size: .95rem; }
+.campus-visit { margin: 1.4rem 0; padding: .8rem 1rem; background: #f0eadd; border-left: 3px solid var(--link); }
+.campus-visit h4, .campus-visit p:last-child { margin: 0; }
   </style>
 </head>
 <body>
@@ -646,6 +651,7 @@ summary { color: var(--link); cursor: pointer; }
         <a href="#baseball">棒球</a>
         <a href="#concert-halls">音樂廳</a>
         <a href="#jimbocho-books-coffee">神保町</a>
+        <a href="#hongo-campus">東京大學</a>
         <a href="#tokyo-shopping">服飾、可愛小物與角色商品</a>
       </nav>
       <figure class="outings-map" aria-labelledby="outings-map-title">
@@ -826,6 +832,76 @@ summary { color: var(--link); cursor: pointer; }
         <p><strong>故事舞台</strong>　北鎌倉。</p>
         <p class="hall-links"><a href="https://www.fujitv.co.jp/b_hp/biblia/">富士電視台官方介紹與節目主視覺</a></p>
       </article>
+      <section class="campus-guide" aria-labelledby="hongo-campus">
+        <h3 id="hongo-campus">東京大學｜本鄉校區散步</h3>
+        <p class="campus-subtitle" lang="en">The University of Tokyo · Hongo Campus</p>
+        <p>想看看東京大學的校園，可以選本鄉校區。安田講堂、銀杏大道、三四郎池與赤門都在這裡，適合留 1～2 小時散步，看老校舍、庭園與校園建築。</p>
+
+        <h4>怎麼去</h4>
+        <p>從 JR 新日本橋站附近步行到三越前站。含步行、候車與轉乘，從新日本橋站附近到校門估計約 35～45 分鐘。</p>
+        <ul class="campus-transit">
+          <li><strong>半藏門線往澀谷</strong>　三越前 Z09 → 大手町 Z08</li>
+          <li><strong>大手町轉丸之內線往池袋</strong>　大手町 M18 → 淡路町 M19 → 御茶之水 M20 → 本鄉三丁目 M21</li>
+        </ul>
+        <p>出站後沿本鄉通往北走，從正門入校。</p>
+        <figure class="bay-map shopping-map">
+          <a href="assets/UTokyo-Hongo-Walk.svg" target="_blank" rel="noopener" aria-label="放大本鄉校區的交通與散步圖">
+            <picture>
+              <source srcset="assets/UTokyo-Hongo-Walk.svg" type="image/svg+xml">
+              <img src="assets/UTokyo-Hongo-Walk.png" width="2160" height="2700" loading="lazy" decoding="async" alt="上半部是從三越前經大手町轉乘至本鄉三丁目的完整站序，下半部是從正門入校的散步示意。">
+            </picture>
+          </a>
+          <figcaption>交通與校園散步示意；校園圖非比例圖，建築與路徑經簡化，實際通行依現場指標。<br>
+            <a href="assets/UTokyo-Hongo-Walk.svg" target="_blank" rel="noopener">放大地圖</a> · <a href="assets/UTokyo-Hongo-Walk.png" target="_blank" rel="noopener">PNG 原圖</a>
+          </figcaption>
+        </figure>
+        <div class="shopping-places" role="group" aria-label="沿途車站預覽">
+          <p>JR 新日本橋站 <small class="shopping-links"><a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=JR%20%E6%96%B0%E6%97%A5%E6%9C%AC%E6%A9%8B%E9%A7%85%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA" data-place="shopping-jr" data-preview="map" aria-label="JR 新日本橋站：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a> <span aria-hidden="true">／</span> <a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.68899,139.77416&amp;heading=183.9" data-place="shopping-jr" data-preview="street" aria-label="JR 新日本橋站：街景" aria-expanded="false" aria-controls="place-panel">街景</a> <span aria-hidden="true">／</span> <a class="loc" href="https://commons.wikimedia.org/wiki/File:Shin-Nihombashi_Station_exit_-_July_14_2021_various_03_19_20_321000.jpeg" data-place="shopping-jr" data-preview="photo" aria-label="JR 新日本橋站：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small></p>
+          <p>三越前站 <small class="shopping-links"><a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%E3%83%A1%E3%83%88%E3%83%AD%20%E4%B8%89%E8%B6%8A%E5%89%8D%E9%A7%85%20%E6%9D%B1%E4%BA%AC" data-place="shopping-mitsukoshi" data-preview="map" aria-label="三越前站：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a> <span aria-hidden="true">／</span> <a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.68498,139.77307&amp;heading=78.4" data-place="shopping-mitsukoshi" data-preview="street" aria-label="三越前站：街景" aria-expanded="false" aria-controls="place-panel">街景</a> <span aria-hidden="true">／</span> <a class="loc" href="https://commons.wikimedia.org/wiki/File:Mitsukoshi-Mitsukoshimae.jpg" data-place="shopping-mitsukoshi" data-preview="photo" aria-label="三越前站：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small></p>
+          <p>大手町站 <small class="shopping-links"><a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%E3%83%A1%E3%83%88%E3%83%AD%20%E5%A4%A7%E6%89%8B%E7%94%BA%E9%A7%85%20%E6%9D%B1%E4%BA%AC" data-place="shopping-otemachi" data-preview="map" aria-label="大手町站：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a> <span aria-hidden="true">／</span> <a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.68643,139.76502&amp;heading=72.9" data-place="shopping-otemachi" data-preview="street" aria-label="大手町站：街景" aria-expanded="false" aria-controls="place-panel">街景</a> <span aria-hidden="true">／</span> <a class="loc" href="https://commons.wikimedia.org/wiki/File:Tokyo-Metro_Otemachi-STA_B9b-Entrance.jpg" data-place="shopping-otemachi" data-preview="photo" aria-label="大手町站：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small></p>
+          <p>淡路町站 <small class="shopping-links"><a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%E3%83%A1%E3%83%88%E3%83%AD+%E6%B7%A1%E8%B7%AF%E7%94%BA%E9%A7%85+%E4%B8%B8%E3%83%8E%E5%86%85%E7%B7%9A" data-place="hongo-awaji" data-preview="map" aria-label="淡路町站：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a> <span aria-hidden="true">／</span> <a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.69479,139.76771&amp;heading=122.9" data-place="hongo-awaji" data-preview="street" aria-label="淡路町站：街景" aria-expanded="false" aria-controls="place-panel">街景</a> <span aria-hidden="true">／</span> <a class="loc" href="https://commons.wikimedia.org/wiki/File:Awajicho_Ogawamachi-STA_Elevator-Entrance.jpg" data-place="hongo-awaji" data-preview="photo" aria-label="淡路町站：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small></p>
+          <p>御茶之水站 <small class="shopping-links"><a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%E3%83%A1%E3%83%88%E3%83%AD+%E5%BE%A1%E8%8C%B6%E3%83%8E%E6%B0%B4%E9%A7%85+%E4%B8%B8%E3%83%8E%E5%86%85%E7%B7%9A" data-place="hongo-ochanomizu" data-preview="map" aria-label="御茶之水站：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a> <span aria-hidden="true">／</span> <a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.7006,139.76406&amp;heading=40.1" data-place="hongo-ochanomizu" data-preview="street" aria-label="御茶之水站：街景" aria-expanded="false" aria-controls="place-panel">街景</a> <span aria-hidden="true">／</span> <a class="loc" href="https://commons.wikimedia.org/wiki/File:Tokyo-Metro_Ochanomizu-STA_Entrance1.jpg" data-place="hongo-ochanomizu" data-preview="photo" aria-label="御茶之水站：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small></p>
+          <p>本鄉三丁目站 <small class="shopping-links"><a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%E3%83%A1%E3%83%88%E3%83%AD+%E6%9C%AC%E9%83%B7%E4%B8%89%E4%B8%81%E7%9B%AE%E9%A7%85+%E4%B8%B8%E3%83%8E%E5%86%85%E7%B7%9A" data-place="hongo-station" data-preview="map" aria-label="本鄉三丁目站：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a> <span aria-hidden="true">／</span> <a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.70673,139.75989&amp;heading=330.9" data-place="hongo-station" data-preview="street" aria-label="本鄉三丁目站：街景" aria-expanded="false" aria-controls="place-panel">街景</a> <span aria-hidden="true">／</span> <a class="loc" href="https://commons.wikimedia.org/wiki/File:Hongo-sanchome-Station-Exit1.jpg" data-place="hongo-station" data-preview="photo" aria-label="本鄉三丁目站：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small></p>
+        </div>
+
+        <h4>從江戶藩邸到近代大學</h4>
+        <p>東京大學創立於 1877 年。本鄉校區所在的土地，曾是加賀藩前田家的江戶宅邸。校內保留了江戶時代的庭園與門，也有近代大學的講堂、圖書館與學院建築。</p>
+        <p><strong>校園散步路線</strong>　正門 → 銀杏大道 → 安田講堂 → 三四郎池 → 老校舍周邊</p>
+
+        <h4>正門與銀杏大道</h4>
+        <p class="campus-points">正門 <small class="shopping-links"><a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6+%E6%9C%AC%E9%83%B7%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%91%E3%82%B9+%E6%AD%A3%E9%96%80" data-place="hongo-main" data-preview="map" aria-label="本鄉校區正門：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a> <span aria-hidden="true">／</span> <a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.71304,139.75964&amp;heading=76.8" data-place="hongo-main" data-preview="street" aria-label="本鄉校區正門：街景" aria-expanded="false" aria-controls="place-panel">街景</a> <span aria-hidden="true">／</span> <a class="loc" href="https://commons.wikimedia.org/wiki/File:Main_Gate_of_Hongo_Campus%2C_Tokyo_University_2008.jpg" data-place="hongo-main" data-preview="photo" aria-label="本鄉校區正門：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small>　銀杏大道 <small class="shopping-links"><a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6+%E6%9C%AC%E9%83%B7%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%91%E3%82%B9+%E9%8A%80%E6%9D%8F%E4%B8%A6%E6%9C%A8" data-place="hongo-ginkgo" data-preview="map" aria-label="銀杏大道：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a> <span aria-hidden="true">／</span> <a class="loc" href="https://commons.wikimedia.org/wiki/File:Ginkgo_trees_on_Hongo_Campus%2C_University_of_Tokyo.jpg" data-place="hongo-ginkgo" data-preview="photo" aria-label="銀杏大道：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small></p>
+        <p>從正門往校園內走，銀杏大道通向安田講堂，是本鄉校區具代表性的景觀。</p>
+
+        <h4>安田講堂 <small class="shopping-links"><a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6+%E5%AE%89%E7%94%B0%E8%AC%9B%E5%A0%82" data-place="hongo-yasuda" data-preview="map" aria-label="安田講堂：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a> <span aria-hidden="true">／</span> <a class="loc" href="https://commons.wikimedia.org/wiki/File:2024_Yasuda_Auditorium_-_Tokyo_University.jpg" data-place="hongo-yasuda" data-preview="photo" aria-label="安田講堂：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small></h4>
+        <p>正式名稱是東京大學大講堂，因安田善次郎的捐資而得名。這座建築也與日本戰後學生運動的歷史有關。散步時可以欣賞講堂外觀與前方廣場。</p>
+
+        <h4>三四郎池 <small class="shopping-links"><a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6+%E4%B8%89%E5%9B%9B%E9%83%8E%E6%B1%A0+%E8%82%B2%E5%BE%B3%E5%9C%92%E5%BF%83%E5%AD%97%E6%B1%A0" data-place="hongo-pond" data-preview="map" aria-label="三四郎池：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a> <span aria-hidden="true">／</span> <a class="loc" href="https://commons.wikimedia.org/wiki/File:Sanshiro_Pond%2C_University_of_Tokyo.jpg" data-place="hongo-pond" data-preview="photo" aria-label="三四郎池：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small></h4>
+        <p>正式名稱是「育德園心字池」，原屬前田家的庭園。夏目漱石 1908 年的小說《三四郎》描寫了這裡，之後便以「三四郎池」廣為人知。</p>
+
+        <h4>法文二號館周邊 <small class="shopping-links"><a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6+%E6%B3%95%E6%96%872%E5%8F%B7%E9%A4%A8" data-place="hongo-law" data-preview="map" aria-label="法文二號館周邊：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a> <span aria-hidden="true">／</span> <a class="loc" href="https://commons.wikimedia.org/wiki/File:Faculty_of_Law_buildings_2_and_3%2C_University_of_Tokyo.jpg" data-place="hongo-law" data-preview="photo" aria-label="法文二號館周邊：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small></h4>
+        <p>老校舍的拱廊、立面與建築細節，是校園散步的另一個重點，可與安田講堂、三四郎池一起看。</p>
+
+        <h4>赤門 <small class="shopping-links"><a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6+%E8%B5%A4%E9%96%80+%E6%9C%AC%E9%83%B7" data-place="hongo-akamon" data-preview="map" aria-label="赤門：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a> <span aria-hidden="true">／</span> <a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.71089,139.75993&amp;heading=229.8" data-place="hongo-akamon" data-preview="street" aria-label="赤門：街景" aria-expanded="false" aria-controls="place-panel">街景</a> <span aria-hidden="true">／</span> <a class="loc" href="https://commons.wikimedia.org/wiki/File:Red_Gate_%40_University_of_Tokyo_-_Hongo_Campus_%289335071054%29.jpg" data-place="hongo-akamon" data-preview="photo" aria-label="赤門：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small></h4>
+        <p>1827 年，前田家為迎接德川將軍之女溶姬嫁入而建，比東京大學創校更早。赤門目前因耐震整修而關閉，校方預計 2027 年 9 月左右完工。散步請從正門入校。</p>
+
+        <div class="chapter-images">
+          <figure>
+            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/2024_Yasuda_Auditorium_-_Tokyo_University.jpg/960px-2024_Yasuda_Auditorium_-_Tokyo_University.jpg" alt="安田講堂正面及廣場" loading="lazy" decoding="async">
+            <figcaption>安田講堂正面及廣場。<a href="https://commons.wikimedia.org/wiki/File:2024_Yasuda_Auditorium_-_Tokyo_University.jpg" target="_blank" rel="noopener">Kakidai・CC BY-SA 4.0</a></figcaption>
+          </figure>
+          <figure>
+            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Sanshiro_Pond%2C_University_of_Tokyo.jpg/960px-Sanshiro_Pond%2C_University_of_Tokyo.jpg" alt="秋日的三四郎池" loading="lazy" decoding="async">
+            <figcaption>秋日的三四郎池。<a href="https://commons.wikimedia.org/wiki/File:Sanshiro_Pond%2C_University_of_Tokyo.jpg" target="_blank" rel="noopener">Tokyo538・CC BY-SA 4.0</a></figcaption>
+          </figure>
+        </div>
+
+        <aside class="campus-visit" aria-labelledby="hongo-visit">
+          <h4 id="hongo-visit">見學資訊</h4>
+          <p>見學時段為 7:00～18:00。少於 15 人的家庭自行見學通常無須事前申請，入校時向警衛說明來意。週末及國定假日可走正門小門。</p>
+          <p>考試、工程或活動期間可能限制入校或通行。教室、研究室及圖書館依各館規定。見學時拍的照片限個人使用。</p>
+          <p class="hall-links"><a href="https://www.u-tokyo.ac.jp/ja/about/campus-guide/map01_01.html">官方校園地圖</a> · <a href="https://www.u-tokyo.ac.jp/ja/about/campus-guide/public02_05.html">見學與開放資訊</a> · <a href="https://kimino.ct.u-tokyo.ac.jp/kotohajime/hongo-campus/">本鄉校區介紹</a></p>
+        </aside>
+      </section>
       <h3 id="tokyo-shopping">服飾、可愛小物與角色商品</h3>
       <p>原宿與澀谷適合找流行服飾、髮飾和可愛小物。想逛動漫、漫畫和遊戲角色商品，可選池袋。表參道以精品、設計商店和咖啡館為主，服飾和餐飲的消費通常較高。</p>
       <p>從 JR 新日本橋站步行到三越前站，搭東京 Metro 半藏門線。</p>
@@ -2603,6 +2679,189 @@ const places = {
         "https://www.tokyometro.jp/lang_en/station/omote-sando/index.html"
       ]
     ]
+  },
+  "hongo-main": {
+    "name": "本鄉校區正門",
+    "query": "東京大学 本郷キャンパス 正門",
+    "map": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6+%E6%9C%AC%E9%83%B7%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%91%E3%82%B9+%E6%AD%A3%E9%96%80",
+    "photos": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Main_Gate_of_Hongo_Campus%2C_Tokyo_University_2008.jpg/960px-Main_Gate_of_Hongo_Campus%2C_Tokyo_University_2008.jpg",
+        "東京大學本鄉校區正門",
+        "aki sato・CC BY-SA 2.0",
+        "https://commons.wikimedia.org/wiki/File:Main_Gate_of_Hongo_Campus%2C_Tokyo_University_2008.jpg"
+      ]
+    ],
+    "official": [
+      [
+        "校方資料",
+        "https://www.u-tokyo.ac.jp/ja/about/campus-guide/map01_01.html"
+      ]
+    ],
+    "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=35.71304,139.75964&heading=76.8",
+    "streetEmbed": "https://www.google.com/maps/embed?pb=!4v0!6m8!1m7!1sPfD_cq8-4iWtIapiUgHO0g!2m2!1d35.712993654355664!2d139.75939655471655!3f76.8!4f0!5f0.7820865974627469",
+    "walkOrigin": "東京メトロ 本郷三丁目駅 丸ノ内線",
+    "walkOriginName": "本鄉三丁目站"
+  },
+  "hongo-ginkgo": {
+    "name": "銀杏大道",
+    "query": "東京大学 本郷キャンパス 銀杏並木",
+    "map": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6+%E6%9C%AC%E9%83%B7%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%91%E3%82%B9+%E9%8A%80%E6%9D%8F%E4%B8%A6%E6%9C%A8",
+    "photos": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Ginkgo_trees_on_Hongo_Campus%2C_University_of_Tokyo.jpg/960px-Ginkgo_trees_on_Hongo_Campus%2C_University_of_Tokyo.jpg",
+        "本鄉校區秋日銀杏",
+        "Tokyo538・CC BY-SA 4.0",
+        "https://commons.wikimedia.org/wiki/File:Ginkgo_trees_on_Hongo_Campus%2C_University_of_Tokyo.jpg"
+      ]
+    ],
+    "official": [
+      [
+        "校方資料",
+        "https://kimino.ct.u-tokyo.ac.jp/kotohajime/hongo-campus/"
+      ]
+    ]
+  },
+  "hongo-yasuda": {
+    "name": "安田講堂",
+    "query": "東京大学 安田講堂",
+    "map": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6+%E5%AE%89%E7%94%B0%E8%AC%9B%E5%A0%82",
+    "photos": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/2024_Yasuda_Auditorium_-_Tokyo_University.jpg/960px-2024_Yasuda_Auditorium_-_Tokyo_University.jpg",
+        "安田講堂正面及廣場",
+        "Kakidai・CC BY-SA 4.0",
+        "https://commons.wikimedia.org/wiki/File:2024_Yasuda_Auditorium_-_Tokyo_University.jpg"
+      ]
+    ],
+    "official": [
+      [
+        "校方資料",
+        "https://kimino.ct.u-tokyo.ac.jp/kotohajime/hongo-campus/"
+      ]
+    ]
+  },
+  "hongo-pond": {
+    "name": "三四郎池",
+    "query": "東京大学 三四郎池 育徳園心字池",
+    "map": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6+%E4%B8%89%E5%9B%9B%E9%83%8E%E6%B1%A0+%E8%82%B2%E5%BE%B3%E5%9C%92%E5%BF%83%E5%AD%97%E6%B1%A0",
+    "photos": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Sanshiro_Pond%2C_University_of_Tokyo.jpg/960px-Sanshiro_Pond%2C_University_of_Tokyo.jpg",
+        "秋日的三四郎池",
+        "Tokyo538・CC BY-SA 4.0",
+        "https://commons.wikimedia.org/wiki/File:Sanshiro_Pond%2C_University_of_Tokyo.jpg"
+      ]
+    ],
+    "official": [
+      [
+        "校方資料",
+        "https://kimino.ct.u-tokyo.ac.jp/kotohajime/hongo-campus/"
+      ]
+    ]
+  },
+  "hongo-law": {
+    "name": "法文二號館周邊",
+    "query": "東京大学 法文2号館",
+    "map": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6+%E6%B3%95%E6%96%872%E5%8F%B7%E9%A4%A8",
+    "photos": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Faculty_of_Law_buildings_2_and_3%2C_University_of_Tokyo.jpg/960px-Faculty_of_Law_buildings_2_and_3%2C_University_of_Tokyo.jpg",
+        "法文二號館與法學部三號館周邊",
+        "Tokyo538・CC0",
+        "https://commons.wikimedia.org/wiki/File:Faculty_of_Law_buildings_2_and_3%2C_University_of_Tokyo.jpg"
+      ]
+    ],
+    "official": [
+      [
+        "校方資料",
+        "https://www.u-tokyo.ac.jp/ja/about/campus-guide/map01_01.html"
+      ]
+    ]
+  },
+  "hongo-akamon": {
+    "name": "赤門",
+    "query": "東京大学 赤門 本郷",
+    "map": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6+%E8%B5%A4%E9%96%80+%E6%9C%AC%E9%83%B7",
+    "photos": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Red_Gate_%40_University_of_Tokyo_-_Hongo_Campus_%289335071054%29.jpg/960px-Red_Gate_%40_University_of_Tokyo_-_Hongo_Campus_%289335071054%29.jpg",
+        "赤門整修前的外觀",
+        "Guilhem Vellut・CC BY 2.0",
+        "https://commons.wikimedia.org/wiki/File:Red_Gate_%40_University_of_Tokyo_-_Hongo_Campus_%289335071054%29.jpg"
+      ]
+    ],
+    "official": [
+      [
+        "校方資料",
+        "https://www.u-tokyo.ac.jp/ja/about/campus-guide/public02_05.html"
+      ]
+    ],
+    "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=35.71089,139.75993&heading=229.8",
+    "streetEmbed": "https://www.google.com/maps/embed?pb=!4v0!6m8!1m7!1si9TlrHFo_iOMKGoAutSAvA!2m2!1d35.71091785925881!2d139.7599705473356!3f229.8!4f0!5f0.7820865974627469"
+  },
+  "hongo-station": {
+    "name": "本鄉三丁目站",
+    "query": "東京メトロ 本郷三丁目駅 丸ノ内線",
+    "map": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E3%83%A1%E3%83%88%E3%83%AD+%E6%9C%AC%E9%83%B7%E4%B8%89%E4%B8%81%E7%9B%AE%E9%A7%85+%E4%B8%B8%E3%83%8E%E5%86%85%E7%B7%9A",
+    "photos": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Hongo-sanchome-Station-Exit1.jpg/960px-Hongo-sanchome-Station-Exit1.jpg",
+        "丸之內線本鄉三丁目站 1 號出口",
+        "Kansai-good・CC BY-SA 4.0",
+        "https://commons.wikimedia.org/wiki/File:Hongo-sanchome-Station-Exit1.jpg"
+      ]
+    ],
+    "official": [
+      [
+        "東京 Metro 車站資料",
+        "https://www.tokyometro.jp/lang_en/station/hongo-sanchome/index.html"
+      ]
+    ],
+    "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=35.70673,139.75989&heading=330.9",
+    "streetEmbed": "https://www.google.com/maps/embed?pb=!4v0!6m8!1m7!1sSm-w6Q8JKJjkp1ldx0BgNg!2m2!1d35.70670699122935!2d139.75990573892363!3f330.9!4f0!5f0.7820865974627469"
+  },
+  "hongo-awaji": {
+    "name": "淡路町站",
+    "query": "東京メトロ 淡路町駅 丸ノ内線",
+    "map": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E3%83%A1%E3%83%88%E3%83%AD+%E6%B7%A1%E8%B7%AF%E7%94%BA%E9%A7%85+%E4%B8%B8%E3%83%8E%E5%86%85%E7%B7%9A",
+    "photos": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Awajicho_Ogawamachi-STA_Elevator-Entrance.jpg/960px-Awajicho_Ogawamachi-STA_Elevator-Entrance.jpg",
+        "淡路町站與小川町站共用的電梯入口",
+        "MaedaAkihiko・CC BY-SA 4.0",
+        "https://commons.wikimedia.org/wiki/File:Awajicho_Ogawamachi-STA_Elevator-Entrance.jpg"
+      ]
+    ],
+    "official": [
+      [
+        "東京 Metro 車站資料",
+        "https://www.tokyometro.jp/lang_en/station/awajicho/index.html"
+      ]
+    ],
+    "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=35.69479,139.76771&heading=122.9",
+    "streetEmbed": "https://www.google.com/maps/embed?pb=!4v0!6m8!1m7!1sc2hYoU24YH_wRXElUCrR_Q!2m2!1d35.69479753864148!2d139.76769565524444!3f122.9!4f0!5f0.7820865974627469"
+  },
+  "hongo-ochanomizu": {
+    "name": "御茶之水站",
+    "query": "東京メトロ 御茶ノ水駅 丸ノ内線",
+    "map": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E3%83%A1%E3%83%88%E3%83%AD+%E5%BE%A1%E8%8C%B6%E3%83%8E%E6%B0%B4%E9%A7%85+%E4%B8%B8%E3%83%8E%E5%86%85%E7%B7%9A",
+    "photos": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Tokyo-Metro_Ochanomizu-STA_Entrance1.jpg/960px-Tokyo-Metro_Ochanomizu-STA_Entrance1.jpg",
+        "東京 Metro 御茶之水站 1 號出口",
+        "MaedaAkihiko・CC BY-SA 4.0",
+        "https://commons.wikimedia.org/wiki/File:Tokyo-Metro_Ochanomizu-STA_Entrance1.jpg"
+      ]
+    ],
+    "official": [
+      [
+        "東京 Metro 車站資料",
+        "https://www.tokyometro.jp/lang_en/station/ochanomizu/index.html"
+      ]
+    ],
+    "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=35.7006,139.76406&heading=40.1",
+    "streetEmbed": "https://www.google.com/maps/embed?pb=!4v0!6m8!1m7!1sCHbQ6OWTJ3VuLb98GZ8pMw!2m2!1d35.70053134110369!2d139.76398880704124!3f40.1!4f0!5f0.7820865974627469"
   }
 };
 
@@ -2679,7 +2938,7 @@ function openPlace(link) {
   activeLink = link;
   const place = places[link.dataset.place];
   const mode = link.dataset.preview;
-  const shoppingList = link.closest('.shopping-places');
+  const compactPreview = link.closest('.shopping-places, .campus-guide');
   byId('place-name').textContent = place.name;
   const note = byId('place-note');
   note.textContent = place.note ?? '';
@@ -2687,7 +2946,7 @@ function openPlace(link) {
 
   const links = [externalLink('Google 地圖', place.map)];
   if (place.street) links.push(externalLink(place.streetName ? `街景｜${place.streetName}附近` : '附近街景', place.street));
-  if (place.street && (place.walkOrigin || (!shoppingList && place.query !== places[3].query && !place.mapCenter))) {
+  if (place.street && (place.walkOrigin || (!compactPreview && place.query !== places[3].query && !place.mapCenter))) {
     const query = new URLSearchParams({
       api: '1',
       origin: place.walkOrigin ?? places[3].query,
@@ -2697,7 +2956,7 @@ function openPlace(link) {
     const originName = place.walkOriginName ?? (place.walkOrigin ? '神保町站' : 'JR 新日本橋站');
     links.push(externalLink(`從${originName}步行`, 'https://www.google.com/maps/dir/?' + query));
   }
-  if (!shoppingList) {
+  if (!compactPreview) {
     const search = new URLSearchParams({ tbm: 'isch', q: place.query });
     links.push(externalLink('搜尋照片', 'https://www.google.com/search?' + search));
   }
@@ -2705,7 +2964,7 @@ function openPlace(link) {
   byId('place-links').replaceChildren(...links);
 
   const previewLabel = mode === 'street' ? '街景' : '地圖';
-  mapPreview.hidden = !place.street || mode === 'photo';
+  mapPreview.hidden = mode === 'photo' || (!mode && !place.street);
   mapPreview.querySelector('summary').textContent = '在這裡查看' + previewLabel;
   mapFrame.title = place.name + previewLabel;
   mapPreview.open = mode === 'map' || mode === 'street';
@@ -2715,10 +2974,10 @@ function openPlace(link) {
   if (!gallery.hidden) showPhoto(0);
 
   link.setAttribute('aria-expanded', 'true');
-  link.closest('p').after(panel);
+  link.closest('p, h4').after(panel);
   panel.hidden = false;
   window.scrollBy(0, link.getBoundingClientRect().top - previousTop);
-  if (shoppingList && panel.getBoundingClientRect().top > window.innerHeight - 140) {
+  if (compactPreview && panel.getBoundingClientRect().top > window.innerHeight - 140) {
     panel.scrollIntoView({ block: 'start' });
   }
 }
