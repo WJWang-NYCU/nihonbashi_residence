@@ -232,6 +232,14 @@ summary { color: var(--link); cursor: pointer; }
 .media-work { margin: 1rem 0 1.6rem; scroll-margin-top: 1rem; }
 .media-photo { width: min(100%, 28rem); }
 .media-photo img { max-height: 26rem; object-fit: contain; object-position: left; }
+.shop-map { width: min(100%, 48rem); }
+.shop-map img { aspect-ratio: auto; }
+.shop-pairings { padding-inline-start: 1.25rem; }
+.shop-pairings li + li { margin-top: .35rem; }
+.jimbocho-shops h4 { display: inline-block; margin: 1rem .6rem .3rem 0; }
+.shop-links { display: inline-block; margin: 0; color: var(--muted); font: .85rem/1.8 system-ui, sans-serif; }
+.shop-links a { color: inherit; }
+.shop-address { color: var(--muted); font-size: .9rem; }
   </style>
 </head>
 <body>
@@ -265,7 +273,7 @@ summary { color: var(--link); cursor: pointer; }
         <li>日本橋與河岸　<a href="#kirin-film">《麒麟之翼》</a> · <a href="#prayer-film">《當祈禱落幕時》</a> · <a href="#nihonbashi-film-1956">《日本橋》</a> · <a href="#nihonbashi-stage-2014">《Grand Cinema 日本橋》</a></li>
         <li>銀座　<a href="#tokyo-womens-guide">《東京女子圖鑑》</a></li>
         <li>人形町　<a href="#shinzanmono-drama">《新參者》</a></li>
-        <li>神保町與延伸閱讀　<a href="#morisaki-film">《森崎書店的日子》</a> · <a href="#cafe-lumiere">《珈琲時光》</a> · <a href="#lin-jimbocho">〈重遊神保町〉</a> · <a href="#biblia-drama">《古書堂事件手帖》</a></li>
+        <li>神保町與延伸閱讀　<a href="#jimbocho-books-coffee">書店與咖啡</a> · <a href="#morisaki-film">《森崎書店的日子》</a> · <a href="#cafe-lumiere">《珈琲時光》</a> · <a href="#lin-jimbocho">〈重遊神保町〉</a> · <a href="#biblia-drama">《古書堂事件手帖》</a></li>
       </ul>
     </nav>
     <span class="chapter-anchor" id="p02"></span>
@@ -714,6 +722,48 @@ summary { color: var(--link); cursor: pointer; }
       </div>
       <a class="source" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.69580,139.75855">開啟靖國通附近的 360° 街景</a>
       <a class="source" href="https://jimbou.info/">神保町古書店聯盟｜店家索引</a>
+      <h3 id="jimbocho-books-coffee">神保町：書店與咖啡</h3>
+      <p>從<a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%20%E4%B8%89%E8%B6%8A%E5%89%8D%E9%A7%85" data-place="4" aria-expanded="false" aria-controls="place-panel">三越前站</a>搭半藏門線，經大手町，兩站便到神保町。這裡除了日文古書，也有英文古書、中文書店，以及能坐下喝咖啡的閱讀空間。可以依想看的書選幾家，再搭配附近的喫茶店。</p>
+      <figure class="bay-map shop-map">
+        <a href="assets/Jimbocho-Books-Coffee.svg" target="_blank" rel="noopener" aria-label="開啟神保町書店與咖啡地圖放大">
+          <picture>
+            <source srcset="assets/Jimbocho-Books-Coffee.svg" type="image/svg+xml">
+            <img src="assets/Jimbocho-Books-Coffee.png" width="2340" height="1800" loading="lazy" decoding="async" alt="神保町站周邊七家書店與咖啡館的配置圖，編號與下方店家介紹相同。">
+          </picture>
+        </a>
+        <figcaption>神保町書店與咖啡館配置示意；位置與間距經排版調整，實際步行請開啟地圖。<br>
+          <a href="assets/Jimbocho-Books-Coffee.svg" target="_blank" rel="noopener">開啟地圖放大</a> · <a href="assets/Jimbocho-Books-Coffee.png" target="_blank" rel="noopener">PNG 原圖</a>
+        </figcaption>
+      </figure>
+      <ul class="shop-pairings">
+        <li><strong>英文古書與咖啡</strong>　北澤書店 → Book Café 二十世紀</li>
+        <li><strong>中文書與喫茶</strong>　內山書店、東方書店 → さぼうる</li>
+        <li><strong>古書與音樂</strong>　古書街 → Milonga Nueva</li>
+      </ul>
+      <div class="jimbocho-shops">
+        <h4>① 北澤書店</h4>
+        <p class="shop-links"><a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8C%97%E6%B2%A2%E6%9B%B8%E5%BA%97%202-5-3%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E7%A5%9E%E7%94%B0%E7%A5%9E%E4%BF%9D%E7%94%BA" data-place="jimbocho-1" data-preview="map" aria-label="北澤書店：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a> <span aria-hidden="true">／</span> <a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.6955834,139.7563034" data-place="jimbocho-1" data-preview="street" aria-label="北澤書店：街景" aria-expanded="false" aria-controls="place-panel">街景</a> <span aria-hidden="true">／</span> <a class="loc" href="https://visit-chiyoda.tokyo/app/spot/detail/837" data-place="jimbocho-1" data-preview="photo" aria-label="北澤書店：照片" aria-expanded="false" aria-controls="place-panel">照片</a></p>
+        <p>以英文古書為特色，適合找英文文學及人文書籍。店面在二樓，可與附近的 Book Café 二十世紀一起安排。</p>
+        <h4>② Book Café 二十世紀</h4>
+        <p class="shop-links"><a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E3%83%96%E3%83%83%E3%82%AF%E3%82%AB%E3%83%95%E3%82%A7%E4%BA%8C%E5%8D%81%E4%B8%96%E7%B4%80%202-5-4%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E7%A5%9E%E7%94%B0%E7%A5%9E%E4%BF%9D%E7%94%BA" data-place="jimbocho-2" data-preview="map" aria-label="Book Café 二十世紀：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a> <span aria-hidden="true">／</span> <a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.6956802,139.7562099" data-place="jimbocho-2" data-preview="street" aria-label="Book Café 二十世紀：街景" aria-expanded="false" aria-controls="place-panel">街景</a> <span aria-hidden="true">／</span> <a class="loc" href="https://visit-chiyoda.tokyo/app/spot/detail/829" data-place="jimbocho-2" data-preview="photo" aria-label="Book Café 二十世紀：照片" aria-expanded="false" aria-controls="place-panel">照片</a></p>
+        <p>位於古書店 @Wonder 樓上，周圍有書架，供應咖啡、甜點與餐點。電影、推理、科幻與次文化是這裡的閱讀特色。</p>
+        <h4>③ 神保町 Book Center</h4>
+        <p class="shop-links"><a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E7%A5%9E%E4%BF%9D%E7%94%BA%E3%83%96%E3%83%83%E3%82%AF%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%202-3-1%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E7%A5%9E%E7%94%B0%E7%A5%9E%E4%BF%9D%E7%94%BA" data-place="jimbocho-3" data-preview="map" aria-label="神保町 Book Center：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a> <span aria-hidden="true">／</span> <a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.695664,139.7575358" data-place="jimbocho-3" data-preview="street" aria-label="神保町 Book Center：街景" aria-expanded="false" aria-controls="place-panel">街景</a> <span aria-hidden="true">／</span> <a class="loc" href="https://visit-chiyoda.tokyo/app/spot/detail/833" data-place="jimbocho-3" data-preview="photo" aria-label="神保町 Book Center：照片" aria-expanded="false" aria-controls="place-panel">照片</a></p>
+        <p>結合書店與咖啡空間，以岩波書店出版品為特色。適合翻閱文學、人文與思想類書籍，也能坐下用餐。</p>
+        <h4>④ さぼうる（Sabouru）</h4>
+        <p class="shop-links"><a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%96%AB%E8%8C%B6%20%E3%81%95%E3%81%BC%E3%81%86%E3%82%8B%20%E7%A5%9E%E7%94%B0%E7%A5%9E%E4%BF%9D%E7%94%BA1-11%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E7%A5%9E%E7%94%B0%E7%A5%9E%E4%BF%9D%E7%94%BA" data-place="jimbocho-4" data-preview="map" aria-label="さぼうる（Sabouru）：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a> <span aria-hidden="true">／</span> <a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.695561,139.7586198" data-place="jimbocho-4" data-preview="street" aria-label="さぼうる（Sabouru）：街景" aria-expanded="false" aria-controls="place-panel">街景</a> <span aria-hidden="true">／</span> <a class="loc" href="https://visit-chiyoda.tokyo/app/spot/detail/482" data-place="jimbocho-4" data-preview="photo" aria-label="さぼうる（Sabouru）：照片" aria-expanded="false" aria-controls="place-panel">照片</a></p>
+        <p>神保町的老牌喫茶店，以木質內裝、咖啡與奶油蘇打聞名。可在逛完中文書店後前往。隔壁的「さぼうる2」是另一家店，以餐點為主。</p>
+        <h4>⑤ 內山書店</h4>
+        <p class="shop-links"><a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%86%85%E5%B1%B1%E6%9B%B8%E5%BA%97%201-15%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E7%A5%9E%E7%94%B0%E7%A5%9E%E4%BF%9D%E7%94%BA" data-place="jimbocho-5" data-preview="map" aria-label="內山書店：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a> <span aria-hidden="true">／</span> <a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.6952809,139.7595035" data-place="jimbocho-5" data-preview="street" aria-label="內山書店：街景" aria-expanded="false" aria-controls="place-panel">街景</a> <span aria-hidden="true">／</span> <a class="loc" href="https://note.com/tatablog/n/n53af9783992c" data-place="jimbocho-5" data-preview="photo" aria-label="內山書店：照片" aria-expanded="false" aria-controls="place-panel">照片</a></p>
+        <p>經營中文書籍與中國相關出版品，包含中國、臺灣及香港出版的書。店內以新書為主，也有部分古書。</p>
+        <h4>⑥ 東方書店</h4>
+        <p class="shop-links"><a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E6%96%B9%E6%9B%B8%E5%BA%97%201-3%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E7%A5%9E%E7%94%B0%E7%A5%9E%E4%BF%9D%E7%94%BA" data-place="jimbocho-6" data-preview="map" aria-label="東方書店：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a> <span aria-hidden="true">／</span> <a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.6954134,139.7598122" data-place="jimbocho-6" data-preview="street" aria-label="東方書店：街景" aria-expanded="false" aria-controls="place-panel">街景</a> <span aria-hidden="true">／</span> <a class="loc" href="https://note.com/tatablog/n/n53af9783992c" data-place="jimbocho-6" data-preview="photo" aria-label="東方書店：照片" aria-expanded="false" aria-controls="place-panel">照片</a></p>
+        <p>販售中文書及中國研究相關書籍，適合找文學、歷史與研究類出版品，可與內山書店一起逛。</p>
+        <h4>⑦ ミロンガ・ヌオーバ（Milonga Nueva）</h4>
+        <p class="shop-links"><a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E3%83%9F%E3%83%AD%E3%83%B3%E3%82%AC%20%E3%83%8C%E3%82%AA%E3%83%BC%E3%83%90%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E7%A5%9E%E7%94%B0%E7%A5%9E%E4%BF%9D%E7%94%BA1-3-3" data-place="jimbocho-7" data-preview="map" aria-label="ミロンガ・ヌオーバ（Milonga Nueva）：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a> <span aria-hidden="true">／</span> <a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.69572172,139.75988551" data-place="jimbocho-7" data-preview="street" aria-label="ミロンガ・ヌオーバ（Milonga Nueva）：街景" aria-expanded="false" aria-controls="place-panel">街景</a> <span aria-hidden="true">／</span> <a class="loc" href="https://www.asahi.com/and/m/article/17079221" data-place="jimbocho-7" data-preview="photo" aria-label="ミロンガ・ヌオーバ（Milonga Nueva）：照片" aria-expanded="false" aria-controls="place-panel">照片</a></p>
+        <p>以播放阿根廷探戈聞名的老咖啡館，供應咖啡與輕食。可把逛古書店和聽音樂安排在同一次散步裡。</p>
+        <p class="shop-address">搬遷後地址：東京都千代田區神田神保町1-3-3</p>
+      </div>
       <h3>神保町｜書店、電影與散文</h3>
       <article class="media-work" id="morisaki-film">
         <h4>《森崎書店的日子》（2010）</h4>
@@ -1760,6 +1810,118 @@ const places = {
         "https://www.city.chuo.lg.jp/a0052/bunkakankou/rekishi/bunkazai/kuminbunkazai/ichikokubashinooyabashira.html"
       ]
     ]
+  },
+  "jimbocho-1": {
+    "name": "北澤書店",
+    "query": "北沢書店 2-5-3 東京都千代田区神田神保町",
+    "map": "https://www.google.com/maps/search/?api=1&query=%E5%8C%97%E6%B2%A2%E6%9B%B8%E5%BA%97%202-5-3%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E7%A5%9E%E7%94%B0%E7%A5%9E%E4%BF%9D%E7%94%BA",
+    "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=35.6955834,139.7563034",
+    "streetEmbed": "https://www.google.com/maps/embed?pb=!4v0!6m8!1m7!1sfbGokBYMRVV7CANTDMhUdg!2m2!1d35.69550603323026!2d139.75630512279383!3f359.0!4f0!5f0.7820865974627469",
+    "walkOrigin": "神保町駅 東京都千代田区",
+    "photos": [
+      [
+        "https://visit-chiyoda.tokyo/app/upload/spot_image/024ab83177037db41f24b58c95c7f243.jpg",
+        "北澤書店",
+        "千代田區觀光協會",
+        "https://visit-chiyoda.tokyo/app/spot/detail/837"
+      ]
+    ]
+  },
+  "jimbocho-2": {
+    "name": "Book Café 二十世紀",
+    "query": "ブックカフェ二十世紀 2-5-4 東京都千代田区神田神保町",
+    "map": "https://www.google.com/maps/search/?api=1&query=%E3%83%96%E3%83%83%E3%82%AF%E3%82%AB%E3%83%95%E3%82%A7%E4%BA%8C%E5%8D%81%E4%B8%96%E7%B4%80%202-5-4%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E7%A5%9E%E7%94%B0%E7%A5%9E%E4%BF%9D%E7%94%BA",
+    "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=35.6956802,139.7562099",
+    "streetEmbed": "https://www.google.com/maps/embed?pb=!4v0!6m8!1m7!1s7i2TE4tWC9mUrt-bbJE86g!2m2!1d35.69569375567384!2d139.75615094924058!3f105.8!4f0!5f0.7820865974627469",
+    "walkOrigin": "神保町駅 東京都千代田区",
+    "photos": [
+      [
+        "https://visit-chiyoda.tokyo/app/upload/spot_image/9ec04f99c637eb0b7789166b0fcf1159.jpg",
+        "Book Café 二十世紀",
+        "千代田區觀光協會",
+        "https://visit-chiyoda.tokyo/app/spot/detail/829"
+      ]
+    ]
+  },
+  "jimbocho-3": {
+    "name": "神保町 Book Center",
+    "query": "神保町ブックセンター 2-3-1 東京都千代田区神田神保町",
+    "map": "https://www.google.com/maps/search/?api=1&query=%E7%A5%9E%E4%BF%9D%E7%94%BA%E3%83%96%E3%83%83%E3%82%AF%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%202-3-1%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E7%A5%9E%E7%94%B0%E7%A5%9E%E4%BF%9D%E7%94%BA",
+    "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=35.695664,139.7575358",
+    "streetEmbed": "https://www.google.com/maps/embed?pb=!4v0!6m8!1m7!1sS3PHdoOCmwXCQlZcQHCnPQ!2m2!1d35.695741810358754!2d139.7575161438569!3f168.4!4f0!5f0.7820865974627469",
+    "walkOrigin": "神保町駅 東京都千代田区",
+    "photos": [
+      [
+        "https://visit-chiyoda.tokyo/app/upload/spot_image/08aab4da44a0532415e0de8f8e5f16c9.jpg",
+        "神保町 Book Center",
+        "千代田區觀光協會",
+        "https://visit-chiyoda.tokyo/app/spot/detail/833"
+      ]
+    ]
+  },
+  "jimbocho-4": {
+    "name": "さぼうる（Sabouru）",
+    "query": "喫茶 さぼうる 神田神保町1-11 東京都千代田区神田神保町",
+    "map": "https://www.google.com/maps/search/?api=1&query=%E5%96%AB%E8%8C%B6%20%E3%81%95%E3%81%BC%E3%81%86%E3%82%8B%20%E7%A5%9E%E7%94%B0%E7%A5%9E%E4%BF%9D%E7%94%BA1-11%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E7%A5%9E%E7%94%B0%E7%A5%9E%E4%BF%9D%E7%94%BA",
+    "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=35.695561,139.7586198",
+    "streetEmbed": "https://www.google.com/maps/embed?pb=!4v0!6m8!1m7!1sO_Yt6e7UqIbSr0bpF9yC-Q!2m2!1d35.695612296593836!2d139.75860560821928!3f167.3!4f0!5f0.7820865974627469",
+    "walkOrigin": "神保町駅 東京都千代田区",
+    "photos": [
+      [
+        "https://visit-chiyoda.tokyo/app/upload/images/482_E.jpg",
+        "喫茶店さぼうる",
+        "千代田區觀光協會",
+        "https://visit-chiyoda.tokyo/app/spot/detail/482"
+      ]
+    ]
+  },
+  "jimbocho-5": {
+    "name": "內山書店",
+    "query": "内山書店 1-15 東京都千代田区神田神保町",
+    "map": "https://www.google.com/maps/search/?api=1&query=%E5%86%85%E5%B1%B1%E6%9B%B8%E5%BA%97%201-15%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E7%A5%9E%E7%94%B0%E7%A5%9E%E4%BF%9D%E7%94%BA",
+    "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=35.6952809,139.7595035",
+    "streetEmbed": "https://www.google.com/maps/embed?pb=!4v0!6m8!1m7!1sS3lj3aH7c0BufKT5-IniwQ!2m2!1d35.69535568160396!2d139.759495209303!3f174.9!4f0!5f0.7820865974627469",
+    "walkOrigin": "神保町駅 東京都千代田区",
+    "photos": [
+      [
+        "https://assets.st-note.com/img/1766624200-Fgz4YtWCwTdmnualEr8JHReS.jpg?width=800",
+        "內山書店外觀",
+        "Tai・note",
+        "https://note.com/tatablog/n/n53af9783992c"
+      ]
+    ]
+  },
+  "jimbocho-6": {
+    "name": "東方書店",
+    "query": "東方書店 1-3 東京都千代田区神田神保町",
+    "map": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E6%96%B9%E6%9B%B8%E5%BA%97%201-3%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E7%A5%9E%E7%94%B0%E7%A5%9E%E4%BF%9D%E7%94%BA",
+    "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=35.6954134,139.7598122",
+    "streetEmbed": "https://www.google.com/maps/embed?pb=!4v0!6m8!1m7!1sz5XmwPJNJEmeMyAvpaZ_qQ!2m2!1d35.6953593228803!2d139.75983632927088!3f340.1!4f0!5f0.7820865974627469",
+    "walkOrigin": "神保町駅 東京都千代田区",
+    "photos": [
+      [
+        "https://assets.st-note.com/img/1766624200-qAfoVxv0RUXTJ4QFpSgNDrs1.jpg?width=800",
+        "東方書店陳列的書籍",
+        "Tai・note",
+        "https://note.com/tatablog/n/n53af9783992c"
+      ]
+    ]
+  },
+  "jimbocho-7": {
+    "name": "ミロンガ・ヌオーバ（Milonga Nueva）",
+    "query": "ミロンガ ヌオーバ 東京都千代田区神田神保町1-3-3",
+    "map": "https://www.google.com/maps/search/?api=1&query=%E3%83%9F%E3%83%AD%E3%83%B3%E3%82%AC%20%E3%83%8C%E3%82%AA%E3%83%BC%E3%83%90%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E7%A5%9E%E7%94%B0%E7%A5%9E%E4%BF%9D%E7%94%BA1-3-3",
+    "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=35.69572172,139.75988551",
+    "streetEmbed": "https://www.google.com/maps/embed?pb=!4v0!6m8!1m7!1sB_d1TqS0mEuABD7UyKcSOQ!2m2!1d35.69567877200072!2d139.7598979400822!3f346.8!4f0!5f0.7820865974627469",
+    "walkOrigin": "神保町駅 東京都千代田区",
+    "photos": [
+      [
+        "https://p.potaufeu.asahi.com/c737-p/picture/31607698/17ec49fc99da895de133372868179cbd.jpg",
+        "Milonga Nueva 搬遷後的紅磚店面",
+        "朝日新聞デジタルマガジン＆",
+        "https://www.asahi.com/and/m/article/17079221"
+      ]
+    ]
   }
 };
 
@@ -1821,6 +1983,10 @@ document.addEventListener('keydown', event => {
 mapPreview.addEventListener('toggle', () => {
   if (!mapPreview.open || !activeLink) return;
   const place = places[activeLink.dataset.place];
+  if (activeLink.dataset.preview === 'street') {
+    mapFrame.src = place.streetEmbed;
+    return;
+  }
   const query = new URLSearchParams({ q: place.mapCenter ?? place.query, hl: 'zh-TW', output: 'embed' });
   if (place.mapZoom) query.set('z', place.mapZoom);
   mapFrame.src = 'https://www.google.com/maps?' + query;
@@ -1831,6 +1997,7 @@ function openPlace(link) {
   closePlace();
   activeLink = link;
   const place = places[link.dataset.place];
+  const mode = link.dataset.preview;
   byId('place-name').textContent = place.name;
   const note = byId('place-note');
   note.textContent = place.note ?? '';
@@ -1841,23 +2008,26 @@ function openPlace(link) {
   if (link.dataset.place !== '3' && place.street && !place.mapCenter) {
     const query = new URLSearchParams({
       api: '1',
-      origin: places[3].query,
+      origin: place.walkOrigin ?? places[3].query,
       destination: place.query,
       travelmode: 'walking'
     });
-    links.push(externalLink('從 JR 新日本橋站步行', 'https://www.google.com/maps/dir/?' + query));
+    links.push(externalLink(place.walkOrigin ? '從神保町站步行' : '從 JR 新日本橋站步行', 'https://www.google.com/maps/dir/?' + query));
   }
   const search = new URLSearchParams({ tbm: 'isch', q: place.query });
   links.push(externalLink('搜尋照片', 'https://www.google.com/search?' + search));
   for (const [label, url] of place.official ?? []) links.push(externalLink(label, url));
   byId('place-links').replaceChildren(...links);
 
-  mapPreview.hidden = !place.street;
-  mapFrame.title = place.name + '地圖';
+  const previewLabel = mode === 'street' ? '街景' : '地圖';
+  mapPreview.hidden = !place.street || mode === 'photo';
+  mapPreview.querySelector('summary').textContent = '在這裡查看' + previewLabel;
+  mapFrame.title = place.name + previewLabel;
+  mapPreview.open = mode === 'map' || mode === 'street';
   activePhotos = place.photos ?? [];
-  gallery.hidden = activePhotos.length === 0;
+  gallery.hidden = activePhotos.length === 0 || (mode && mode !== 'photo');
   byId('photo-controls').hidden = activePhotos.length < 2;
-  if (activePhotos.length) showPhoto(0);
+  if (!gallery.hidden) showPhoto(0);
 
   link.setAttribute('aria-expanded', 'true');
   link.closest('p').after(panel);
