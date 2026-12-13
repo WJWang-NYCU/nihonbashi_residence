@@ -251,6 +251,12 @@ summary { color: var(--link); cursor: pointer; }
 .shopping-links { display: inline-block; white-space: nowrap; margin-inline: .3em; color: var(--muted); font: .8rem/1.6 system-ui, sans-serif; }
 .shopping-links a { color: inherit; }
 .shopping-links span { margin-inline: .15em; }
+.shopping-places { display: grid; gap: .15rem 1rem; margin: .65rem 0 1.25rem; }
+.shopping-places > p { margin: 0; font: .95rem/1.7 system-ui, sans-serif; }
+.shopping-places > .place-panel { grid-column: 1 / -1; margin: .35rem 0; }
+@media (min-width: 40rem) {
+  .shopping-places { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 .shopping-map { width: min(100%, 44rem); }
 .shopping-map img, .shopping-photos img { aspect-ratio: auto; }
 .shopping-photos { align-items: start; }
@@ -821,8 +827,12 @@ summary { color: var(--link); cursor: pointer; }
         <p class="hall-links"><a href="https://www.fujitv.co.jp/b_hp/biblia/">富士電視台官方介紹與節目主視覺</a></p>
       </article>
       <h3 id="tokyo-shopping">服飾、可愛小物與角色商品</h3>
-      <p>喜歡流行服飾、髮飾、可愛小物，可以先看原宿與澀谷；喜歡動漫、漫畫和遊戲角色商品，可以選池袋。表參道則集中較多精品、設計商店與咖啡館，品牌服飾和餐飲的消費通常較高。</p>
-      <p>從 JR 新日本橋站<small class="shopping-links"> <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=JR%20%E6%96%B0%E6%97%A5%E6%9C%AC%E6%A9%8B%E9%A7%85%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA" data-place="shopping-jr" data-preview="map" aria-label="JR 新日本橋站：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a><span aria-hidden="true">／</span><a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.68899,139.77416&amp;heading=183.9" data-place="shopping-jr" data-preview="street" aria-label="JR 新日本橋站：街景" aria-expanded="false" aria-controls="place-panel">街景</a><span aria-hidden="true">／</span><a class="loc" href="https://commons.wikimedia.org/wiki/File:Shin-Nihombashi_Station_exit_-_July_14_2021_various_03_19_20_321000.jpeg" data-place="shopping-jr" data-preview="photo" aria-label="JR 新日本橋站：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small>附近出發，可先步行到三越前站<small class="shopping-links"> <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%E3%83%A1%E3%83%88%E3%83%AD%20%E4%B8%89%E8%B6%8A%E5%89%8D%E9%A7%85%20%E6%9D%B1%E4%BA%AC" data-place="shopping-mitsukoshi" data-preview="map" aria-label="三越前站：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a><span aria-hidden="true">／</span><a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.68498,139.77307&amp;heading=78.4" data-place="shopping-mitsukoshi" data-preview="street" aria-label="三越前站：街景" aria-expanded="false" aria-controls="place-panel">街景</a><span aria-hidden="true">／</span><a class="loc" href="https://commons.wikimedia.org/wiki/File:Mitsukoshi-Mitsukoshimae.jpg" data-place="shopping-mitsukoshi" data-preview="photo" aria-label="三越前站：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small>，搭東京 Metro 半藏門線。</p>
+      <p>原宿與澀谷適合找流行服飾、髮飾和可愛小物。想逛動漫、漫畫和遊戲角色商品，可選池袋。表參道以精品、設計商店和咖啡館為主，服飾和餐飲的消費通常較高。</p>
+      <p>從 JR 新日本橋站步行到三越前站，搭東京 Metro 半藏門線。</p>
+        <div class="shopping-places" role="group" aria-label="地點預覽">
+          <p>JR 新日本橋站 <small class="shopping-links"> <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=JR%20%E6%96%B0%E6%97%A5%E6%9C%AC%E6%A9%8B%E9%A7%85%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA" data-place="shopping-jr" data-preview="map" aria-label="JR 新日本橋站：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a><span aria-hidden="true">／</span><a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.68899,139.77416&amp;heading=183.9" data-place="shopping-jr" data-preview="street" aria-label="JR 新日本橋站：街景" aria-expanded="false" aria-controls="place-panel">街景</a><span aria-hidden="true">／</span><a class="loc" href="https://commons.wikimedia.org/wiki/File:Shin-Nihombashi_Station_exit_-_July_14_2021_various_03_19_20_321000.jpeg" data-place="shopping-jr" data-preview="photo" aria-label="JR 新日本橋站：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small></p>
+          <p>三越前站 <small class="shopping-links"> <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%E3%83%A1%E3%83%88%E3%83%AD%20%E4%B8%89%E8%B6%8A%E5%89%8D%E9%A7%85%20%E6%9D%B1%E4%BA%AC" data-place="shopping-mitsukoshi" data-preview="map" aria-label="三越前站：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a><span aria-hidden="true">／</span><a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.68498,139.77307&amp;heading=78.4" data-place="shopping-mitsukoshi" data-preview="street" aria-label="三越前站：街景" aria-expanded="false" aria-controls="place-panel">街景</a><span aria-hidden="true">／</span><a class="loc" href="https://commons.wikimedia.org/wiki/File:Mitsukoshi-Mitsukoshimae.jpg" data-place="shopping-mitsukoshi" data-preview="photo" aria-label="三越前站：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small></p>
+        </div>
       <nav class="shopping-nav" aria-label="四個購物地區">
         <a href="#shopping-harajuku">原宿</a>
         <a href="#shopping-shibuya">澀谷</a>
@@ -831,21 +841,29 @@ summary { color: var(--link); cursor: pointer; }
       </nav>
       <article class="media-work" id="shopping-harajuku">
         <h4>一、原宿｜少女服飾、可愛小物與甜點</h4>
-        <p>原宿<small class="shopping-links"> <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%20%E5%8E%9F%E5%AE%BF" data-place="shopping-harajuku" data-preview="map" aria-label="原宿：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a><span aria-hidden="true">／</span><a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.67023,139.70279&amp;heading=303.1" data-place="shopping-harajuku" data-preview="street" aria-label="原宿：街景" aria-expanded="false" aria-controls="place-panel">街景</a><span aria-hidden="true">／</span><a class="loc" href="https://www.gotokyo.org/en/destinations/western-tokyo/harajuku/" data-place="shopping-harajuku" data-preview="photo" aria-label="原宿：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small>的竹下通<small class="shopping-links"> <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E7%AB%B9%E4%B8%8B%E9%80%9A%E3%82%8A%20%E5%8E%9F%E5%AE%BF%20%E6%9D%B1%E4%BA%AC" data-place="shopping-takeshita" data-preview="map" aria-label="竹下通：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a><span aria-hidden="true">／</span><a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.67128,139.70308&amp;heading=85.3" data-place="shopping-takeshita" data-preview="street" aria-label="竹下通：街景" aria-expanded="false" aria-controls="place-panel">街景</a><span aria-hidden="true">／</span><a class="loc" href="https://www.gotokyo.org/en/spot/48/index.html" data-place="shopping-takeshita" data-preview="photo" aria-label="竹下通：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small>有少女服飾、髮飾、配件、可麗餅與拍貼店，較容易找到價格親切的小物。Laforet 原宿<small class="shopping-links"> <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E3%83%A9%E3%83%95%E3%82%A9%E3%83%BC%E3%83%AC%E5%8E%9F%E5%AE%BF%20%E7%A5%9E%E5%AE%AE%E5%89%8D1-11-6%20%E6%9D%B1%E4%BA%AC" data-place="shopping-laforet" data-preview="map" aria-label="Laforet 原宿：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a><span aria-hidden="true">／</span><a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.66917,139.70505&amp;heading=207.6" data-place="shopping-laforet" data-preview="street" aria-label="Laforet 原宿：街景" aria-expanded="false" aria-controls="place-panel">街景</a><span aria-hidden="true">／</span><a class="loc" href="https://www.gotokyo.org/en/spot/35/index.html" data-place="shopping-laforet" data-preview="photo" aria-label="Laforet 原宿：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small>集中了不同風格的年輕服飾品牌，KIDDY LAND<small class="shopping-links"> <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E3%82%AD%E3%83%87%E3%82%A4%E3%83%A9%E3%83%B3%E3%83%89%E5%8E%9F%E5%AE%BF%E5%BA%97%20%E6%9C%AC%E9%A4%A8%20%E7%A5%9E%E5%AE%AE%E5%89%8D6-1-9" data-place="shopping-kiddy" data-preview="map" aria-label="KIDDY LAND：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a><span aria-hidden="true">／</span><a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.66792,139.70675&amp;heading=322.6" data-place="shopping-kiddy" data-preview="street" aria-label="KIDDY LAND：街景" aria-expanded="false" aria-controls="place-panel">街景</a><span aria-hidden="true">／</span><a class="loc" href="https://commons.wikimedia.org/wiki/File:Kiddy_Land.jpg" data-place="shopping-kiddy" data-preview="photo" aria-label="KIDDY LAND：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small>則以角色商品為主。假日人潮較多。</p>
-        <p><strong>逛街搭配</strong>　竹下通 → Laforet 原宿 → KIDDY LAND。竹下通西端靠近 JR 原宿站<small class="shopping-links"> <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=JR%20%E5%8E%9F%E5%AE%BF%E9%A7%85%20%E6%9D%B1%E4%BA%AC" data-place="shopping-harajuku-jr" data-preview="map" aria-label="JR 原宿站：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a><span aria-hidden="true">／</span><a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.67017,139.70262&amp;heading=15.7" data-place="shopping-harajuku-jr" data-preview="street" aria-label="JR 原宿站：街景" aria-expanded="false" aria-controls="place-panel">街景</a><span aria-hidden="true">／</span><a class="loc" href="https://www.gotokyo.org/en/destinations/western-tokyo/harajuku/" data-place="shopping-harajuku-jr" data-preview="photo" aria-label="JR 原宿站：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small>竹下口，沿竹下通往東步行，再經明治通前往 Laforet 和表參道上的 KIDDY LAND。</p>
-        <p><strong>交通</strong>　三越前 Z09 → 半藏門線往澀谷 → 表參道 Z02 → 轉千代田線往代代木上原 → 明治神宮前〈原宿〉C03<small class="shopping-links"> <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%98%8E%E6%B2%BB%E7%A5%9E%E5%AE%AE%E5%89%8D%E3%80%88%E5%8E%9F%E5%AE%BF%E3%80%89%E9%A7%85%20%E6%9D%B1%E4%BA%AC" data-place="shopping-meiji" data-preview="map" aria-label="明治神宮前〈原宿〉站：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a><span aria-hidden="true">／</span><a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.66903,139.70391&amp;heading=206.3" data-place="shopping-meiji" data-preview="street" aria-label="明治神宮前〈原宿〉站：街景" aria-expanded="false" aria-controls="place-panel">街景</a><span aria-hidden="true">／</span><a class="loc" href="https://commons.wikimedia.org/wiki/File:Meji-jingumae_Sta._Exit-7.JPG" data-place="shopping-meiji" data-preview="photo" aria-label="明治神宮前〈原宿〉站：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small>。轉乘後只搭一站。</p>
+        <p>竹下通有少女服飾、髮飾、配件、可麗餅與拍貼店，較容易找到價格親切的小物。Laforet 原宿集中了不同風格的年輕服飾品牌，KIDDY LAND則以角色商品為主。假日人潮較多。</p>
+        <p><strong>逛街搭配</strong>　竹下通 → Laforet 原宿 → KIDDY LAND。竹下通西端靠近 JR 原宿站竹下口，沿竹下通往東步行，再經明治通前往 Laforet 和表參道上的 KIDDY LAND。</p>
+        <p><strong>交通</strong>　三越前 Z09 → 半藏門線往澀谷 → 表參道 Z02 → 轉千代田線往代代木上原 → 明治神宮前〈原宿〉C03。千代田線搭一站。</p>
         <figure class="bay-map shopping-map">
           <a href="assets/tokyo-shopping/01-harajuku-route.svg" target="_blank" rel="noopener" aria-label="放大原宿交通圖">
             <picture><source srcset="assets/tokyo-shopping/01-harajuku-route.svg" type="image/svg+xml"><img src="assets/tokyo-shopping/01-harajuku-route.png" width="2040" height="1700" loading="lazy" decoding="async" alt="原宿交通圖"></picture>
           </a>
-          <figcaption>全程站序與表參道轉乘示意。 <a href="assets/tokyo-shopping/01-harajuku-route.svg" target="_blank" rel="noopener">放大</a> · <a href="assets/tokyo-shopping/01-harajuku-route.png" target="_blank" rel="noopener">PNG</a></figcaption>
+          <figcaption>在表參道轉千代田線。 <a href="assets/tokyo-shopping/01-harajuku-route.svg" target="_blank" rel="noopener">放大</a> · <a href="assets/tokyo-shopping/01-harajuku-route.png" target="_blank" rel="noopener">PNG</a></figcaption>
         </figure>
         <figure class="bay-map shopping-map" id="harajuku-omotesando-walk">
           <a href="assets/tokyo-shopping/05-harajuku-omotesando-walk.svg" target="_blank" rel="noopener" aria-label="放大原宿與表參道共用街區圖">
             <picture><source srcset="assets/tokyo-shopping/05-harajuku-omotesando-walk.svg" type="image/svg+xml"><img src="assets/tokyo-shopping/05-harajuku-omotesando-walk.png" width="2040" height="1700" loading="lazy" decoding="async" alt="原宿與表參道共用街區圖"></picture>
           </a>
-          <figcaption>虛線標示竹下通、Laforet 與 KIDDY LAND 的步行搭配，車站符號代表概略位置。 <a href="assets/tokyo-shopping/05-harajuku-omotesando-walk.svg" target="_blank" rel="noopener">放大</a> · <a href="assets/tokyo-shopping/05-harajuku-omotesando-walk.png" target="_blank" rel="noopener">PNG</a></figcaption>
+          <figcaption>虛線連接竹下通、Laforet 原宿與 KIDDY LAND。 <a href="assets/tokyo-shopping/05-harajuku-omotesando-walk.svg" target="_blank" rel="noopener">放大</a> · <a href="assets/tokyo-shopping/05-harajuku-omotesando-walk.png" target="_blank" rel="noopener">PNG</a></figcaption>
         </figure>
+        <div class="shopping-places" role="group" aria-label="地點預覽">
+          <p>原宿 <small class="shopping-links"> <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%20%E5%8E%9F%E5%AE%BF" data-place="shopping-harajuku" data-preview="map" aria-label="原宿：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a><span aria-hidden="true">／</span><a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.67023,139.70279&amp;heading=303.1" data-place="shopping-harajuku" data-preview="street" aria-label="原宿：街景" aria-expanded="false" aria-controls="place-panel">街景</a><span aria-hidden="true">／</span><a class="loc" href="https://www.gotokyo.org/en/destinations/western-tokyo/harajuku/" data-place="shopping-harajuku" data-preview="photo" aria-label="原宿：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small></p>
+          <p>竹下通 <small class="shopping-links"> <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E7%AB%B9%E4%B8%8B%E9%80%9A%E3%82%8A%20%E5%8E%9F%E5%AE%BF%20%E6%9D%B1%E4%BA%AC" data-place="shopping-takeshita" data-preview="map" aria-label="竹下通：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a><span aria-hidden="true">／</span><a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.67128,139.70308&amp;heading=85.3" data-place="shopping-takeshita" data-preview="street" aria-label="竹下通：街景" aria-expanded="false" aria-controls="place-panel">街景</a><span aria-hidden="true">／</span><a class="loc" href="https://www.gotokyo.org/en/spot/48/index.html" data-place="shopping-takeshita" data-preview="photo" aria-label="竹下通：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small></p>
+          <p>Laforet 原宿 <small class="shopping-links"> <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E3%83%A9%E3%83%95%E3%82%A9%E3%83%BC%E3%83%AC%E5%8E%9F%E5%AE%BF%20%E7%A5%9E%E5%AE%AE%E5%89%8D1-11-6%20%E6%9D%B1%E4%BA%AC" data-place="shopping-laforet" data-preview="map" aria-label="Laforet 原宿：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a><span aria-hidden="true">／</span><a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.66917,139.70505&amp;heading=207.6" data-place="shopping-laforet" data-preview="street" aria-label="Laforet 原宿：街景" aria-expanded="false" aria-controls="place-panel">街景</a><span aria-hidden="true">／</span><a class="loc" href="https://www.gotokyo.org/en/spot/35/index.html" data-place="shopping-laforet" data-preview="photo" aria-label="Laforet 原宿：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small></p>
+          <p>KIDDY LAND <small class="shopping-links"> <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E3%82%AD%E3%83%87%E3%82%A4%E3%83%A9%E3%83%B3%E3%83%89%E5%8E%9F%E5%AE%BF%E5%BA%97%20%E6%9C%AC%E9%A4%A8%20%E7%A5%9E%E5%AE%AE%E5%89%8D6-1-9" data-place="shopping-kiddy" data-preview="map" aria-label="KIDDY LAND：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a><span aria-hidden="true">／</span><a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.66792,139.70675&amp;heading=322.6" data-place="shopping-kiddy" data-preview="street" aria-label="KIDDY LAND：街景" aria-expanded="false" aria-controls="place-panel">街景</a><span aria-hidden="true">／</span><a class="loc" href="https://commons.wikimedia.org/wiki/File:Kiddy_Land.jpg" data-place="shopping-kiddy" data-preview="photo" aria-label="KIDDY LAND：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small></p>
+          <p>JR 原宿站 <small class="shopping-links"> <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=JR%20%E5%8E%9F%E5%AE%BF%E9%A7%85%20%E6%9D%B1%E4%BA%AC" data-place="shopping-harajuku-jr" data-preview="map" aria-label="JR 原宿站：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a><span aria-hidden="true">／</span><a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.67017,139.70262&amp;heading=15.7" data-place="shopping-harajuku-jr" data-preview="street" aria-label="JR 原宿站：街景" aria-expanded="false" aria-controls="place-panel">街景</a><span aria-hidden="true">／</span><a class="loc" href="https://www.gotokyo.org/en/destinations/western-tokyo/harajuku/" data-place="shopping-harajuku-jr" data-preview="photo" aria-label="JR 原宿站：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small></p>
+          <p>明治神宮前〈原宿〉站 <small class="shopping-links"> <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%98%8E%E6%B2%BB%E7%A5%9E%E5%AE%AE%E5%89%8D%E3%80%88%E5%8E%9F%E5%AE%BF%E3%80%89%E9%A7%85%20%E6%9D%B1%E4%BA%AC" data-place="shopping-meiji" data-preview="map" aria-label="明治神宮前〈原宿〉站：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a><span aria-hidden="true">／</span><a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.66903,139.70391&amp;heading=206.3" data-place="shopping-meiji" data-preview="street" aria-label="明治神宮前〈原宿〉站：街景" aria-expanded="false" aria-controls="place-panel">街景</a><span aria-hidden="true">／</span><a class="loc" href="https://commons.wikimedia.org/wiki/File:Meji-jingumae_Sta._Exit-7.JPG" data-place="shopping-meiji" data-preview="photo" aria-label="明治神宮前〈原宿〉站：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small></p>
+        </div>
         <div class="chapter-images shopping-photos">
           <figure>
             <img src="https://www.gotokyo.org/en/spot/48/images/main.webp" alt="竹下通街景" loading="lazy" decoding="async">
@@ -863,15 +881,23 @@ summary { color: var(--link); cursor: pointer; }
       </article>
       <article class="media-work" id="shopping-shibuya">
         <h4>二、澀谷｜服飾、美妝與遊戲商品</h4>
-        <p>澀谷<small class="shopping-links"> <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%20%E6%B8%8B%E8%B0%B7" data-place="shopping-shibuya" data-preview="map" aria-label="澀谷：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a><span aria-hidden="true">／</span><a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.65951,139.70059&amp;heading=160.7" data-place="shopping-shibuya" data-preview="street" aria-label="澀谷：街景" aria-expanded="false" aria-controls="place-panel">街景</a><span aria-hidden="true">／</span><a class="loc" href="https://www.gotokyo.org/en/destinations/western-tokyo/shibuya/" data-place="shopping-shibuya" data-preview="photo" aria-label="澀谷：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small>的SHIBUYA109<small class="shopping-links"> <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=SHIBUYA109%20%E6%B8%8B%E8%B0%B7%20%E9%81%93%E7%8E%84%E5%9D%822-29-1" data-place="shopping-109" data-preview="map" aria-label="SHIBUYA109：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a><span aria-hidden="true">／</span><a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.65968,139.69912&amp;heading=139.9" data-place="shopping-109" data-preview="street" aria-label="SHIBUYA109：街景" aria-expanded="false" aria-controls="place-panel">街景</a><span aria-hidden="true">／</span><a class="loc" href="https://www.gotokyo.org/en/spot/66/index.html" data-place="shopping-109" data-preview="photo" aria-label="SHIBUYA109：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small>適合看流行服飾、美妝與配件。澀谷 PARCO<small class="shopping-links"> <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%B8%8B%E8%B0%B7PARCO%20%E5%AE%87%E7%94%B0%E5%B7%9D%E7%94%BA15-1" data-place="shopping-parco" data-preview="map" aria-label="澀谷 PARCO：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a><span aria-hidden="true">／</span><a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.66207,139.69862&amp;heading=39.7" data-place="shopping-parco" data-preview="street" aria-label="澀谷 PARCO：街景" aria-expanded="false" aria-controls="place-panel">街景</a><span aria-hidden="true">／</span><a class="loc" href="https://commons.wikimedia.org/wiki/File:Shibuya_PARCO_2026-0807.jpg" data-place="shopping-parco" data-preview="photo" aria-label="澀谷 PARCO：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small>則可搭配設計品牌與角色商品，6 樓有 Pokémon Center SHIBUYA<small class="shopping-links"> <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=Pok%C3%A9mon%20Center%20SHIBUYA%20%E6%B8%8B%E8%B0%B7PARCO%206F" data-place="shopping-poke-shibuya" data-preview="map" aria-label="Pokémon Center SHIBUYA：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a><span aria-hidden="true">／</span><a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.66207,139.69862&amp;heading=39.7" data-place="shopping-poke-shibuya" data-preview="street" aria-label="Pokémon Center SHIBUYA：街景" aria-expanded="false" aria-controls="place-panel">街景</a><span aria-hidden="true">／</span><a class="loc" href="https://shop.pokemon.co.jp/en/shop/pokemoncenter-shibuya" data-place="shopping-poke-shibuya" data-preview="photo" aria-label="Pokémon Center SHIBUYA：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small> 和 Nintendo TOKYO<small class="shopping-links"> <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=Nintendo%20TOKYO%20%E6%B8%8B%E8%B0%B7PARCO%206F" data-place="shopping-nintendo" data-preview="map" aria-label="Nintendo TOKYO：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a><span aria-hidden="true">／</span><a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.66207,139.69862&amp;heading=39.7" data-place="shopping-nintendo" data-preview="street" aria-label="Nintendo TOKYO：街景" aria-expanded="false" aria-controls="place-panel">街景</a><span aria-hidden="true">／</span><a class="loc" href="https://www.nintendo.com/jp/officialstore/index.html" data-place="shopping-nintendo" data-preview="photo" aria-label="Nintendo TOKYO：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small>，適合找寶可夢、瑪利歐、薩爾達等商品。</p>
-        <p>澀谷的價格範圍很廣。想找平價流行服飾可先逛 SHIBUYA109，想比較設計師品牌則看澀谷 PARCO 的品牌與樓層。</p>
-        <p><strong>交通</strong>　三越前 Z09 → 半藏門線往澀谷 → 澀谷 Z01<small class="shopping-links"> <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%E3%83%A1%E3%83%88%E3%83%AD%20%E6%B8%8B%E8%B0%B7%E9%A7%85%20%E6%9D%B1%E4%BA%AC" data-place="shopping-shibuya-station" data-preview="map" aria-label="澀谷站：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a><span aria-hidden="true">／</span><a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.65896,139.70119&amp;heading=358.4" data-place="shopping-shibuya-station" data-preview="street" aria-label="澀谷站：街景" aria-expanded="false" aria-controls="place-panel">街景</a><span aria-hidden="true">／</span><a class="loc" href="https://commons.wikimedia.org/wiki/File:%E6%B8%8B%E8%B0%B7%E9%A7%85%E5%85%A8%E6%99%AF2025.jpg" data-place="shopping-shibuya-station" data-preview="photo" aria-label="澀谷站：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small>。不用轉車。</p>
+        <p>澀谷的SHIBUYA109適合看流行服飾、美妝與配件。澀谷 PARCO則可搭配設計品牌與角色商品，6 樓有 Pokémon Center SHIBUYA 和 Nintendo TOKYO，適合找寶可夢、瑪利歐、薩爾達等商品。</p>
+        <p>想找平價流行服飾可先逛 SHIBUYA109，想看設計師品牌可逛澀谷 PARCO。</p>
+        <p><strong>交通</strong>　三越前 Z09 → 半藏門線往澀谷 → 澀谷 Z01。不用轉車。</p>
         <figure class="bay-map shopping-map">
           <a href="assets/tokyo-shopping/02-shibuya-route.svg" target="_blank" rel="noopener" aria-label="放大澀谷交通圖">
             <picture><source srcset="assets/tokyo-shopping/02-shibuya-route.svg" type="image/svg+xml"><img src="assets/tokyo-shopping/02-shibuya-route.png" width="2040" height="1700" loading="lazy" decoding="async" alt="澀谷交通圖"></picture>
           </a>
-          <figcaption>半藏門線全程站序，抵達後再步行至各商場。 <a href="assets/tokyo-shopping/02-shibuya-route.svg" target="_blank" rel="noopener">放大</a> · <a href="assets/tokyo-shopping/02-shibuya-route.png" target="_blank" rel="noopener">PNG</a></figcaption>
+          <figcaption>搭半藏門線直達澀谷。 <a href="assets/tokyo-shopping/02-shibuya-route.svg" target="_blank" rel="noopener">放大</a> · <a href="assets/tokyo-shopping/02-shibuya-route.png" target="_blank" rel="noopener">PNG</a></figcaption>
         </figure>
+        <div class="shopping-places" role="group" aria-label="地點預覽">
+          <p>澀谷 <small class="shopping-links"> <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%20%E6%B8%8B%E8%B0%B7" data-place="shopping-shibuya" data-preview="map" aria-label="澀谷：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a><span aria-hidden="true">／</span><a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.65951,139.70059&amp;heading=160.7" data-place="shopping-shibuya" data-preview="street" aria-label="澀谷：街景" aria-expanded="false" aria-controls="place-panel">街景</a><span aria-hidden="true">／</span><a class="loc" href="https://www.gotokyo.org/en/destinations/western-tokyo/shibuya/" data-place="shopping-shibuya" data-preview="photo" aria-label="澀谷：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small></p>
+          <p>SHIBUYA109 <small class="shopping-links"> <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=SHIBUYA109%20%E6%B8%8B%E8%B0%B7%20%E9%81%93%E7%8E%84%E5%9D%822-29-1" data-place="shopping-109" data-preview="map" aria-label="SHIBUYA109：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a><span aria-hidden="true">／</span><a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.65968,139.69912&amp;heading=139.9" data-place="shopping-109" data-preview="street" aria-label="SHIBUYA109：街景" aria-expanded="false" aria-controls="place-panel">街景</a><span aria-hidden="true">／</span><a class="loc" href="https://www.gotokyo.org/en/spot/66/index.html" data-place="shopping-109" data-preview="photo" aria-label="SHIBUYA109：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small></p>
+          <p>澀谷 PARCO <small class="shopping-links"> <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%B8%8B%E8%B0%B7PARCO%20%E5%AE%87%E7%94%B0%E5%B7%9D%E7%94%BA15-1" data-place="shopping-parco" data-preview="map" aria-label="澀谷 PARCO：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a><span aria-hidden="true">／</span><a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.66207,139.69862&amp;heading=39.7" data-place="shopping-parco" data-preview="street" aria-label="澀谷 PARCO：街景" aria-expanded="false" aria-controls="place-panel">街景</a><span aria-hidden="true">／</span><a class="loc" href="https://commons.wikimedia.org/wiki/File:Shibuya_PARCO_2026-0807.jpg" data-place="shopping-parco" data-preview="photo" aria-label="澀谷 PARCO：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small></p>
+          <p>Pokémon Center SHIBUYA <small class="shopping-links"> <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=Pok%C3%A9mon%20Center%20SHIBUYA%20%E6%B8%8B%E8%B0%B7PARCO%206F" data-place="shopping-poke-shibuya" data-preview="map" aria-label="Pokémon Center SHIBUYA：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a><span aria-hidden="true">／</span><a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.66207,139.69862&amp;heading=39.7" data-place="shopping-poke-shibuya" data-preview="street" aria-label="Pokémon Center SHIBUYA：街景" aria-expanded="false" aria-controls="place-panel">街景</a><span aria-hidden="true">／</span><a class="loc" href="https://shop.pokemon.co.jp/en/shop/pokemoncenter-shibuya" data-place="shopping-poke-shibuya" data-preview="photo" aria-label="Pokémon Center SHIBUYA：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small></p>
+          <p>Nintendo TOKYO <small class="shopping-links"> <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=Nintendo%20TOKYO%20%E6%B8%8B%E8%B0%B7PARCO%206F" data-place="shopping-nintendo" data-preview="map" aria-label="Nintendo TOKYO：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a><span aria-hidden="true">／</span><a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.66207,139.69862&amp;heading=39.7" data-place="shopping-nintendo" data-preview="street" aria-label="Nintendo TOKYO：街景" aria-expanded="false" aria-controls="place-panel">街景</a><span aria-hidden="true">／</span><a class="loc" href="https://www.nintendo.com/jp/officialstore/index.html" data-place="shopping-nintendo" data-preview="photo" aria-label="Nintendo TOKYO：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small></p>
+          <p>澀谷站 <small class="shopping-links"> <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%E3%83%A1%E3%83%88%E3%83%AD%20%E6%B8%8B%E8%B0%B7%E9%A7%85%20%E6%9D%B1%E4%BA%AC" data-place="shopping-shibuya-station" data-preview="map" aria-label="澀谷站：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a><span aria-hidden="true">／</span><a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.65896,139.70119&amp;heading=358.4" data-place="shopping-shibuya-station" data-preview="street" aria-label="澀谷站：街景" aria-expanded="false" aria-controls="place-panel">街景</a><span aria-hidden="true">／</span><a class="loc" href="https://commons.wikimedia.org/wiki/File:%E6%B8%8B%E8%B0%B7%E9%A7%85%E5%85%A8%E6%99%AF2025.jpg" data-place="shopping-shibuya-station" data-preview="photo" aria-label="澀谷站：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small></p>
+        </div>
         <div class="chapter-images shopping-photos">
           <figure>
             <img src="https://www.gotokyo.org/en/spot/66/images/main.webp" alt="SHIBUYA109 外觀" loading="lazy" decoding="async">
@@ -885,22 +911,30 @@ summary { color: var(--link); cursor: pointer; }
       </article>
       <article class="media-work" id="shopping-ikebukuro">
         <h4>三、池袋｜動漫、漫畫與角色商品</h4>
-        <p>池袋<small class="shopping-links"> <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%20%E6%B1%A0%E8%A2%8B" data-place="shopping-ikebukuro" data-preview="map" aria-label="池袋：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a><span aria-hidden="true">／</span><a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.7304,139.71325&amp;heading=357.8" data-place="shopping-ikebukuro" data-preview="street" aria-label="池袋：街景" aria-expanded="false" aria-controls="place-panel">街景</a><span aria-hidden="true">／</span><a class="loc" href="https://www.gotokyo.org/en/destinations/northern-tokyo/ikebukuro/" data-place="shopping-ikebukuro" data-preview="photo" aria-label="池袋：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small>的 animate 池袋本店<small class="shopping-links"> <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E3%82%A2%E3%83%8B%E3%83%A1%E3%82%A4%E3%83%88%E6%B1%A0%E8%A2%8B%E6%9C%AC%E5%BA%97%20%E6%9D%B1%E6%B1%A0%E8%A2%8B1-20-7" data-place="shopping-animate" data-preview="map" aria-label="animate 池袋本店：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a><span aria-hidden="true">／</span><a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.73106,139.71522&amp;heading=239.7" data-place="shopping-animate" data-preview="street" aria-label="animate 池袋本店：街景" aria-expanded="false" aria-controls="place-panel">街景</a><span aria-hidden="true">／</span><a class="loc" href="https://www.animate.co.jp/en/shop/ikebukuro/" data-place="shopping-animate" data-preview="photo" aria-label="animate 池袋本店：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small> 適合找漫畫、動漫周邊與特定作品的商品。Sunshine City 太陽城<small class="shopping-links"> <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E3%82%B5%E3%83%B3%E3%82%B7%E3%83%A3%E3%82%A4%E3%83%B3%E3%82%B7%E3%83%86%E3%82%A3%20%E6%9D%B1%E6%B1%A0%E8%A2%8B3-1" data-place="shopping-sunshine" data-preview="map" aria-label="Sunshine City 太陽城：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a><span aria-hidden="true">／</span><a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.72952,139.71797&amp;heading=25.8" data-place="shopping-sunshine" data-preview="street" aria-label="Sunshine City 太陽城：街景" aria-expanded="false" aria-controls="place-panel">街景</a><span aria-hidden="true">／</span><a class="loc" href="https://commons.wikimedia.org/wiki/File:Sunshine_60.JPG" data-place="shopping-sunshine" data-preview="photo" aria-label="Sunshine City 太陽城：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small> alpa 2 樓有 Pokémon Center MEGA TOKYO<small class="shopping-links"> <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%A1%E3%82%AC%E3%83%88%E3%82%A6%E3%82%AD%E3%83%A7%E3%83%BC%20%E3%82%B5%E3%83%B3%E3%82%B7%E3%83%A3%E3%82%A4%E3%83%B3%E3%82%B7%E3%83%86%E3%82%A3%20alpa%202F" data-place="shopping-poke-ike" data-preview="map" aria-label="Pokémon Center MEGA TOKYO：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a><span aria-hidden="true">／</span><a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.72952,139.71797&amp;heading=25.8" data-place="shopping-poke-ike" data-preview="street" aria-label="Pokémon Center MEGA TOKYO：街景" aria-expanded="false" aria-controls="place-panel">街景</a><span aria-hidden="true">／</span><a class="loc" href="https://shop.pokemon.co.jp/en/shop/pokemoncenter-megatokyo/" data-place="shopping-poke-ike" data-preview="photo" aria-label="Pokémon Center MEGA TOKYO：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small>，可搭配安排。</p>
-        <p><strong>交通</strong>　三越前 Z09 → 半藏門線往澀谷 → 大手町 Z08／M18<small class="shopping-links"> <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%E3%83%A1%E3%83%88%E3%83%AD%20%E5%A4%A7%E6%89%8B%E7%94%BA%E9%A7%85%20%E6%9D%B1%E4%BA%AC" data-place="shopping-otemachi" data-preview="map" aria-label="大手町站：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a><span aria-hidden="true">／</span><a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.68643,139.76502&amp;heading=72.9" data-place="shopping-otemachi" data-preview="street" aria-label="大手町站：街景" aria-expanded="false" aria-controls="place-panel">街景</a><span aria-hidden="true">／</span><a class="loc" href="https://commons.wikimedia.org/wiki/File:Tokyo-Metro_Otemachi-STA_B9b-Entrance.jpg" data-place="shopping-otemachi" data-preview="photo" aria-label="大手町站：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small> → 轉丸之內線往池袋 → 池袋 M25<small class="shopping-links"> <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%B1%A0%E8%A2%8B%E9%A7%85%20%E6%9D%B1%E5%8F%A3%20%E6%9D%B1%E4%BA%AC" data-place="shopping-ikebukuro-station" data-preview="map" aria-label="池袋站：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a><span aria-hidden="true">／</span><a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.73013,139.71219&amp;heading=30.0" data-place="shopping-ikebukuro-station" data-preview="street" aria-label="池袋站：街景" aria-expanded="false" aria-controls="place-panel">街景</a><span aria-hidden="true">／</span><a class="loc" href="https://commons.wikimedia.org/wiki/File:East_entrance_of_Ikebukuro_Station_2026-10-08.jpg" data-place="shopping-ikebukuro-station" data-preview="photo" aria-label="池袋站：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small>。</p>
+        <p>池袋的 animate 池袋本店 適合找漫畫、動漫周邊與特定作品的商品。Sunshine City 太陽城 alpa 2 樓有 Pokémon Center MEGA TOKYO。</p>
+        <p><strong>交通</strong>　三越前 Z09 → 半藏門線往澀谷 → 大手町 Z08／M18 → 轉丸之內線往池袋 → 池袋 M25。</p>
         <figure class="bay-map shopping-map">
           <a href="assets/tokyo-shopping/03-ikebukuro-route.svg" target="_blank" rel="noopener" aria-label="放大池袋交通圖">
             <picture><source srcset="assets/tokyo-shopping/03-ikebukuro-route.svg" type="image/svg+xml"><img src="assets/tokyo-shopping/03-ikebukuro-route.png" width="2040" height="1700" loading="lazy" decoding="async" alt="池袋交通圖"></picture>
           </a>
-          <figcaption>全程站序與大手町轉乘示意。 <a href="assets/tokyo-shopping/03-ikebukuro-route.svg" target="_blank" rel="noopener">放大</a> · <a href="assets/tokyo-shopping/03-ikebukuro-route.png" target="_blank" rel="noopener">PNG</a></figcaption>
+          <figcaption>在大手町轉丸之內線。 <a href="assets/tokyo-shopping/03-ikebukuro-route.svg" target="_blank" rel="noopener">放大</a> · <a href="assets/tokyo-shopping/03-ikebukuro-route.png" target="_blank" rel="noopener">PNG</a></figcaption>
         </figure>
-        <p>從池袋站東口一帶出發，可沿 Sunshine 60 通走，在 Round One 與 UNIQLO 的路口往北轉至 animate 本店正門；前往太陽城則沿 Sunshine 60 通繼續走，從 Sunshine Vision 旁搭電扶梯進入地下通道。</p>
+        <p>從池袋站東口沿 Sunshine 60 通步行。去 animate 本店，在 Round One 與 UNIQLO 的路口往北轉。去太陽城，沿 Sunshine 60 通直走到 Sunshine Vision，從旁邊的電扶梯進地下通道。</p>
         <figure class="bay-map shopping-map">
           <a href="assets/tokyo-shopping/06-ikebukuro-walk.svg" target="_blank" rel="noopener" aria-label="放大池袋站東口與兩處入口步行圖">
             <img src="assets/tokyo-shopping/06-ikebukuro-walk.svg" width="1020" height="570" loading="lazy" decoding="async" alt="池袋站東口與兩處入口步行圖">
           </a>
-          <figcaption>地面與地下步行關係依官方交通指南簡化。 <a href="assets/tokyo-shopping/06-ikebukuro-walk.svg" target="_blank" rel="noopener">放大</a></figcaption>
+          <figcaption>animate 走地面正門，太陽城可走地下通道。 <a href="assets/tokyo-shopping/06-ikebukuro-walk.svg" target="_blank" rel="noopener">放大</a></figcaption>
         </figure>
         <p class="hall-links"><a href="https://www.animate.co.jp/en/shop/ikebukuro/access/">animate 正門與路口照片</a> · <a href="https://sunshinecity.jp/en/aquarium/access/">太陽城地下通道入口指引</a></p>
+        <div class="shopping-places" role="group" aria-label="地點預覽">
+          <p>池袋 <small class="shopping-links"> <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%20%E6%B1%A0%E8%A2%8B" data-place="shopping-ikebukuro" data-preview="map" aria-label="池袋：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a><span aria-hidden="true">／</span><a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.7304,139.71325&amp;heading=357.8" data-place="shopping-ikebukuro" data-preview="street" aria-label="池袋：街景" aria-expanded="false" aria-controls="place-panel">街景</a><span aria-hidden="true">／</span><a class="loc" href="https://www.gotokyo.org/en/destinations/northern-tokyo/ikebukuro/" data-place="shopping-ikebukuro" data-preview="photo" aria-label="池袋：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small></p>
+          <p>animate 池袋本店 <small class="shopping-links"> <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E3%82%A2%E3%83%8B%E3%83%A1%E3%82%A4%E3%83%88%E6%B1%A0%E8%A2%8B%E6%9C%AC%E5%BA%97%20%E6%9D%B1%E6%B1%A0%E8%A2%8B1-20-7" data-place="shopping-animate" data-preview="map" aria-label="animate 池袋本店：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a><span aria-hidden="true">／</span><a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.73106,139.71522&amp;heading=239.7" data-place="shopping-animate" data-preview="street" aria-label="animate 池袋本店：街景" aria-expanded="false" aria-controls="place-panel">街景</a><span aria-hidden="true">／</span><a class="loc" href="https://www.animate.co.jp/en/shop/ikebukuro/" data-place="shopping-animate" data-preview="photo" aria-label="animate 池袋本店：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small></p>
+          <p>Sunshine City 太陽城 <small class="shopping-links"> <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E3%82%B5%E3%83%B3%E3%82%B7%E3%83%A3%E3%82%A4%E3%83%B3%E3%82%B7%E3%83%86%E3%82%A3%20%E6%9D%B1%E6%B1%A0%E8%A2%8B3-1" data-place="shopping-sunshine" data-preview="map" aria-label="Sunshine City 太陽城：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a><span aria-hidden="true">／</span><a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.72952,139.71797&amp;heading=25.8" data-place="shopping-sunshine" data-preview="street" aria-label="Sunshine City 太陽城：街景" aria-expanded="false" aria-controls="place-panel">街景</a><span aria-hidden="true">／</span><a class="loc" href="https://commons.wikimedia.org/wiki/File:Sunshine_60.JPG" data-place="shopping-sunshine" data-preview="photo" aria-label="Sunshine City 太陽城：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small></p>
+          <p>Pokémon Center MEGA TOKYO <small class="shopping-links"> <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%A1%E3%82%AC%E3%83%88%E3%82%A6%E3%82%AD%E3%83%A7%E3%83%BC%20%E3%82%B5%E3%83%B3%E3%82%B7%E3%83%A3%E3%82%A4%E3%83%B3%E3%82%B7%E3%83%86%E3%82%A3%20alpa%202F" data-place="shopping-poke-ike" data-preview="map" aria-label="Pokémon Center MEGA TOKYO：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a><span aria-hidden="true">／</span><a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.72952,139.71797&amp;heading=25.8" data-place="shopping-poke-ike" data-preview="street" aria-label="Pokémon Center MEGA TOKYO：街景" aria-expanded="false" aria-controls="place-panel">街景</a><span aria-hidden="true">／</span><a class="loc" href="https://shop.pokemon.co.jp/en/shop/pokemoncenter-megatokyo/" data-place="shopping-poke-ike" data-preview="photo" aria-label="Pokémon Center MEGA TOKYO：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small></p>
+          <p>大手町站 <small class="shopping-links"> <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%E3%83%A1%E3%83%88%E3%83%AD%20%E5%A4%A7%E6%89%8B%E7%94%BA%E9%A7%85%20%E6%9D%B1%E4%BA%AC" data-place="shopping-otemachi" data-preview="map" aria-label="大手町站：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a><span aria-hidden="true">／</span><a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.68643,139.76502&amp;heading=72.9" data-place="shopping-otemachi" data-preview="street" aria-label="大手町站：街景" aria-expanded="false" aria-controls="place-panel">街景</a><span aria-hidden="true">／</span><a class="loc" href="https://commons.wikimedia.org/wiki/File:Tokyo-Metro_Otemachi-STA_B9b-Entrance.jpg" data-place="shopping-otemachi" data-preview="photo" aria-label="大手町站：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small></p>
+          <p>池袋站 <small class="shopping-links"> <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%B1%A0%E8%A2%8B%E9%A7%85%20%E6%9D%B1%E5%8F%A3%20%E6%9D%B1%E4%BA%AC" data-place="shopping-ikebukuro-station" data-preview="map" aria-label="池袋站：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a><span aria-hidden="true">／</span><a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.73013,139.71219&amp;heading=30.0" data-place="shopping-ikebukuro-station" data-preview="street" aria-label="池袋站：街景" aria-expanded="false" aria-controls="place-panel">街景</a><span aria-hidden="true">／</span><a class="loc" href="https://commons.wikimedia.org/wiki/File:East_entrance_of_Ikebukuro_Station_2026-10-08.jpg" data-place="shopping-ikebukuro-station" data-preview="photo" aria-label="池袋站：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small></p>
+        </div>
         <div class="chapter-images shopping-photos">
           <figure>
             <img src="https://www.animate.co.jp/assets/img/ikebukuro/index/shopinfo.jpg" alt="animate 池袋本店實景" loading="lazy" decoding="async">
@@ -918,15 +952,19 @@ summary { color: var(--link); cursor: pointer; }
       </article>
       <article class="media-work" id="shopping-omotesando">
         <h4>四、表參道｜精品、設計商店與咖啡館</h4>
-        <p>表參道<small class="shopping-links"> <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E8%A1%A8%E5%8F%82%E9%81%93%E9%80%9A%E3%82%8A%20%E6%9D%B1%E4%BA%AC" data-place="shopping-omote" data-preview="map" aria-label="表參道：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a><span aria-hidden="true">／</span><a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.66699,139.70869&amp;heading=176.6" data-place="shopping-omote" data-preview="street" aria-label="表參道：街景" aria-expanded="false" aria-controls="place-panel">街景</a><span aria-hidden="true">／</span><a class="loc" href="https://www.gotokyo.org/en/story/walks-and-tours/aoyama-and-omotesando/" data-place="shopping-omote" data-preview="photo" aria-label="表參道：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small>有較多精品與品牌旗艦店，也有設計商店和咖啡館，品牌服飾與餐飲的消費通常較高。可沿街往原宿方向逛，再搭配 KIDDY LAND。想集中看價格較親切的少女服飾，可優先選竹下通或 SHIBUYA109。</p>
-        <p><strong>交通</strong>　三越前 Z09 → 半藏門線往澀谷 → 表參道 Z02<small class="shopping-links"> <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E8%A1%A8%E5%8F%82%E9%81%93%E9%A7%85%20%E6%9D%B1%E4%BA%AC" data-place="shopping-omote-station" data-preview="map" aria-label="表參道站：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a><span aria-hidden="true">／</span><a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.6653,139.7121&amp;heading=336.6" data-place="shopping-omote-station" data-preview="street" aria-label="表參道站：街景" aria-expanded="false" aria-controls="place-panel">街景</a><span aria-hidden="true">／</span><a class="loc" href="https://www.gotokyo.org/en/story/walks-and-tours/aoyama-and-omotesando/" data-place="shopping-omote-station" data-preview="photo" aria-label="表參道站：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small>。不用轉車。</p>
+        <p>表參道有較多精品與品牌旗艦店，也有設計商店和咖啡館，品牌服飾與餐飲的消費通常較高。可沿街往原宿方向逛，再搭配 KIDDY LAND。想集中看價格較親切的少女服飾，可優先選竹下通或 SHIBUYA109。</p>
+        <p><strong>交通</strong>　三越前 Z09 → 半藏門線往澀谷 → 表參道 Z02。不用轉車。</p>
         <figure class="bay-map shopping-map">
           <a href="assets/tokyo-shopping/04-omotesando-route.svg" target="_blank" rel="noopener" aria-label="放大表參道交通圖">
             <picture><source srcset="assets/tokyo-shopping/04-omotesando-route.svg" type="image/svg+xml"><img src="assets/tokyo-shopping/04-omotesando-route.png" width="2040" height="1700" loading="lazy" decoding="async" alt="表參道交通圖"></picture>
           </a>
-          <figcaption>半藏門線全程站序。 <a href="assets/tokyo-shopping/04-omotesando-route.svg" target="_blank" rel="noopener">放大</a> · <a href="assets/tokyo-shopping/04-omotesando-route.png" target="_blank" rel="noopener">PNG</a></figcaption>
+          <figcaption>搭半藏門線直達表參道。 <a href="assets/tokyo-shopping/04-omotesando-route.svg" target="_blank" rel="noopener">放大</a> · <a href="assets/tokyo-shopping/04-omotesando-route.png" target="_blank" rel="noopener">PNG</a></figcaption>
         </figure>
         <p class="hall-links"><a href="#harajuku-omotesando-walk">查看原宿與表參道共用街區圖</a></p>
+        <div class="shopping-places" role="group" aria-label="地點預覽">
+          <p>表參道 <small class="shopping-links"> <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E8%A1%A8%E5%8F%82%E9%81%93%E9%80%9A%E3%82%8A%20%E6%9D%B1%E4%BA%AC" data-place="shopping-omote" data-preview="map" aria-label="表參道：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a><span aria-hidden="true">／</span><a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.66699,139.70869&amp;heading=176.6" data-place="shopping-omote" data-preview="street" aria-label="表參道：街景" aria-expanded="false" aria-controls="place-panel">街景</a><span aria-hidden="true">／</span><a class="loc" href="https://www.gotokyo.org/en/story/walks-and-tours/aoyama-and-omotesando/" data-place="shopping-omote" data-preview="photo" aria-label="表參道：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small></p>
+          <p>表參道站 <small class="shopping-links"> <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E8%A1%A8%E5%8F%82%E9%81%93%E9%A7%85%20%E6%9D%B1%E4%BA%AC" data-place="shopping-omote-station" data-preview="map" aria-label="表參道站：地圖" aria-expanded="false" aria-controls="place-panel">地圖</a><span aria-hidden="true">／</span><a class="loc" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.6653,139.7121&amp;heading=336.6" data-place="shopping-omote-station" data-preview="street" aria-label="表參道站：街景" aria-expanded="false" aria-controls="place-panel">街景</a><span aria-hidden="true">／</span><a class="loc" href="https://www.gotokyo.org/en/story/walks-and-tours/aoyama-and-omotesando/" data-place="shopping-omote-station" data-preview="photo" aria-label="表參道站：照片" aria-expanded="false" aria-controls="place-panel">照片</a></small></p>
+        </div>
         <div class="chapter-images shopping-photos">
           <figure>
             <img src="https://www.gotokyo.org/en/story/walks-and-tours/aoyama-and-omotesando/images/area032_1009_81_1024x800.jpg" alt="表參道林蔭大道" loading="lazy" decoding="async">
@@ -941,7 +979,7 @@ summary { color: var(--link); cursor: pointer; }
         <li><strong>動漫、漫畫、特定角色商品</strong>　池袋</li>
         <li><strong>精品、設計商店、咖啡館</strong>　表參道</li>
       </ul>
-      <p>原宿、表參道與澀谷可以連在一起逛，步行量較大；也可以每次只選一區。</p>
+      <p>原宿、表參道與澀谷可以一起逛。想少走一點，每次選一區即可。</p>
       <p class="hall-links">東京 Metro 官方站序　<a href="https://www.tokyometro.jp/lang_en/station/line_hanzomon/index.html">半藏門線</a> · <a href="https://www.tokyometro.jp/lang_en/station/line_chiyoda/index.html">千代田線</a> · <a href="https://www.tokyometro.jp/lang_en/station/line_marunouchi/index.html">丸之內線</a></p>
       <a class="back" href="#contents">回章節目錄 ↑</a>
     </section>
@@ -979,7 +1017,7 @@ summary { color: var(--link); cursor: pointer; }
     </details>
     <figure id="place-gallery" hidden>
       <img id="place-photo" alt="">
-      <p id="photo-error" hidden>照片暫時無法顯示，可開啟下方的照片來源或使用「搜尋照片」。</p>
+      <p id="photo-error" hidden>照片暫時無法顯示，可開啟下方的照片來源。</p>
       <figcaption>
         <span id="photo-caption" aria-live="polite"></span>
         <a id="photo-source" target="_blank" rel="noopener"></a>
@@ -2152,7 +2190,9 @@ const places = {
         "GO TOKYO",
         "https://www.gotokyo.org/en/destinations/western-tokyo/harajuku/"
       ]
-    ]
+    ],
+    "walkOrigin": "明治神宮前〈原宿〉駅 東京",
+    "walkOriginName": "明治神宮前站"
   },
   "shopping-harajuku-jr": {
     "name": "JR 原宿站",
@@ -2215,7 +2255,9 @@ const places = {
         "GO TOKYO",
         "https://www.gotokyo.org/en/spot/48/index.html"
       ]
-    ]
+    ],
+    "walkOrigin": "明治神宮前〈原宿〉駅 東京",
+    "walkOriginName": "明治神宮前站"
   },
   "shopping-laforet": {
     "name": "Laforet 原宿",
@@ -2236,7 +2278,9 @@ const places = {
         "Laforet 樓層指南",
         "https://www.laforet.ne.jp/en/shop_search/floor/"
       ]
-    ]
+    ],
+    "walkOrigin": "明治神宮前〈原宿〉駅 東京",
+    "walkOriginName": "明治神宮前站"
   },
   "shopping-kiddy": {
     "name": "KIDDY LAND",
@@ -2257,7 +2301,9 @@ const places = {
         "原宿店官方樓層指南",
         "https://www.kiddyland.co.jp/harajuku/"
       ]
-    ]
+    ],
+    "walkOrigin": "明治神宮前〈原宿〉駅 東京",
+    "walkOriginName": "明治神宮前站"
   },
   "shopping-shibuya": {
     "name": "澀谷",
@@ -2278,7 +2324,9 @@ const places = {
         "GO TOKYO",
         "https://www.gotokyo.org/en/destinations/western-tokyo/shibuya/"
       ]
-    ]
+    ],
+    "walkOrigin": "東京メトロ 渋谷駅 東京",
+    "walkOriginName": "澀谷站"
   },
   "shopping-shibuya-station": {
     "name": "澀谷站",
@@ -2320,7 +2368,9 @@ const places = {
         "SHIBUYA109 樓層指南",
         "https://shibuya109.jp/floor-map/"
       ]
-    ]
+    ],
+    "walkOrigin": "東京メトロ 渋谷駅 東京",
+    "walkOriginName": "澀谷站"
   },
   "shopping-parco": {
     "name": "澀谷 PARCO",
@@ -2341,7 +2391,9 @@ const places = {
         "澀谷 PARCO 6 樓指南",
         "https://shibuya.parco.jp/floor/detail/?f=6f"
       ]
-    ]
+    ],
+    "walkOrigin": "東京メトロ 渋谷駅 東京",
+    "walkOriginName": "澀谷站"
   },
   "shopping-poke-shibuya": {
     "name": "Pokémon Center SHIBUYA",
@@ -2364,7 +2416,9 @@ const places = {
       ]
     ],
     "streetName": "澀谷 PARCO",
-    "note": "街景位於澀谷 PARCO戶外，店內實景請開啟照片。"
+    "note": "街景：澀谷 PARCO入口。",
+    "walkOrigin": "東京メトロ 渋谷駅 東京",
+    "walkOriginName": "澀谷站"
   },
   "shopping-nintendo": {
     "name": "Nintendo TOKYO",
@@ -2387,7 +2441,9 @@ const places = {
       ]
     ],
     "streetName": "澀谷 PARCO",
-    "note": "街景位於澀谷 PARCO戶外，店內實景請開啟照片。"
+    "note": "街景：澀谷 PARCO入口。",
+    "walkOrigin": "東京メトロ 渋谷駅 東京",
+    "walkOriginName": "澀谷站"
   },
   "shopping-ikebukuro": {
     "name": "池袋",
@@ -2408,7 +2464,9 @@ const places = {
         "GO TOKYO",
         "https://www.gotokyo.org/en/destinations/northern-tokyo/ikebukuro/"
       ]
-    ]
+    ],
+    "walkOrigin": "池袋駅 東口 東京",
+    "walkOriginName": "池袋站"
   },
   "shopping-ikebukuro-station": {
     "name": "池袋站",
@@ -2450,7 +2508,9 @@ const places = {
         "animate 官方交通指南",
         "https://www.animate.co.jp/en/shop/ikebukuro/access/"
       ]
-    ]
+    ],
+    "walkOrigin": "池袋駅 東口 東京",
+    "walkOriginName": "池袋站"
   },
   "shopping-sunshine": {
     "name": "Sunshine City 太陽城",
@@ -2471,7 +2531,9 @@ const places = {
         "太陽城官方交通指南",
         "https://sunshinecity.jp/en/information/access.html"
       ]
-    ]
+    ],
+    "walkOrigin": "池袋駅 東口 東京",
+    "walkOriginName": "池袋站"
   },
   "shopping-poke-ike": {
     "name": "Pokémon Center MEGA TOKYO",
@@ -2494,7 +2556,9 @@ const places = {
       ]
     ],
     "streetName": "Sunshine City 太陽城",
-    "note": "街景位於Sunshine City 太陽城戶外，店內實景請開啟照片。"
+    "note": "街景：Sunshine City 太陽城入口。",
+    "walkOrigin": "池袋駅 東口 東京",
+    "walkOriginName": "池袋站"
   },
   "shopping-omote": {
     "name": "表參道",
@@ -2515,7 +2579,9 @@ const places = {
         "GO TOKYO",
         "https://www.gotokyo.org/en/story/walks-and-tours/aoyama-and-omotesando/"
       ]
-    ]
+    ],
+    "walkOrigin": "表参道駅 東京",
+    "walkOriginName": "表參道站"
   },
   "shopping-omote-station": {
     "name": "表參道站",
@@ -2613,6 +2679,7 @@ function openPlace(link) {
   activeLink = link;
   const place = places[link.dataset.place];
   const mode = link.dataset.preview;
+  const shoppingList = link.closest('.shopping-places');
   byId('place-name').textContent = place.name;
   const note = byId('place-note');
   note.textContent = place.note ?? '';
@@ -2620,17 +2687,20 @@ function openPlace(link) {
 
   const links = [externalLink('Google 地圖', place.map)];
   if (place.street) links.push(externalLink(place.streetName ? `街景｜${place.streetName}附近` : '附近街景', place.street));
-  if (place.query !== places[3].query && place.street && !place.mapCenter) {
+  if (place.street && (place.walkOrigin || (!shoppingList && place.query !== places[3].query && !place.mapCenter))) {
     const query = new URLSearchParams({
       api: '1',
       origin: place.walkOrigin ?? places[3].query,
       destination: place.query,
       travelmode: 'walking'
     });
-    links.push(externalLink(place.walkOrigin ? '從神保町站步行' : '從 JR 新日本橋站步行', 'https://www.google.com/maps/dir/?' + query));
+    const originName = place.walkOriginName ?? (place.walkOrigin ? '神保町站' : 'JR 新日本橋站');
+    links.push(externalLink(`從${originName}步行`, 'https://www.google.com/maps/dir/?' + query));
   }
-  const search = new URLSearchParams({ tbm: 'isch', q: place.query });
-  links.push(externalLink('搜尋照片', 'https://www.google.com/search?' + search));
+  if (!shoppingList) {
+    const search = new URLSearchParams({ tbm: 'isch', q: place.query });
+    links.push(externalLink('搜尋照片', 'https://www.google.com/search?' + search));
+  }
   for (const [label, url] of place.official ?? []) links.push(externalLink(label, url));
   byId('place-links').replaceChildren(...links);
 
@@ -2648,6 +2718,9 @@ function openPlace(link) {
   link.closest('p').after(panel);
   panel.hidden = false;
   window.scrollBy(0, link.getBoundingClientRect().top - previousTop);
+  if (shoppingList && panel.getBoundingClientRect().top > window.innerHeight - 140) {
+    panel.scrollIntoView({ block: 'start' });
+  }
 }
 
 document.querySelectorAll('.loc').forEach(link => {
