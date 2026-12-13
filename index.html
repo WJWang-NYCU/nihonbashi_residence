@@ -224,6 +224,13 @@ summary { color: var(--link); cursor: pointer; }
 .food-photo figcaption span { color: var(--muted); font-size: .82rem; }
 .concert-map { width: min(100%, 42rem); }
 .hall-links { font: .9rem/1.75 system-ui, sans-serif; }
+.media-index { padding: 1rem 0 .5rem; border-bottom: 1px solid var(--line); }
+.media-index h2 { font-size: 1.25rem; margin: 0; }
+.media-index ul { padding-inline-start: 1.2rem; font: .9rem/1.8 system-ui, sans-serif; }
+.media-index li { margin-bottom: .35rem; }
+.media-work { margin: 1rem 0 1.6rem; scroll-margin-top: 1rem; }
+.media-photo { width: min(100%, 28rem); }
+.media-photo img { max-height: 26rem; object-fit: contain; object-position: left; }
   </style>
 </head>
 <body>
@@ -249,6 +256,16 @@ summary { color: var(--link); cursor: pointer; }
       <a href="#food-books"><span>05</span> 附近吃什麼</a>
       <a href="#outings"><span>06</span> 從這裡去做喜歡的事</a>
       <a href="#essentials"><span>07</span> 交通與生活備用資訊</a>
+      <a href="#screen-and-reading">影視與閱讀</a>
+    </nav>
+    <nav class="media-index" id="screen-and-reading" aria-labelledby="media-index-title">
+      <h2 id="media-index-title">影視與閱讀</h2>
+      <ul>
+        <li>日本橋與河岸　<a href="#kirin-film">《麒麟之翼》</a> · <a href="#prayer-film">《當祈禱落幕時》</a> · <a href="#nihonbashi-film-1956">《日本橋》</a> · <a href="#nihonbashi-stage-2014">《Grand Cinema 日本橋》</a></li>
+        <li>銀座　<a href="#tokyo-womens-guide">《東京女子圖鑑》</a></li>
+        <li>人形町　<a href="#shinzanmono-drama">《新參者》</a></li>
+        <li>神保町與延伸閱讀　<a href="#morisaki-film">《森崎書店的日子》</a> · <a href="#cafe-lumiere">《珈琲時光》</a> · <a href="#lin-jimbocho">〈重遊神保町〉</a> · <a href="#biblia-drama">《古書堂事件手帖》</a></li>
+      </ul>
     </nav>
     <span class="chapter-anchor" id="p02"></span>
     <section id="overview" class="chapter" aria-labelledby="overview-title">
@@ -357,14 +374,20 @@ summary { color: var(--link); cursor: pointer; }
         </figure>
         <h4>銀座</h4>
         <p>銀座是東京代表性的高級購物區，聚集 Chanel、Louis Vuitton、Hermès 等精品品牌，以及百貨公司、珠寶店和高級餐廳。購物與餐飲涵蓋較高的價格帶，尤其以奢侈品、精緻料理和高價下午茶著稱。從<a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%20%E4%B8%89%E8%B6%8A%E5%89%8D%E9%A7%85" data-place="4" aria-expanded="false" aria-controls="place-panel">三越前站</a>搭銀座線，三站可達<a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E9%8A%80%E5%BA%A7%E9%A7%85%20%E6%9D%B1%E4%BA%AC%E3%83%A1%E3%83%88%E3%83%AD%20%E9%8A%80%E5%BA%A7%E7%B7%9A%20G09" data-place="90" aria-expanded="false" aria-controls="place-panel">銀座站</a>。</p>
-        <p>《東京女子圖鑑》的銀座篇，描寫主角綾在這個階段的工作、感情與消費生活。作品將銀座與成熟、品味及社會地位相連結，呈現主角對生活條件與身分認同的追求。</p>
+      <article class="media-work" id="tokyo-womens-guide">
+        <h4>《東京女子圖鑑》（2016 首播）</h4>
+        <p>水川麻美主演，故事跟隨主角綾在東京不同街區的生活。銀座篇描寫她在職涯、感情與消費上的選擇，並將銀座與成熟、品味及社會地位相連結。可搭配銀座的百貨、精品店與餐飲特色介紹，說明這些街區形象如何被影視作品運用。</p>
+        <p><strong>故事舞台及已確認的取景街區</strong>　<a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E9%8A%80%E5%BA%A7%E9%A7%85%20%E6%9D%B1%E4%BA%AC%E3%83%A1%E3%83%88%E3%83%AD%20%E9%8A%80%E5%BA%A7%E7%B7%9A%20G09" data-place="90" aria-expanded="false" aria-controls="place-panel">銀座</a>一帶。<a href="https://prtimes.jp/a/?c=19084&amp;f=d19084-45-pdf-0.pdf&amp;r=45">Amazon 首播與取景資料</a>。</p>
+        <p class="hall-links"><a href="https://www.primevideo.com/-/zh_TW/detail/0HGIK432961VXXU6CY7644ODUV">Prime Video 官方片頁與作品圖片</a></p>
+        <p><small>尚未確認台灣片源。2026 年 12 月 13 日查核，官方片頁顯示目前查核地區無法觀看。</small></p>
+      </article>
         <figure class="food-photo food-photo-wide">
           <img src="assets/ginza-streetscape.jpg" alt="銀座夜景，可見松屋銀座與 Louis Vuitton 店面" width="678" height="452" loading="lazy" decoding="async">
           <figcaption>銀座夜景，可見松屋銀座與 Louis Vuitton 店面。 <span>使用者提供</span></figcaption>
         </figure>
         <h4>人形町</h4>
         <p><a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%97%A5%E6%9C%AC%E6%A9%8B%E4%BA%BA%E5%BD%A2%E7%94%BA%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA" data-place="87" aria-expanded="false" aria-controls="place-panel">人形町</a>保留傳統商店街與住宅街區的生活特色，餐飲包括親子丼、日式料理、鯛魚燒和和菓子。一般用餐與小吃的價格選擇較多，也有高價的老牌料理店。</p>
-        <p>阿部寬主演的<a href="#ningyocho">《新參者》</a>以人形町為主要故事舞台，透過商店、家庭與刑警調查，呈現街區的人際關係。<a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%20%E4%BA%BA%E5%BD%A2%E7%94%BA%20%E7%94%98%E9%85%92%E6%A8%AA%E4%B8%81" data-place="40" aria-expanded="false" aria-controls="place-panel">甘酒橫丁</a>、<a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%20%E6%97%A5%E6%9C%AC%E6%A9%8B%20%E6%B0%B4%E5%A4%A9%E5%AE%AE%20%E7%A5%9E%E7%A4%BE" data-place="42" aria-expanded="false" aria-controls="place-panel">水天宮</a>及傳統店家，可作為認識這一帶的起點。</p>
+        <p>阿部寬主演的<a href="#shinzanmono-drama">《新參者》</a>以人形町為主要故事舞台，透過商店、家庭與刑警調查，呈現街區的人際關係。<a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%20%E4%BA%BA%E5%BD%A2%E7%94%BA%20%E7%94%98%E9%85%92%E6%A8%AA%E4%B8%81" data-place="40" aria-expanded="false" aria-controls="place-panel">甘酒橫丁</a>、<a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%20%E6%97%A5%E6%9C%AC%E6%A9%8B%20%E6%B0%B4%E5%A4%A9%E5%AE%AE%20%E7%A5%9E%E7%A4%BE" data-place="42" aria-expanded="false" aria-controls="place-panel">水天宮</a>及傳統店家，可作為認識這一帶的起點。</p>
         <figure class="food-photo food-photo-wide">
           <img src="assets/ningyocho-streetscape.jpg" alt="人形町一丁目的巷弄，入口有芳人町會木牌" width="942" height="628" loading="lazy" decoding="async">
           <figcaption>人形町一丁目的巷弄，入口有芳人町會木牌。 <span>使用者提供</span></figcaption>
@@ -412,6 +435,42 @@ summary { color: var(--link); cursor: pointer; }
       <p>歌川廣重《東海道五十三次》的〈日本橋 朝之景〉畫出過橋的隊伍和提著魚貨的商販。站在現今石橋上對照，可以看出橋在道路與魚貨運送中各自扮演的角色。</p>
       <a class="source" href="https://www.chuo-kanko.or.jp/pages/first-story-map">中央區觀光協會｜日本橋與魚市場舊址</a>
       <a class="source" href="https://www.fujibi.or.jp/en/collection/artwork/01172/">東京富士美術館｜〈日本橋 朝之景〉館藏</a>
+      <h3>日本橋｜電影中的橋梁與街區</h3>
+      <article class="media-work" id="kirin-film">
+        <h4>《麒麟之翼：新參者劇場版》（2012）</h4>
+        <p>阿部寬飾演刑警加賀恭一郎，調查一名男子受傷後走到日本橋、倒在麒麟雕像下的案件。電影改編東野圭吾小說，日本橋與雕像都是解開疑問的重要線索。影片也描寫家庭、工作與親子關係，可搭配日本橋河岸散步介紹。</p>
+        <p><strong>故事舞台</strong>　<a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%97%A5%E6%9C%AC%E6%A9%8B%20%E6%A9%8B%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B%E5%B7%9D" data-place="6" aria-expanded="false" aria-controls="place-panel">日本橋</a>與<a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%97%A5%E6%9C%AC%E6%A9%8B%20%E9%BA%92%E9%BA%9F%E5%83%8F%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA" data-place="91" aria-expanded="false" aria-controls="place-panel">麒麟雕像</a>。</p>
+        <figure class="bay-map media-photo">
+          <a href="assets/kirin.jpg" target="_blank" rel="noopener" aria-label="放大日本橋的帶翼麒麟雕像"><img src="assets/kirin.jpg" alt="日本橋的帶翼麒麟雕像" width="1100" height="733" loading="lazy" decoding="async"></a>
+          <figcaption>地點實景。日本橋的帶翼麒麟雕像。<a href="https://commons.wikimedia.org/wiki/File:Nihonbashi_Kirin_Statue.jpg">Phlizz・圖源</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>（縮放）。</figcaption>
+        </figure>
+        <p class="hall-links"><a href="https://www.tbs.co.jp/tbs-ch/item/m1253/">TBS 官方介紹</a> · <a href="https://video.friday.tw/movie/detail/109010">friDay 影音片頁與海報</a> · <a href="https://www.myvideo.net.tw/details/0/398831">MyVideo 片頁與劇照</a></p>
+        <p><small>台灣片源尚未確認。2026 年 12 月 13 日查核，兩個台灣平台均有本片片頁，未登入驗證正片播放。</small></p>
+      </article>
+      <article class="media-work" id="prayer-film">
+        <h4>《新參者完結篇：當祈禱落幕時》（2018）</h4>
+        <p>阿部寬與松嶋菜菜子主演。調查過程中，日本橋周邊十二座橋的名稱成為線索，明治座與舞台演出也牽動案件。故事進一步揭露加賀恭一郎的家庭過往，以及他長年留在日本橋的原因。</p>
+        <p><strong>故事舞台</strong>　<a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%97%A5%E6%9C%AC%E6%A9%8B%20%E6%A9%8B%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B%E5%B7%9D" data-place="6" aria-expanded="false" aria-controls="place-panel">日本橋</a>周邊橋梁。<strong>已查證的取景地</strong>　<a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%98%8E%E6%B2%BB%E5%BA%A7%20%E6%97%A5%E6%9C%AC%E6%A9%8B%E6%B5%9C%E7%94%BA%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA" data-place="92" aria-expanded="false" aria-controls="place-panel">明治座</a>。<a href="https://tokyo.mport.info/ex/notes/invitation/tbs_521614.html">明治座拍攝招募紀錄</a>。</p>
+        <figure class="bay-map media-photo">
+          <a href="assets/meijiza.jpg" target="_blank" rel="noopener" aria-label="放大日本橋濱町明治座外觀"><img src="assets/meijiza.jpg" alt="日本橋濱町明治座外觀" width="1100" height="734" loading="lazy" decoding="async"></a>
+          <figcaption>地點實景。日本橋濱町明治座外觀。<a href="https://commons.wikimedia.org/wiki/File:Meiji-za_2019a.jpg">江戸村のとくぞう・圖源</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>（縮放）。</figcaption>
+        </figure>
+        <p class="hall-links"><a href="https://www.tbs.co.jp/program/eiga_inori_20190630/">TBS 官方介紹</a> · <a href="https://hamivideo.hinet.net/product/80595.do?cs=2">Hami Video 片頁與劇照</a></p>
+        <p><small>台灣片源尚未確認。2026 年 12 月 13 日查核，Hami Video 列有下架日期及預告，未登入驗證正片播放。</small></p>
+      </article>
+      <h3>日本橋｜泉鏡花筆下的花街</h3>
+      <article class="media-work" id="nihonbashi-film-1956">
+        <h4>《日本橋》（1956）</h4>
+        <p>市川崑執導，改編泉鏡花小說，由淡島千景、山本富士子與若尾文子演出。故事設定在大正初期，描寫日本橋兩位藝者清葉與お孝，以及她們周圍人物的感情糾葛。這部作品呈現日本橋的藝者與花街文化，可以補充商業、金融建築之外的地方歷史。</p>
+        <p><strong>故事舞台</strong>　大正初期的<a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%97%A5%E6%9C%AC%E6%A9%8B%20%E6%A9%8B%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B%E5%B7%9D" data-place="6" aria-expanded="false" aria-controls="place-panel">日本橋</a>一帶。</p>
+        <p class="hall-links"><a href="https://cinemakadokawa.jp/product/entry-5505.html">角川官方介紹與作品圖片</a></p>
+      </article>
+      <article class="media-work" id="nihonbashi-stage-2014">
+        <h4>《Grand Cinema 日本橋》（2014）</h4>
+        <p>同樣改編泉鏡花的《日本橋》，將坂東玉三郎參與演出與製作的舞台公演搬上銀幕。故事中出現日本橋川上的一石橋，服裝、表演與舞台設計也適合搭配藝者文化介紹。</p>
+        <p><strong>舞台演出影像版</strong>　原公演在日生劇場。<strong>故事地點</strong>　<a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E4%B8%80%E7%9F%B3%E6%A9%8B%20%E6%97%A5%E6%9C%AC%E6%A9%8B%E5%B7%9D%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA" data-place="93" aria-expanded="false" aria-controls="place-panel">一石橋</a>。</p>
+        <p class="hall-links"><a href="https://www.shochiku.co.jp/cinemakabuki/lineup/825/">松竹官方介紹、作品圖片與預告</a></p>
+      </article>
       <a class="back" href="#contents">回章節目錄 ↑</a>
     </section>
     <span class="chapter-anchor" id="p10"></span>
@@ -445,7 +504,7 @@ summary { color: var(--link); cursor: pointer; }
       <p>成熟的文樂表演中，主要人偶通常由三人共同操作，分別負責頭部與右手、左手，以及雙腳。操偶師直接出現在舞台上，靠彼此配合，讓人偶呈現細微的情感與動作。<a href="https://www2.ntj.jac.go.jp/dglib/contents/learn/edc26/aramashi/int2.html">日本藝術文化振興會｜人形淨瑠璃圖解</a></p>
       <h4>從戲院到人偶工匠</h4>
       <p>戲院帶來表演需求，也讓製作、修理、販賣人偶與從事操偶的人聚集。中央區觀光協會將這段歷史列為「人形町」名稱的由來。後來戲院與街道逐漸改變，地名仍保存了這一帶曾是江戶娛樂中心的記憶。<a href="https://www.chuo-kanko.or.jp/pages/area/ningyocho">中央區觀光協會｜人形町街區介紹</a></p>
-      <h3>今天的人形町與《新參者》</h3>
+      <h3 id="shinzanmono-drama">今天的人形町與《新參者》（2010）</h3>
       <figure class="food-photo">
         <img src="assets/shinzanmono-poster.jpg" alt="TBS 日劇《新參者》宣傳海報，飾演加賀恭一郎的阿部寬位於中央" width="515" height="387" loading="lazy" decoding="async">
         <figcaption>阿部寬飾演加賀恭一郎。TBS《新參者》宣傳海報，使用者提供。</figcaption>
@@ -461,6 +520,7 @@ summary { color: var(--link); cursor: pointer; }
       <a class="source" href="https://www.ningyocho.or.jp/contents/charm/history.html">人形町商店街｜地方歷史</a>
       <p>《新參者》第一集從刑警加賀恭一郎（阿部寬飾）調任日本橋警署寫起。他沿著人形町的街巷認識商家與居民。<a href="https://www.tbs.co.jp/shinzanmono/story/story01.html">到 TBS 官網看第一集劇照</a>。</p>
       <a class="source" href="https://www.tbs.co.jp/shinzanmono/map/index-j.html">TBS｜《新參者》取景地圖</a>
+      <p class="hall-links">延伸觀看 <a href="#kirin-film">《麒麟之翼》</a> · <a href="#prayer-film">《當祈禱落幕時》</a></p>
       <a class="back" href="#contents">回章節目錄 ↑</a>
     </section>
     <span class="chapter-anchor" id="p13"></span>
@@ -633,6 +693,30 @@ summary { color: var(--link); cursor: pointer; }
       </div>
       <a class="source" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.69580,139.75855">開啟靖國通附近的 360° 街景</a>
       <a class="source" href="https://jimbou.info/">神保町古書店聯盟｜店家索引</a>
+      <h3>神保町｜書店、電影與散文</h3>
+      <article class="media-work" id="morisaki-film">
+        <h4>《森崎書店的日子》（2010）</h4>
+        <p>改編八木澤里志小說，由菊池亞希子、內藤剛志演出。貴子遭遇感情與工作的挫折後，住進叔叔經營的古書店，逐漸接觸店務、閱讀與街區生活。這部片適合搭配古書店街、書店經營與附近咖啡館介紹。</p>
+        <p><strong>故事舞台及實際取景街區</strong>　<a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E7%A5%9E%E7%94%B0%E7%A5%9E%E4%BF%9D%E7%94%BA%20%E5%8F%A4%E6%9B%B8%E5%BA%97%E8%A1%97%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA" data-place="52" aria-expanded="false" aria-controls="place-panel">神保町古書街</a>。電影曾在街區搭設虛構的森崎書店場景。</p>
+        <p class="hall-links"><a href="https://www.shogakukan.co.jp/jinbocho-theater/archive/program/towns-b_list.html">神保町劇場作品介紹</a> · <a href="https://www.shogakukan.co.jp/jinbocho-theater/archive/program/morisakishoten.html">神保町劇場專頁與海報</a></p>
+      </article>
+      <article class="media-work" id="cafe-lumiere">
+        <h4>《珈琲時光》（2004）</h4>
+        <p>侯孝賢執導，與朱天文共同編劇，一青窈與淺野忠信主演。自由撰稿人陽子調查臺灣作曲家江文也，經營古書店、喜愛鐵道的肇則是她在東京的朋友。電影將神保町古書店、御茶之水與電車沿線納入人物的日常生活，也連結臺灣音樂史與東京街景。</p>
+        <p><strong>實際取景街區</strong>　<a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E7%A5%9E%E7%94%B0%E7%A5%9E%E4%BF%9D%E7%94%BA%20%E5%8F%A4%E6%9B%B8%E5%BA%97%E8%A1%97%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA" data-place="52" aria-expanded="false" aria-controls="place-panel">神保町古書街</a>一帶。<a href="https://www.gotokyo.org/jp/plan/pdf-download/documents/sanpo2_jp.pdf">GO TOKYO｜取景散步圖</a>。</p>
+        <p class="hall-links"><a href="https://www.shochiku.co.jp/cinema/database/04592/">松竹官方介紹與作品資料</a></p>
+      </article>
+      <article class="media-work" id="lin-jimbocho">
+        <h4>延伸閱讀｜林文月〈重遊神保町〉</h4>
+        <p>林文月曾以〈重遊神保町〉記述東京書店街，文章收錄於《讀中文系的人》。</p>
+        <p class="hall-links"><a href="https://reading.udn.com/read/story/7049/7704819">林昂〈東京書店巡禮〉提及此文</a></p>
+      </article>
+      <article class="media-work" id="biblia-drama">
+        <h4>古書店題材｜《古書堂事件手帖》（2013）</h4>
+        <p>這部日劇以北鎌倉的虛構古書店為舞台，透過書籍版本、題字及流傳經過解開人物祕密。</p>
+        <p><strong>故事舞台</strong>　北鎌倉。</p>
+        <p class="hall-links"><a href="https://www.fujitv.co.jp/b_hp/biblia/">富士電視台官方介紹與節目主視覺</a></p>
+      </article>
       <a class="back" href="#contents">回章節目錄 ↑</a>
     </section>
     <span class="chapter-anchor" id="p07"></span>
@@ -1582,7 +1666,71 @@ const places = {
         "https://www.tokyometro.jp/lang_en/station/ginza/index.html"
       ]
     ],
-    "note": "去銀座王子廳循 A12 出口。"
+    "note": "去銀座王子廳循 A12 出口。",
+    "photos": [
+      [
+        "assets/ginza-streetscape.jpg",
+        "銀座街景，松屋銀座與 Louis Vuitton 店面",
+        "使用者提供",
+        "assets/ginza-streetscape.jpg"
+      ]
+    ]
+  },
+  "91": {
+    "name": "日本橋麒麟雕像",
+    "query": "日本橋 麒麟像 東京都中央区",
+    "map": "https://www.google.com/maps/search/?api=1&query=%E6%97%A5%E6%9C%AC%E6%A9%8B%20%E9%BA%92%E9%BA%9F%E5%83%8F%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA",
+    "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=35.68409,139.77453",
+    "official": [
+      [
+        "日本政府廣報｜麒麟雕像與日本橋",
+        "https://www.gov-online.go.jp/eng/publicity/book/hlj/html/202309/202309_02_en.html"
+      ]
+    ],
+    "photos": [
+      [
+        "assets/kirin.jpg",
+        "日本橋的帶翼麒麟雕像",
+        "Phlizz · CC BY-SA 4.0（縮放）",
+        "https://commons.wikimedia.org/wiki/File:Nihonbashi_Kirin_Statue.jpg"
+      ]
+    ]
+  },
+  "92": {
+    "name": "明治座",
+    "query": "明治座 日本橋浜町 東京都中央区",
+    "map": "https://www.google.com/maps/search/?api=1&query=%E6%98%8E%E6%B2%BB%E5%BA%A7%20%E6%97%A5%E6%9C%AC%E6%A9%8B%E6%B5%9C%E7%94%BA%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA",
+    "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=35.68790,139.78689",
+    "official": [
+      [
+        "明治座｜官方交通",
+        "https://www.meijiza.co.jp/access/"
+      ],
+      [
+        "明治座外觀｜場館官方資料",
+        "https://www.meijiza.co.jp/wp-content/themes/meijiza/images/info/2016_12/leaflet01.pdf#page=1"
+      ]
+    ],
+    "photos": [
+      [
+        "assets/meijiza.jpg",
+        "日本橋濱町明治座外觀",
+        "江戸村のとくぞう · CC BY-SA 4.0（縮放）",
+        "https://commons.wikimedia.org/wiki/File:Meiji-za_2019a.jpg"
+      ]
+    ]
+  },
+  "93": {
+    "name": "一石橋",
+    "query": "一石橋 日本橋川 東京都中央区",
+    "map": "https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E7%9F%B3%E6%A9%8B%20%E6%97%A5%E6%9C%AC%E6%A9%8B%E5%B7%9D%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA",
+    "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=35.68466,139.77133",
+    "official": [
+      [
+        "中央區｜一石橋親柱照片",
+        "https://www.city.chuo.lg.jp/a0052/bunkakankou/rekishi/bunkazai/kuminbunkazai/ichikokubashinooyabashira.html"
+      ]
+    ]
   }
 };
 
