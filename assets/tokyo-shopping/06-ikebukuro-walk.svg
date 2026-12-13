@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 570" role="img" aria-labelledby="title description">
+  <title id="title">池袋站東口、animate 本店與 Sunshine City 步行示意</title>
+  <desc id="description">池袋站東口向東走，沿 Sunshine 60 通可分別走到北側的 animate 本店正門，以及東側 Sunshine Vision 旁通往太陽城的地下通道入口。</desc>
+  <defs>
+    <style>
+      text { font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif; fill: #344c54; }
+      .name { font-size: 27px; font-weight: 700; }
+      .note { font-size: 21px; }
+      .road { fill: none; stroke: #ddd1b8; stroke-width: 17; stroke-linecap: round; stroke-linejoin: round; }
+      .walk { fill: none; stroke: #9d543e; stroke-width: 4; stroke-dasharray: 2 9; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+  <path fill="#f6f1e4" d="M0 0h1020v570H0z"/>
+  <text x="53" y="65" font-size="36" font-weight="700">池袋｜兩個目的地的步行連接</text>
+  <text class="note" x="54" y="104">從池袋站東口（地鐵 35 號出口附近）出發</text>
+  <path class="road" d="M94 290 215 289 275 311 662 337 738 345"/>
+  <path class="road" d="M415 320 425 235 425 172"/>
+  <path class="walk" d="M94 290 215 289 275 311 662 337 738 345M415 320 425 235 425 172"/>
+  <path d="M738 345h157" fill="none" stroke="#587365" stroke-width="4" stroke-dasharray="7 7"/>
+  <g fill="#f6f1e4" stroke="#9d543e" stroke-width="4">
+    <circle cx="94" cy="290" r="11"/>
+    <circle cx="425" cy="172" r="11"/>
+    <circle cx="738" cy="345" r="11"/>
+  </g>
+  <rect x="884" y="334" width="22" height="22" fill="#f6f1e4" stroke="#587365" stroke-width="4"/>
+  <path d="M946 205v-49l-6 12m6-12 6 12" fill="none" stroke="#344c54" stroke-width="3" stroke-linecap="round"/>
+  <text class="note" x="935" y="232">北</text>
+  <text class="name" x="53" y="253">池袋站東口</text>
+  <text class="name" x="453" y="166">animate 池袋本店</text>
+  <text class="note" x="453" y="200">地面正門</text>
+  <text class="note" x="286" y="370">Sunshine 60 通</text>
+  <text class="note" x="546" y="404">Sunshine Vision 旁</text>
+  <text class="note" x="546" y="435">地下通道入口（電扶梯）</text>
+  <text class="name" x="711" y="286">Sunshine City 太陽城</text>
+  <text class="note" x="821" y="385">太陽城 B1</text>
+  <text class="note" x="786" y="417">店家在 alpa 2F</text>
+  <path class="walk" d="M54 477h46"/>
+  <text class="note" x="113" y="484">地面步行</text>
+  <path d="M248 477h46" fill="none" stroke="#587365" stroke-width="4" stroke-dasharray="7 7"/>
+  <text class="note" x="307" y="484">地下通道</text>
+  <text class="note" x="54" y="536">配置經簡化，請依 animate 與 Sunshine City 的官方通行指南確認路口。</text>
+</svg>
