@@ -265,7 +265,17 @@ summary { color: var(--link); cursor: pointer; }
 .campus-points { font-size: .95rem; }
 .campus-visit { margin: 1.4rem 0; padding: .8rem 1rem; background: #f0eadd; border-left: 3px solid var(--link); }
 .campus-visit h4, .campus-visit p:last-child { margin: 0; }
-  </style>
+  .origin-figure { margin: 1rem 0 1.25rem; }
+.origin-figure img { height: auto; object-fit: contain; border: 1px solid var(--line); }
+.origin-figure a:has(img) { display: block; }
+.origin-pair img { aspect-ratio: auto; max-height: 20rem; object-fit: contain; background: #efe8da; }
+.kirin-pair img { height: clamp(15rem, 42vw, 24rem); }
+.origin-roads { width: 100%; border-collapse: collapse; margin: 1.1rem 0; font-size: 1rem; }
+.origin-roads th, .origin-roads td { padding: .55rem .65rem; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.origin-roads thead { background: #efe8da; }
+.origin-roads th[scope="row"] { white-space: nowrap; font-weight: 600; }
+#nihonbashi-origin, #nihonbashi-road-marker, #nihonbashi-kirin { scroll-margin-top: 1rem; }
+</style>
 </head>
 <body>
   <header class="masthead" id="home">
@@ -295,7 +305,7 @@ summary { color: var(--link); cursor: pointer; }
     <nav class="media-index" id="screen-and-reading" aria-labelledby="media-index-title">
       <h2 id="media-index-title">影視與閱讀</h2>
       <ul>
-        <li>日本橋與河岸　<a href="#kirin-film">《麒麟之翼》</a> · <a href="#prayer-film">《當祈禱落幕時》</a> · <a href="#nihonbashi-film-1956">《日本橋》</a> · <a href="#nihonbashi-stage-2014">《Grand Cinema 日本橋》</a></li>
+        <li>日本橋與河岸　<a href="#nihonbashi-origin">日本道路的起點・五街道與麒麟像</a> · <a href="#kirin-film">《麒麟之翼》</a> · <a href="#prayer-film">《當祈禱落幕時》</a> · <a href="#nihonbashi-film-1956">《日本橋》</a> · <a href="#nihonbashi-stage-2014">《Grand Cinema 日本橋》</a></li>
         <li>銀座　<a href="#tokyo-womens-guide">《東京女子圖鑑》</a></li>
         <li>人形町　<a href="#shinzanmono-drama">《新參者》</a></li>
         <li>神保町與延伸閱讀　<a href="#jimbocho-books-coffee">書店與咖啡</a> · <a href="#morisaki-film">《森崎書店的日子》</a> · <a href="#cafe-lumiere">《珈琲時光》</a> · <a href="#lin-jimbocho">〈重遊神保町〉</a> · <a href="#biblia-drama">《古書堂事件手帖》</a></li>
@@ -469,19 +479,68 @@ summary { color: var(--link); cursor: pointer; }
           <figcaption><strong>實景照片</strong>　從河岸望向日本橋的石拱與橋欄。<br><a href="https://commons.wikimedia.org/wiki/File:Nihonbashi_12.jpg">Aimaimyi・圖源</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>（縮放）</figcaption>
         </figure>
       </div>
-      <p>現存石橋於 1911 年完成，橋上的麒麟像與道路元標都是觀察的重點。五街道包括東海道、中山道、甲州街道、日光街道和奧州街道。從橋北端朝江戶橋望去，是江戶魚河岸所在的方向。<a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%97%A5%E6%9C%AC%E6%A9%8B%E9%AD%9A%E5%B8%82%E5%A0%B4%E7%99%BA%E7%A5%A5%E3%81%AE%E5%9C%B0%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA" data-place="27" aria-expanded="false" aria-controls="place-panel">日本橋魚市場發祥之地碑</a>可以和現存河道一起看。關東大震災後，市場轉往他處，築地市場於 1935 年開場，2018 年中央批發市場遷往豐洲。</p>
-      <p>歌川廣重《東海道五十三次》的〈日本橋 朝之景〉畫出過橋的隊伍和提著魚貨的商販。站在現今石橋上對照，可以看出橋在道路與魚貨運送中各自扮演的角色。</p>
+      <p>從橋北端朝江戶橋望去，是江戶魚河岸所在的方向。<a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%97%A5%E6%9C%AC%E6%A9%8B%E9%AD%9A%E5%B8%82%E5%A0%B4%E7%99%BA%E7%A5%A5%E3%81%AE%E5%9C%B0%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA" data-place="27" aria-expanded="false" aria-controls="place-panel">日本橋魚市場發祥之地碑</a>可以和現存河道一起看。關東大震災後，市場轉往他處，築地市場於 1935 年開場，2018 年中央批發市場遷往豐洲。</p>
       <a class="source" href="https://www.chuo-kanko.or.jp/pages/first-story-map">中央區觀光協會｜日本橋與魚市場舊址</a>
+
+      <h3 id="nihonbashi-origin">日本橋：日本道路的起點</h3>
+      <p>《麒麟之翼》提到日本橋是東京的起點，這句話有其歷史背景。1603 年，德川家康建立江戶幕府，同年修建第一座日本橋。1604 年，日本橋被定為五街道的共同起點，使江戶成為連結各地的交通中心。後來木橋經多次重建，現存的石拱橋於 1911 年完工，是日本的重要文化財。</p>
+      <h4>江戶時代的五街道（五街道・ごかいどう）</h4>
+      <p>幕府整備五條主要道路，供大名參勤交代、旅人與物資往來使用。沿途的宿場提供休息、住宿與運輸服務。</p>
+      <figure class="origin-figure">
+          <a href="https://commons.wikimedia.org/wiki/File:Gokaido_Edo_Five_Routes_Map.png" target="_blank" rel="noopener" aria-label="開啟圖源與原圖"><img src="assets/nihonbashi-history/gokaido.webp" width="960" height="794" alt="五街道從江戶通往京都、下諏訪、日光及白河的路線圖" loading="lazy" decoding="async"></a>
+          <figcaption>五街道地圖：東海道與中山道通往京都；甲州街道在下諏訪接中山道；日光與奧州街道在宇都宮分岔。<br><a href="https://commons.wikimedia.org/wiki/File:Gokaido_Edo_Five_Routes_Map.png">Artanisen・圖源</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>（縮放）</figcaption>
+        </figure>
+      <table class="origin-roads">
+        <thead><tr><th scope="col">街道</th><th scope="col">由江戶通往</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">東海道</th><td>沿太平洋側經箱根、名古屋，抵達京都三條大橋。</td></tr>
+          <tr><th scope="row">中山道</th><td>穿越山間，經輕井澤、下諏訪、木曾，抵達京都三條大橋。</td></tr>
+          <tr><th scope="row">甲州街道</th><td>經甲府抵達下諏訪，與中山道會合。</td></tr>
+          <tr><th scope="row">日光街道</th><td>經宇都宮通往日光。</td></tr>
+          <tr><th scope="row">奧州街道</th><td>與日光街道共用至宇都宮的路段，再北上至白河。</td></tr>
+        </tbody>
+      </table>
+      <a class="source" href="https://www.ktr.mlit.go.jp/oomiya/oomiya00074.html">日本國土交通省｜五街道</a>
+      <a class="source" href="https://wwwtb.mlit.go.jp/kanto/content/000300214.pdf">日本國土交通省｜江戶五街道與主要支線地圖（PDF）</a>
+      <h4>廣重筆下的日本橋</h4>
+      <figure class="origin-figure">
+          <a href="https://commons.wikimedia.org/wiki/File:Stations_One-_Morning_View_of_Nihonbashi_(IA_mma_stations_one_morning_view_of_nihonbashi_36922).jpg" target="_blank" rel="noopener" aria-label="開啟圖源與原圖"><img src="assets/nihonbashi-history/hiroshige-nihonbashi.webp" width="1280" height="871" alt="歌川廣重浮世繪，日本橋木橋、大名行列與魚販" loading="lazy" decoding="async"></a>
+          <figcaption>歌川廣重，《東海道五十三次・日本橋 朝之景》，約 1833–1834 年。橋上是出發的大名隊伍，前景可見魚販。大都會藝術博物館藏。<br><a href="https://commons.wikimedia.org/wiki/File:Stations_One-_Morning_View_of_Nihonbashi_(IA_mma_stations_one_morning_view_of_nihonbashi_36922).jpg">Wikimedia Commons・圖源</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/">公有領域</a>（縮放）</figcaption>
+        </figure>
+      <p>浮世繪呈現了清晨的大名行列與往城中販賣魚貨的商販。如今的日本橋石橋與江戶時代的木橋外觀不同，但道路和河岸的交通地位仍可從這幅作品理解。</p>
       <a class="source" href="https://www.fujibi.or.jp/en/collection/artwork/01172/">東京富士美術館｜〈日本橋 朝之景〉館藏</a>
+      <h4 id="nihonbashi-road-marker">日本國道路元標（日本国道路元標）</h4>
+      <p>近代道路制度延續了日本橋作為道路起點的歷史。橋面中央嵌有日本國道路元標，國道 1、4、6、14、15、17、20 號以此為起點。現今並非每條日本國道都從日本橋出發，因此「日本的道路起點」主要是歷史與道路制度上的象徵。</p>
+      <div class="chapter-images origin-pair">
+        <figure class="origin-figure">
+          <a href="https://commons.wikimedia.org/wiki/File:The_Kilometre_Zero_of_road_in_Japan_in_Nihonbashi,_Chuo,_Tokyo.jpg" target="_blank" rel="noopener" aria-label="開啟圖源與原圖"><img src="assets/nihonbashi-history/road-origin.webp" width="960" height="720" alt="日本橋車道中央的青銅日本國道路元標" loading="lazy" decoding="async"></a>
+          <figcaption>實際的道路元標：嵌在日本橋中央車道的青銅圓形標誌。<br><a href="https://commons.wikimedia.org/wiki/File:The_Kilometre_Zero_of_road_in_Japan_in_Nihonbashi,_Chuo,_Tokyo.jpg">Aimaimyi・圖源</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>（縮放）</figcaption>
+        </figure>
+        <figure class="origin-figure">
+          <a href="https://commons.wikimedia.org/wiki/File:The_Kilometer_Zero_of_Roads_in_Japan.jpg" target="_blank" rel="noopener" aria-label="開啟圖源與原圖"><img src="assets/nihonbashi-history/origin-plaza.webp" width="960" height="753" alt="日本橋北西側元標廣場的道路元標複製品" loading="lazy" decoding="async"></a>
+          <figcaption>元標廣場的複製品：可在橋的西北端人行道附近近距離觀看。<br><a href="https://commons.wikimedia.org/wiki/File:The_Kilometer_Zero_of_Roads_in_Japan.jpg">Mccunicano・圖源</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>（縮放）</figcaption>
+        </figure>
+      </div>
+      <p>散步時，可以在日本橋西北端的<a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%97%A5%E6%9C%AC%E5%9B%BD%E9%81%93%E8%B7%AF%E5%85%83%E6%A8%99%20%E5%85%83%E6%A8%99%E3%81%AE%E5%BA%83%E5%A0%B4">元標廣場（元標の広場）</a>欣賞複製品；真正的元標位於車道中央，不必走進車道尋找。</p>
+      <a class="source" href="https://www.mlit.go.jp/road/soudan/soudan_01a_03.html">國土交通省｜國道起點與終點的制度</a>
+      <a class="source" href="https://www.japan47go.travel/ja/detail/14b09c9d-f4fd-4e03-a047-3726bbafa7e3">日本觀光振興協會｜日本國道路元標</a>
+      <h4 id="nihonbashi-kirin">日本橋帶翼的麒麟</h4>
+      <p>現在橋上的麒麟與唐獅子雕像由雕刻家渡邊長男製作。一般的麒麟是中國傳說中的瑞獸，日本橋的麒麟特別加上翅膀，寄託橋梁及其周邊地區繼續向前發展、飛躍的願望。這也是《麒麟之翼》片名背後的地理歷史背景。</p>
+      <div class="chapter-images origin-pair kirin-pair">
+        <figure class="origin-figure"><a href="assets/kirin.jpg" target="_blank" rel="noopener"><img src="assets/kirin.jpg" width="1100" height="733" loading="lazy" decoding="async" alt="日本橋麒麟雕像與展開的翅膀"></a><figcaption>麒麟雕像近景。可觀察背上的雙翼。<br><a href="https://commons.wikimedia.org/wiki/File:Nihonbashi_Kirin_Statue.jpg">Phlizz・圖源</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>（縮放）</figcaption></figure>
+        <figure class="origin-figure">
+          <a href="https://commons.wikimedia.org/wiki/File:Nipponnbasi_kirinn.jpg" target="_blank" rel="noopener" aria-label="開啟圖源與原圖"><img src="assets/nihonbashi-history/kirin-front.webp" width="500" height="667" alt="日本橋帶翼麒麟與上方的裝飾街燈" loading="lazy" decoding="async"></a>
+          <figcaption>麒麟雕像與街燈的整體構造，背景可見跨越日本橋川的高架道路。<br><a href="https://commons.wikimedia.org/wiki/File:Nipponnbasi_kirinn.jpg">又五郎ずんと・圖源</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>（縮放）</figcaption>
+        </figure>
+      </div>
+      <a class="source" href="https://www.mlit.go.jp/sogoseisaku/region/infratourism/assets/pdf/meiji/kantou01.pdf">國土交通省｜1911 年日本橋與麒麟像</a>
+      <p>從 JR 新日本橋站沿中央通向南，經過三越本店便抵達日本橋。看完麒麟像與道路元標後，可以沿日本橋川往東走向江戶橋，再到<a href="#shinzanmono-drama">人形町與《新參者》</a>的故事街區。<a href="https://www.google.com/maps/dir/JR+%E6%96%B0%E6%97%A5%E6%9C%AC%E6%A9%8B%E9%A7%85/%E6%97%A5%E6%9C%AC%E6%A9%8B+%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA/%E4%BA%BA%E5%BD%A2%E7%94%BA%E9%A7%85/">Google Maps｜步行路線</a></p>
       <h3>日本橋｜電影中的橋梁與街區</h3>
       <article class="media-work" id="kirin-film">
         <h4>《麒麟之翼：新參者劇場版》（2012）</h4>
-        <p>阿部寬飾演刑警加賀恭一郎，調查一名男子受傷後走到日本橋、倒在麒麟雕像下的案件。電影改編東野圭吾小說，日本橋與雕像都是解開疑問的重要線索。影片也描寫家庭、工作與親子關係，可搭配日本橋河岸散步介紹。</p>
+        <p>阿部寬飾演刑警加賀恭一郎，調查一名男子受傷後走到日本橋、倒在麒麟雕像下的案件。電影改編東野圭吾小說，日本橋與雕像都是解開疑問的重要線索。影片也描寫家庭、工作與親子關係。片中提及的日本橋起點及帶翼麒麟，可以參閱前文<a href="#nihonbashi-origin">日本橋：日本道路的起點</a>。</p>
         <p><strong>故事舞台</strong>　<a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%97%A5%E6%9C%AC%E6%A9%8B%20%E6%A9%8B%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B%E5%B7%9D" data-place="6" aria-expanded="false" aria-controls="place-panel">日本橋</a>與<a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%97%A5%E6%9C%AC%E6%A9%8B%20%E9%BA%92%E9%BA%9F%E5%83%8F%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA" data-place="91" aria-expanded="false" aria-controls="place-panel">麒麟雕像</a>。</p>
-        <figure class="bay-map media-photo">
-          <a href="assets/kirin.jpg" target="_blank" rel="noopener" aria-label="放大日本橋的帶翼麒麟雕像"><img src="assets/kirin.jpg" alt="日本橋的帶翼麒麟雕像" width="1100" height="733" loading="lazy" decoding="async"></a>
-          <figcaption>地點實景。日本橋的帶翼麒麟雕像。<a href="https://commons.wikimedia.org/wiki/File:Nihonbashi_Kirin_Statue.jpg">Phlizz・圖源</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>（縮放）。</figcaption>
-        </figure>
+        <p><a href="#nihonbashi-kirin">觀看麒麟雕像實景與翅膀的歷史意義</a></p>
         <p class="hall-links"><a href="https://www.tbs.co.jp/tbs-ch/item/m1253/">TBS 官方介紹</a> · <a href="https://video.friday.tw/movie/detail/109010">friDay 影音片頁與海報</a> · <a href="https://www.myvideo.net.tw/details/0/398831">MyVideo 片頁與劇照</a></p>
         <p><small>台灣片源尚未確認。2026 年 12 月 13 日查核，兩個台灣平台均有本片片頁，未登入驗證正片播放。</small></p>
       </article>
